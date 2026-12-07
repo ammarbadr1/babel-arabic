@@ -1,0 +1,107 @@
+{
+  "molecule-shapes.title": {
+    "value": "أشكال الجزيئات"
+  },
+  "screen.model": {
+    "value": "النماذج"
+  },
+  "screen.realMolecules": {
+    "value": "جزيئات حقيقية"
+  },
+  "geometry.diatomic": {
+    "value": "خطي"
+  },
+  "geometry.linear": {
+    "value": "خطي"
+  },
+  "geometry.trigonalPlanar": {
+    "value": "مثلث مسطح"
+  },
+  "geometry.tetrahedral": {
+    "value": "رباعي الأوجه"
+  },
+  "geometry.trigonalBipyramidal": {
+    "value": "هرم مزدوج ثلاثي"
+  },
+  "geometry.octahedral": {
+    "value": "ثماني الأوجه"
+  },
+  "shape.diatomic": {
+    "value": "خطي"
+  },
+  "shape.linear": {
+    "value": "شكل خطي"
+  },
+  "shape.bent": {
+    "value": "منحني"
+  },
+  "shape.trigonalPlanar": {
+    "value": "مثلث مسطح"
+  },
+  "shape.trigonalPyramidal": {
+    "value": "هرم ثلاثي"
+  },
+  "shape.tShaped": {
+    "value": "شكل - T"
+  },
+  "shape.tetrahedral": {
+    "value": "رباعي الأوجه"
+  },
+  "shape.seesaw": {
+    "value": "شكل الأرجوحة"
+  },
+  "shape.squarePlanar": {
+    "value": "شكل مستو مربع"
+  },
+  "shape.trigonalBipyramidal": {
+    "value": "هرم مزدوج ثلاثي"
+  },
+  "shape.squarePyramidal": {
+    "value": "شكل مربع هرمي"
+  },
+  "shape.octahedral": {
+    "value": "شكل ثماني الأوجه"
+  },
+  "control.bonding": {
+    "value": "الرابطة"
+  },
+  "control.lonePair": {
+    "value": "زوج غير مرتبط"
+  },
+  "control.options": {
+    "value": "خيارات"
+  },
+  "control.geometryName": {
+    "value": "الاسم"
+  },
+  "control.moleculeGeometry": {
+    "value": "الهندسة الجزيئية"
+  },
+  "control.electronGeometry": {
+    "value": "هندسة الالكترونات"
+  },
+  "control.showLonePairs": {
+    "value": "عرض الازوج غير المرتبطة"
+  },
+  "control.showBondAngles": {
+    "value": "عرض زوايا الرابطة"
+  },
+  "control.removeAll": {
+    "value": "حذف الكل"
+  },
+  "control.molecule": {
+    "value": "جزئ"
+  },
+  "control.realView": {
+    "value": "عرض حقيقي"
+  },
+  "control.modelView": {
+    "value": "عرض النموذج"
+  },
+  "options.showOuterLonePairs": {
+    "value": "عرض ازواج الالكترونات الخارجية غير المرتبطة"
+  },
+  "options.projectorColors": {
+    "value": "وضع جهاز الإسقاط الضوئي"
+  }
+}

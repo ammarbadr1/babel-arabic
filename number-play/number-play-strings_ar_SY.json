@@ -1,0 +1,59 @@
+{
+  "number-play.title": {
+    "value": "لعبة العدد"
+  },
+  "screen.ten": {
+    "value": "عشرة"
+  },
+  "screen.twenty": {
+    "value": "عشرين"
+  },
+  "screen.game": {
+    "value": "لعبة"
+  },
+  "word": {
+    "value": "كلمة"
+  },
+  "wordLanguage": {
+    "value": "الكلمة ({{language}})"
+  },
+  "tenFrame": {
+    "value": "إطارعشرة"
+  },
+  "tenFrames": {
+    "value": "عشرة إطارات"
+  },
+  "ones": {
+    "value": "الآحاد"
+  },
+  "chooseYourGame": {
+    "value": "اختر لعبتك!"
+  },
+  "countingLevel1Description": {
+    "value": "<b>العد: المستوى 1</b> عد من 1 إلى 10"
+  },
+  "countingLevel2Description": {
+    "value": "<b>العد: المستوى 2</b> عد من 11 إلى 20"
+  },
+  "subitizingLevel1Description": {
+    "value": "<b>الترجمة الفورية: المستوى 1</b> الترجمة الفورية من 1 إلى 5"
+  },
+  "subitizingLevel2Description": {
+    "value": "<b>الترجمة الفورية: المستوى 2</b> الترجمة الفورية من 6 إلى 10"
+  },
+  "games": {
+    "value": "ألعاب"
+  },
+  "automaticallyHearTotal": {
+    "value": "سماع الإجمالي تلقائيًا"
+  },
+  "automaticallyHearTotalDescription": {
+    "value": "استمع إلى التحديث الكامل تلقائيًا أثناء تفاعلك."
+  },
+  "subitizeTime": {
+    "value": "زمن الإدراك الفوري"
+  },
+  "subitizeTimeDescription": {
+    "value": "حدد مدة ظهور الأجسام في مستويات لعبة الإدراك الفوري للأعداد."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "trig-tour.title": {
+    "value": "جولة في حساب المثلثات"
+  },
+  "angle": {
+    "value": "زاوية"
+  },
+  "cos": {
+    "value": "جتا"
+  },
+  "degrees": {
+    "value": "الدرجات"
+  },
+  "grid": {
+    "value": "شبكة"
+  },
+  "labels": {
+    "value": "الملصقات"
+  },
+  "rads": {
+    "value": "راديان"
+  },
+  "radians": {
+    "value": "الزوايا النصف قطرية"
+  },
+  "sin": {
+    "value": "جا"
+  },
+  "specialAngles": {
+    "value": "الزوايا الخاصة"
+  },
+  "tan": {
+    "value": "ظا"
+  },
+  "x": {
+    "value": "س"
+  },
+  "y": {
+    "value": "ص"
+  },
+  "values": {
+    "value": "القيم"
+  },
+  "vs": {
+    "value": "مقابل"
+  },
+  "valueUnitPattern": {
+    "value": "{0} {1}"
+  },
+  "numberPiPattern": {
+    "value": "{0}{1}"
+  },
+  "pointOffScreen": {
+    "value": "النقطة خارج الشاشة!"
+  },
+  "movePointOnCircleOrGraph": {
+    "value": "تحريك النقطة على الدائرة أو الخط البياني"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "natural-selection.title": {
+    "value": "الانتخاب الطبيعي"
+  },
+  "screen.intro": {
+    "value": "مقدمة"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  },
+  "addAMate": {
+    "value": "أضف رفيقاً"
+  },
+  "population": {
+    "value": "تعداد الارانب"
+  },
+  "proportions": {
+    "value": "النسب"
+  },
+  "pedigree": {
+    "value": "شجرة العائلة"
+  },
+  "total": {
+    "value": "المجموع"
+  },
+  "dataProbe": {
+    "value": "مسبار البيانات"
+  },
+  "whiteFur": {
+    "value": "فرو أبيض"
+  },
+  "brownFur": {
+    "value": "فرو بني"
+  },
+  "straightEars": {
+    "value": "آذان مستقيمة"
+  },
+  "floppyEars": {
+    "value": "آذان متدلية"
+  },
+  "shortTeeth": {
+    "value": "أسنان قصيرة"
+  },
+  "longTeeth": {
+    "value": "أسنان طويلة"
+  },
+  "values": {
+    "value": "قيم"
+  },
+  "fur": {
+    "value": "فرو"
+  },
+  "ears": {
+    "value": "آذان"
+  },
+  "teeth": {
+    "value": "أسنان"
+  },
+  "environmentalFactors": {
+    "value": "عوامل بيئية"
+  },
+  "environmentalFactor": {
+    "value": "عامل بيئي"
+  },
+  "wolves": {
+    "value": "ذئاب"
+  },
+  "toughFood": {
+    "value": "طعام صلب"
+  },
+  "limitedFood": {
+    "value": "طعام محدود"
+  },
+  "addMutations": {
+    "value": "أضف الطفرات"
+  },
+  "addMutation": {
+    "value": "إضافة طفرة"
+  },
+  "alleles": {
+    "value": "الأليلات"
+  },
+  "dominant": {
+    "value": "سائد"
+  },
+  "recessive": {
+    "value": "متنحي"
+  },
+  "mutationComing": {
+    "value": "الطفرة قادمة..."
+  },
+  "furDominant": {
+    "value": "ف"
+  },
+  "furRecessive": {
+    "value": "ف"
+  },
+  "earsDominant": {
+    "value": "ه"
+  },
+  "earsRecessive": {
+    "value": "ه"
+  },
+  "teethDominant": {
+    "value": "ت"
+  },
+  "teethRecessive": {
+    "value": "ت"
+  },
+  "generation": {
+    "value": "جيل"
+  },
+  "generationValue": {
+    "value": "جيل {{value}}"
+  },
+  "startOfGeneration": {
+    "value": "بداية الجيل"
+  },
+  "endOfGeneration": {
+    "value": "نهاية الجيل"
+  },
+  "currently": {
+    "value": "حاليا"
+  },
+  "countBunnies": {
+    "value": "{{count}} أرانب"
+  },
+  "oneBunny": {
+    "value": "أرنب واحد"
+  },
+  "play": {
+    "value": "ابدأ"
+  },
+  "startOver": {
+    "value": "ابدأ من جديد"
+  },
+  "bunniesHaveTakenOverTheWorld": {
+    "value": "لقد سيطرت الأرانب على العالم!"
+  },
+  "allOfTheBunniesHaveDied": {
+    "value": "ماتت كل الأرانب."
+  },
+  "valuePercent": {
+    "value": "{{value}}%"
+  },
+  "lessThanValuePercent": {
+    "value": "<{{value}}%"
+  },
+  "greaterThanValuePercent": {
+    "value": ">{{value}}%"
+  },
+  "selectABunny": {
+    "value": "اختر أرنباً"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "noData": {
+    "value": "لا توجد بيانات"
+  },
+  "zoomOutToSeeData": {
+    "value": "تصغير لرؤية البيانات."
+  },
+  "memoryLimitMessage": {
+    "value": "تهانينا! <br> <br> لقد نجت أعداد الأرانب لديك لفترة كافية <br> لتصل إلى الحد الأقصى للذاكرة في المحاكاة."
+  }
+}

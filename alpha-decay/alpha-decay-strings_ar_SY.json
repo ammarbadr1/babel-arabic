@@ -1,0 +1,20 @@
+{
+  "alpha-decay.title": {
+    "value": "اضمحلال ألفا"
+  },
+  "preferences.advancedQuantumPhysics.title": {
+    "value": "فيزياء الكم المتقدمة"
+  },
+  "preferences.advancedQuantumPhysics.description": {
+    "value": "فى شاشة الذرة المفردة، اعرض ظاهرة النفق الكمومى لجسيمات ألفا، إلى جانب مخطط مستويات الطاقة"
+  },
+  "screen.singleAtom": {
+    "value": "ذرة مفردة"
+  },
+  "screen.multipleAtoms": {
+    "value": "ذرات متعددة"
+  },
+  "screen.decayRate": {
+    "value": "معدل الاضمحلال"
+  }
+}

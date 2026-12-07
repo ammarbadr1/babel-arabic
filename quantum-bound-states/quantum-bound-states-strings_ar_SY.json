@@ -1,0 +1,227 @@
+{
+  "quantum-bound-states.title": {
+    "value": "الحالات الكمومية المقيدة"
+  },
+  "screen.oneWell": {
+    "value": "بئر واحدة"
+  },
+  "screen.superposition": {
+    "value": "التراكب"
+  },
+  "screen.twoWells": {
+    "value": "بئران"
+  },
+  "screen.manyWells": {
+    "value": "آبار متعددة"
+  },
+  "phaseFeatureControl.label": {
+    "value": "طور التابع الموجي"
+  },
+  "phaseFeatureControl.description": {
+    "value": "يضيف خانة اختيار «الطور» إلى لوحات التحكم لإظهار طور التابع الموجي أو إخفائه."
+  },
+  "potentialEnergy": {
+    "value": "الطاقة الكامنة"
+  },
+  "totalEnergy": {
+    "value": "الطاقة الكلية"
+  },
+  "position_nm": {
+    "value": "الموضع (نانومتر)"
+  },
+  "energy_eV": {
+    "value": "الطاقة (إلكترون فولت)"
+  },
+  "probabilityDensity": {
+    "value": "كثافة الاحتمال"
+  },
+  "waveFunction": {
+    "value": "التابع الموجي"
+  },
+  "quantumStateGraph": {
+    "value": "مخطط الحالة الكمومية"
+  },
+  "energyDiagram": {
+    "value": "مخطط الطاقة"
+  },
+  "probabilityDensityDetailsButton": {
+    "value": "|Ψ(x,t)|<sup>2</sup> = ..."
+  },
+  "waveFunctionDetailsButton": {
+    "value": "Ψ(x,t) = ..."
+  },
+  "values": {
+    "value": "القيم"
+  },
+  "realPart": {
+    "value": "الجزء الحقيقي"
+  },
+  "imaginaryPart": {
+    "value": "الجزء التخيلي"
+  },
+  "magnitude": {
+    "value": "الطويلة"
+  },
+  "phase": {
+    "value": "الطور"
+  },
+  "magnifier": {
+    "value": "المكبّرة"
+  },
+  "referenceLine": {
+    "value": "الخط المرجعي"
+  },
+  "superpositionState": {
+    "value": "حالة التراكب"
+  },
+  "probabilityDensityDialogTitle": {
+    "value": "كثافة الاحتمال"
+  },
+  "waveFunctionDialogTitle": {
+    "value": "التابع الموجي"
+  },
+  "presetSuperpositionStateDialogTitle": {
+    "value": "حالة تراكب جاهزة: {{name}}"
+  },
+  "customSuperpositionStateDialogTitle": {
+    "value": "حالة تراكب مخصصة: {{name}}"
+  },
+  "amplitudeHeading": {
+    "value": "السعة (a)"
+  },
+  "widthPattern": {
+    "value": "العرض = {{value}} نانومتر"
+  },
+  "depthPattern": {
+    "value": "العمق = {{value}} إلكترون فولت"
+  },
+  "stepHeightPattern": {
+    "value": "ارتفاع الدرجة = {{value}} إلكترون فولت"
+  },
+  "spacingPattern": {
+    "value": "التباعد = {{value}} نانومتر"
+  },
+  "separationPattern": {
+    "value": "المسافة الفاصلة = {{value}} نانومتر"
+  },
+  "angularFrequencyPattern": {
+    "value": "ω = {{value}} فمتو ثا<sup>-1</sup>"
+  },
+  "mass": {
+    "value": "الكتلة"
+  },
+  "numberOfWells": {
+    "value": "عدد الآبار"
+  },
+  "electricField": {
+    "value": "الحقل الكهربائي"
+  },
+  "slowest": {
+    "value": "الأبطأ"
+  },
+  "fastest": {
+    "value": "الأسرع"
+  },
+  "energyLevel": {
+    "value": "سوية الطاقة"
+  },
+  "energyLevelPattern": {
+    "value": "E<sub>{{index}}</sub>"
+  },
+  "energyOffset": {
+    "value": "إزاحة الطاقة"
+  },
+  "preset": {
+    "value": "جاهز"
+  },
+  "custom": {
+    "value": "مخصص"
+  },
+  "potentialWells.finiteSquare": {
+    "value": "مربعة منتهية"
+  },
+  "potentialWells.infiniteSquare": {
+    "value": "مربعة لا نهائية"
+  },
+  "potentialWells.doubleSquare": {
+    "value": "مربعة مزدوجة"
+  },
+  "potentialWells.asymmetricTriangle": {
+    "value": "مثلثية غير متناظرة"
+  },
+  "potentialWells.harmonicOscillator": {
+    "value": "هزاز توافقي"
+  },
+  "potentialWells.poschlTeller": {
+    "value": "بوشل-تيلر"
+  },
+  "potentialWells.morse": {
+    "value": "مورس"
+  },
+  "potentialWells.coulomb": {
+    "value": "كولوم"
+  },
+  "potentialWells.infiniteStep": {
+    "value": "درجة لا نهائية"
+  },
+  "superpositionStates.preset1.groundState0": {
+    "value": "aΨ<sub>0</sub> + aΨ<sub>1</sub>"
+  },
+  "superpositionStates.preset1.groundState1": {
+    "value": "aΨ<sub>1</sub> + aΨ<sub>2</sub>"
+  },
+  "superpositionStates.preset2.groundState0": {
+    "value": "aΨ<sub>0</sub> + aΨ<sub>2</sub>"
+  },
+  "superpositionStates.preset2.groundState1": {
+    "value": "aΨ<sub>1</sub> + aΨ<sub>3</sub>"
+  },
+  "superpositionStates.preset3.groundState0": {
+    "value": "aΨ<sub>0</sub> - aΨ<sub>1</sub>"
+  },
+  "superpositionStates.preset3.groundState1": {
+    "value": "aΨ<sub>1</sub> - aΨ<sub>2</sub>"
+  },
+  "superpositionStates.preset4.groundState0": {
+    "value": "aΨ<sub>0</sub> + aΨ<sub>1</sub> + aΨ<sub>2</sub>"
+  },
+  "superpositionStates.preset4.groundState1": {
+    "value": "aΨ<sub>1</sub> + aΨ<sub>2</sub> + aΨ<sub>3</sub>"
+  },
+  "superpositionStates.preset5": {
+    "value": "رزمة موجية"
+  },
+  "superpositionStates.custom1": {
+    "value": "مخصص 1"
+  },
+  "superpositionStates.custom2": {
+    "value": "مخصص 2"
+  },
+  "superpositionStates.custom3": {
+    "value": "مخصص 3"
+  },
+  "superpositionStates.custom4": {
+    "value": "مخصص 4"
+  },
+  "superpositionStates.custom5": {
+    "value": "مخصص 5"
+  },
+  "magnificationPower": {
+    "value": "{{value}}×"
+  },
+  "keyboardHelp.comboBox.heading": {
+    "value": "القوائم المنسدلة"
+  },
+  "keyboardHelp.potentialHandles.heading": {
+    "value": "مقابض الكمون"
+  },
+  "keyboardHelp.referenceLine.heading": {
+    "value": "الخط المرجعي"
+  },
+  "keyboardHelp.referenceLine.readValues": {
+    "value": "قراءة القيم<br>(إمكانية الوصول)"
+  },
+  "keyboardHelp.magnifier.heading": {
+    "value": "المكبّرة"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "bending-light.title": {
+    "value": "إنحناء مسار الضوء"
+  },
+  "intro": {
+    "value": "مقدمة"
+  },
+  "air": {
+    "value": "الهواء"
+  },
+  "slowMotion": {
+    "value": "سرعة عادية"
+  },
+  "normalSpeed": {
+    "value": "سرعة منخفضة"
+  },
+  "normalLine": {
+    "value": "العمودي"
+  },
+  "angles": {
+    "value": "الزوايا"
+  },
+  "water": {
+    "value": "الماء"
+  },
+  "glass": {
+    "value": "الزجاج"
+  },
+  "custom": {
+    "value": "إختيار"
+  },
+  "prisms": {
+    "value": "المواشير"
+  },
+  "mysteryA": {
+    "value": "مجهول - أ"
+  },
+  "mysteryB": {
+    "value": "مجهول - ب"
+  },
+  "material": {
+    "value": "الوسط"
+  },
+  "units_nm": {
+    "value": "نانومتر"
+  },
+  "indexOfRefraction": {
+    "value": "مُعامل الانكسار (n)"
+  },
+  "unknown": {
+    "value": "ما هو مُعامل الانكسار (n)؟"
+  },
+  "objects": {
+    "value": "الجسم"
+  },
+  "environment": {
+    "value": "المحيط"
+  },
+  "intensity": {
+    "value": "الشدة"
+  },
+  "ray": {
+    "value": "شعاع"
+  },
+  "wave": {
+    "value": "موجة"
+  },
+  "diamond": {
+    "value": "الماس"
+  },
+  "time": {
+    "value": "الزمن"
+  },
+  "protractor": {
+    "value": "المنقلة"
+  },
+  "moreTools": {
+    "value": "أدوات إضافية"
+  },
+  "reflections": {
+    "value": "الإنعكاسات"
+  },
+  "speed": {
+    "value": "السرعة"
+  },
+  "wavelengthPattern": {
+    "value": "{0} نانومتر"
+  },
+  "unknownVelocity": {
+    "value": "؟"
+  },
+  "velocityPattern": {
+    "value": "{0} c"
+  },
+  "pattern_0value_percent": {
+    "value": "{0}%"
+  }
+}

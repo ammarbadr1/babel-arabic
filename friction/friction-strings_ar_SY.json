@@ -1,0 +1,26 @@
+{
+  "friction.title": {
+    "value": "الاحتكاك"
+  },
+  "physics": {
+    "value": "الفيزياء"
+  },
+  "chemistry": {
+    "value": "الكيمياء"
+  },
+  "moveBookHeader": {
+    "value": "حرك الكتاب"
+  },
+  "bookTitle": {
+    "value": "كتاب"
+  },
+  "bookLabel": {
+    "value": "كتاب أو <br> كتاب مكبّر"
+  },
+  "moveBook": {
+    "value": "حرك الكتاب الذي تم إمساكه أو<br> الكتاب الذي تم تكبيره"
+  },
+  "moveInSmallerSteps": {
+    "value": "حرك ببطء"
+  }
+}

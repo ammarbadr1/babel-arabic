@@ -1,0 +1,74 @@
+{
+  "equality-explorer.title": {
+    "value": "مستكشف المساواة"
+  },
+  "screen.basics": {
+    "value": "الأساسيات"
+  },
+  "screen.numbers": {
+    "value": "الأعداد"
+  },
+  "screen.variables": {
+    "value": "المتغيرات"
+  },
+  "screen.operations": {
+    "value": "العمليات الرياضية"
+  },
+  "screen.solveIt": {
+    "value": "أوجد حلاً!"
+  },
+  "snapshots": {
+    "value": "لقطات"
+  },
+  "equationOrInequality": {
+    "value": "معادلة أو عدم المساواة"
+  },
+  "variable": {
+    "value": "المتغير"
+  },
+  "variables": {
+    "value": "المتغيرات"
+  },
+  "x": {
+    "value": "س"
+  },
+  "questionMark": {
+    "value": "؟"
+  },
+  "chooseYourLevel": {
+    "value": "اختر المستوى المناسب لك"
+  },
+  "solveFor": {
+    "value": "أوجد حلاً  لـ {{variable}}"
+  },
+  "levels": {
+    "value": "المستويات"
+  },
+  "level1Description": {
+    "value": "<b>المستوى 1</b>  معادلات تُحل بخطوة واحدة"
+  },
+  "level2Description": {
+    "value": "<b>المستوى 2</b>  معادلات تُحل بخطوة واحدة بأمثال سالبة"
+  },
+  "level3Description": {
+    "value": "<b>المستوى 3</b>  معادلات تُحل بخطوتين"
+  },
+  "level4Description": {
+    "value": "<b>المستوى 4</b>  معادلات متعددة الخطوات تتضمن كسوراً"
+  },
+  "level5Description": {
+    "value": "<b>المستوى 5</b>  معادلات متعددة الخطوات بمتغيرات في الطرفين"
+  },
+  "next": {
+    "value": "التالي"
+  },
+  "numberTooBig": {
+    "value": "عذراً!<br><br>ستنتج هذه العملية عدداً<br>أكبر مما تتسع له المحاكاة.<br><br>جرّب عملية أخرى!"
+  },
+  "leftSideFull": {
+    "value": "عفوا! <br> <br> الجانب الأيسر من الميزان ممتلئ."
+  },
+  "rightSideFull": {
+    "value": "عفوًا! <br> <br> الجانب الأيمن من الرصيد ممتلئ."
+  }
+}

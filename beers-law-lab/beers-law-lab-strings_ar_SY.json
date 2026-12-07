@@ -1,0 +1,158 @@
+{
+  "absorbance": {
+    "value": "الامتصاص"
+  },
+  "beers-law-lab.title": {
+    "value": "مختبر قانون بير"
+  },
+  "cobaltIINitrate": {
+    "value": "نترات الكوبالت الثنائي"
+  },
+  "cobaltChloride": {
+    "value": "كلوريد الكوبالت الثنائي"
+  },
+  "concentration": {
+    "value": "التركيز"
+  },
+  "copperSulfate": {
+    "value": "كبريتات النحاس الثنائي"
+  },
+  "drinkMix": {
+    "value": "خليط مشروب"
+  },
+  "evaporation": {
+    "value": "التبخر"
+  },
+  "preset": {
+    "value": "مُحدّد مُسبقاً"
+  },
+  "lots": {
+    "value": "عالٍ"
+  },
+  "nickelIIChloride": {
+    "value": "كلوريد النيكل الثنائي"
+  },
+  "none": {
+    "value": "لايوجد"
+  },
+  "pattern.0label": {
+    "value": "{0}"
+  },
+  "pattern.0value.1units": {
+    "value": "{0} {1}"
+  },
+  "pattern.0percent": {
+    "value": "{0}%"
+  },
+  "pattern.0formula.1name": {
+    "value": "{1} :{0}"
+  },
+  "pattern.0soluteAmount": {
+    "value": "مقدار المذاب: غ {0}"
+  },
+  "potassiumChromate": {
+    "value": "كرومات البوتاسيوم"
+  },
+  "potassiumDichromate": {
+    "value": "ثنائي كرومات البوتاسيوم"
+  },
+  "potassiumPermanganate": {
+    "value": "بيرمنغنات البوتاسيوم"
+  },
+  "removeSolute": {
+    "value": "إزالة المُذاب"
+  },
+  "saturated": {
+    "value": "مشبع"
+  },
+  "sodiumChloride": {
+    "value": "كلوريد الصوديوم"
+  },
+  "solid": {
+    "value": "صلب"
+  },
+  "solute": {
+    "value": "المُذاب"
+  },
+  "solution": {
+    "value": "محلول"
+  },
+  "screen.concentration": {
+    "value": "التركيز"
+  },
+  "screen.beersLaw": {
+    "value": "قانون بير"
+  },
+  "transmittance": {
+    "value": "النفاذ"
+  },
+  "units.centimeters": {
+    "value": "سم"
+  },
+  "units.liters": {
+    "value": "ل"
+  },
+  "units.milliliters": {
+    "value": "مل"
+  },
+  "units.molesPerLiter": {
+    "value": "مول/ل"
+  },
+  "units.mM": {
+    "value": "ميلي مول/ل"
+  },
+  "units.uM": {
+    "value": "ميكرو مول/ل"
+  },
+  "units.nm": {
+    "value": "نانومتر"
+  },
+  "units.percent": {
+    "value": "%"
+  },
+  "variable": {
+    "value": "مُتغيّر"
+  },
+  "wavelength": {
+    "value": "الطول الموجي"
+  },
+  "showSolutionVolume": {
+    "value": "إظهار حجم المحلول"
+  },
+  "showSoluteAmount": {
+    "value": "إظهار كمية المذاب"
+  },
+  "beakerUnits": {
+    "value": "وحدات الكأس:"
+  },
+  "concentrationMeterUnits": {
+    "value": "وحدات مقياس التركيز:"
+  },
+  "keyboardHelpDialog.chooseASolute": {
+    "value": "اختر مادة مذابة"
+  },
+  "keyboardHelpDialog.solute": {
+    "value": "مادة مذابة"
+  },
+  "keyboardHelpDialog.solutes": {
+    "value": "مواد مذابة"
+  },
+  "keyboardHelpDialog.chooseASolution": {
+    "value": "اختر محلولاً"
+  },
+  "keyboardHelpDialog.solution": {
+    "value": "محلول"
+  },
+  "keyboardHelpDialog.solutions": {
+    "value": "محاليل"
+  },
+  "keyboardHelpDialog.concentrationProbeControls": {
+    "value": "أدوات التحكم بمسبار التركيز"
+  },
+  "keyboardHelpDialog.detectorProbeAndRulerControls": {
+    "value": "أدوات التحكم بمسبار الكاشف والمسطرة"
+  },
+  "keyboardHelpDialog.jumpToPosition": {
+    "value": "التنقل بين المواضع المفيدة"
+  }
+}

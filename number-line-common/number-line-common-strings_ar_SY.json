@@ -1,0 +1,8 @@
+{
+  "rangePattern": {
+    "value": "{{lowValue}} إلى {{highValue}}"
+  },
+  "pointsOffScale": {
+    "value": "نقاط <br> خارج النطاق!"
+  }
+}

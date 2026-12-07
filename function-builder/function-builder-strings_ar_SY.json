@@ -1,0 +1,44 @@
+{
+  "function-builder.title": {
+    "value": "انشاء دالّة"
+  },
+  "screen.patterns": {
+    "value": "الرسومات"
+  },
+  "screen.numbers": {
+    "value": "الأعداد"
+  },
+  "screen.equations": {
+    "value": "معادلات"
+  },
+  "screen.mystery": {
+    "value": "لغز"
+  },
+  "simplify": {
+    "value": "بسّط"
+  },
+  "input": {
+    "value": "مُدخَل"
+  },
+  "output": {
+    "value": "مُخرَج"
+  },
+  "x": {
+    "value": "س"
+  },
+  "y": {
+    "value": "ص"
+  },
+  "mysteryA": {
+    "value": "؟<sub>أ</sub>"
+  },
+  "mysteryB": {
+    "value": "؟<sub>ب</sub>"
+  },
+  "mysteryC": {
+    "value": "؟<sub>ج</sub>"
+  },
+  "mysteryCharacter": {
+    "value": "؟"
+  }
+}

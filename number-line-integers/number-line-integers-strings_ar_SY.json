@@ -1,0 +1,131 @@
+{
+  "number-line-integers.title": {
+    "value": "مستقيم الأعداد الصحيحة"
+  },
+  "screen.explore": {
+    "value": "استكشاف"
+  },
+  "screen.generic": {
+    "value": "عام"
+  },
+  "absoluteValue": {
+    "value": "القيمة المطلقة"
+  },
+  "balance": {
+    "value": "الرصيد"
+  },
+  "comparisonStatement": {
+    "value": "المقارنة"
+  },
+  "elevation": {
+    "value": "الارتفاع"
+  },
+  "labels": {
+    "value": "القيم"
+  },
+  "seaLevel": {
+    "value": "سطح البحر"
+  },
+  "amountBelowSeaLevel": {
+    "value": "{{value}} متر تحت سطح البحر"
+  },
+  "amountAboveSeaLevel": {
+    "value": "{{value}} متر فوق سطح البحر"
+  },
+  "debtAmount": {
+    "value": "مدين ب ${{value}}"
+  },
+  "balanceAmount": {
+    "value": "رصيد ${{value}}"
+  },
+  "negativeTemperatureAmount": {
+    "value": "{{value}}° تحت الصفر"
+  },
+  "positiveTemperatureAmount": {
+    "value": "{{value}}° فوق الصفر"
+  },
+  "zeroTemperatureAmount": {
+    "value": "{{value}}°"
+  },
+  "elevationAmount": {
+    "value": "{{value}} متر"
+  },
+  "moneyAmount": {
+    "value": "{{currencyUnit}}{{value}}"
+  },
+  "currencyUnits": {
+    "value": "ل.س"
+  },
+  "temperatureAmountCelsius": {
+    "value": "درجة مؤية {{value}}°"
+  },
+  "temperatureAmountFahrenheit": {
+    "value": "فهرنهايت {{value}}°"
+  },
+  "temperatureLabelCelsius": {
+    "value": "درجة مؤية"
+  },
+  "temperatureLabelFahrenheit": {
+    "value": "فهرنهايت"
+  },
+  "numberLine": {
+    "value": "مستقيم الأعداد"
+  },
+  "opposite": {
+    "value": "القيمة النظيرة"
+  },
+  "temperature": {
+    "value": "الحرارة"
+  },
+  "tickMarks": {
+    "value": "تدريجات المستقيم"
+  },
+  "thermometerALabel": {
+    "value": "أ"
+  },
+  "thermometerBLabel": {
+    "value": "ب"
+  },
+  "thermometerCLabel": {
+    "value": "ج"
+  },
+  "temperatureMapCaption": {
+    "value": "درجة الحرارة الوسطية بشكل شهري لعام 2018<br>تقدمة من Copernicus Climate Change Service Information (2019)"
+  },
+  "january": {
+    "value": "كانون الثاني"
+  },
+  "february": {
+    "value": "شباط"
+  },
+  "march": {
+    "value": "آذار"
+  },
+  "april": {
+    "value": "نيسان"
+  },
+  "may": {
+    "value": "أيار"
+  },
+  "june": {
+    "value": "تموز"
+  },
+  "july": {
+    "value": "حزيران"
+  },
+  "august": {
+    "value": "آب"
+  },
+  "september": {
+    "value": "أيلول"
+  },
+  "october": {
+    "value": "تشرين الأول"
+  },
+  "november": {
+    "value": "تشرين الثاني"
+  },
+  "december": {
+    "value": "كانون الأول"
+  }
+}

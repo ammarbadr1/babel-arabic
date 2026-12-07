@@ -1,0 +1,212 @@
+{
+  "wave-interference.title": {
+    "value": "تداخل الموجات"
+  },
+  "screen.waves": {
+    "value": "موجات"
+  },
+  "screen.interference": {
+    "value": "تداخل"
+  },
+  "screen.slits": {
+    "value": "فتحات"
+  },
+  "screen.diffraction": {
+    "value": "الحيود"
+  },
+  "frequency": {
+    "value": "التردُّد"
+  },
+  "diameter": {
+    "value": "القطر"
+  },
+  "eccentricity": {
+    "value": "التباعد المركزي"
+  },
+  "amplitude": {
+    "value": "السعة"
+  },
+  "graph": {
+    "value": "الرسم البياني"
+  },
+  "waterLevel": {
+    "value": "مستوى الماء"
+  },
+  "waterLevelAtCenter": {
+    "value": "مستوى الماء في المركز"
+  },
+  "pressure": {
+    "value": "ضغط"
+  },
+  "electricField": {
+    "value": "شدّة الحقل الكهربائي"
+  },
+  "electricFieldAtCenter": {
+    "value": "شدّة الحقل الكهربائي في المركز"
+  },
+  "playTone": {
+    "value": "نغمة التشغيل"
+  },
+  "pressureAtCenter": {
+    "value": "ضغط في المركز"
+  },
+  "positionCM": {
+    "value": "الموضع (سم)"
+  },
+  "positionNM": {
+    "value": "الموضع (نانومتر)"
+  },
+  "cmValue": {
+    "value": "{{value}} سم"
+  },
+  "nmValue": {
+    "value": "{{value}} نانومتر"
+  },
+  "mmValue": {
+    "value": "{{value}} مم"
+  },
+  "degreesValue": {
+    "value": "{{value}} ˚"
+  },
+  "min": {
+    "value": "أدنى"
+  },
+  "max": {
+    "value": "أقصى"
+  },
+  "centimetersUnits": {
+    "value": "سم"
+  },
+  "nanometersUnits": {
+    "value": "نانومتر"
+  },
+  "secondsUnits": {
+    "value": "ث"
+  },
+  "millisecondsUnits": {
+    "value": "ميلي ثانية"
+  },
+  "femtosecondsUnits": {
+    "value": "فيمتوثانية"
+  },
+  "millisecondConversion": {
+    "value": "1 ميلي ثا = 10<sup>-3</sup> ثا"
+  },
+  "femtosecondConversion": {
+    "value": "1 فمتو ثا = 10<sup>-15</sup> ثا"
+  },
+  "screenLabel": {
+    "value": "الشاشة"
+  },
+  "intensity": {
+    "value": "الشدَّة"
+  },
+  "topView": {
+    "value": "الرؤية من الأعلى"
+  },
+  "sideView": {
+    "value": "الرؤية من الجانب"
+  },
+  "distanceUnits": {
+    "value": "{{distance}} {{units}}"
+  },
+  "timeUnits": {
+    "value": "{{time}} {{units}}"
+  },
+  "normal": {
+    "value": "عادي"
+  },
+  "slow": {
+    "value": "بطيء"
+  },
+  "top": {
+    "value": "أعلى"
+  },
+  "separation": {
+    "value": "مسافة الفصل"
+  },
+  "noBarrier": {
+    "value": "بدون حاجز"
+  },
+  "oneSlit": {
+    "value": "فتحة واحدة"
+  },
+  "twoSlits": {
+    "value": "فتحتان"
+  },
+  "time": {
+    "value": "الزمن"
+  },
+  "slitWidth": {
+    "value": "عرض الفتحة"
+  },
+  "width": {
+    "value": "العرض"
+  },
+  "height": {
+    "value": "الطول"
+  },
+  "circleDiameter": {
+    "value": "قطر الدائرة"
+  },
+  "rotation": {
+    "value": "دوران"
+  },
+  "squareWidth": {
+    "value": "طول ضلع المربع"
+  },
+  "latticeSpacing": {
+    "value": "تباعد الشبكة"
+  },
+  "disorder": {
+    "value": "الاضطراب"
+  },
+  "slitSeparation": {
+    "value": "فصل الفتحة"
+  },
+  "waves": {
+    "value": "الأمواج"
+  },
+  "particles": {
+    "value": "الجسيمات"
+  },
+  "both": {
+    "value": "معاً"
+  },
+  "waterWaveGenerator": {
+    "value": "مولد الموجات المائية"
+  },
+  "soundGenerator": {
+    "value": "مولد الصوت"
+  },
+  "lightGenerator": {
+    "value": "مولد ضوئي"
+  },
+  "soundEffect": {
+    "value": "التأثير الصوتي"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "lots": {
+    "value": "الكثير"
+  },
+  "keyboardHelpDialog.toolControls": {
+    "value": "أدوات التحكم بالأدوات"
+  },
+  "keyboardHelpDialog.removeFromToolbox": {
+    "value": "الإخراج من صندوق الأدوات"
+  },
+  "keyboardHelpDialog.returnToToolbox": {
+    "value": "الإعادة إلى صندوق الأدوات"
+  },
+  "keyboardHelpDialog.chooseABarrierType": {
+    "value": "اختيار نوع الحاجز"
+  },
+  "keyboardHelpDialog.barrierType": {
+    "value": "نوع حاجز"
+  },
+  "keyboardHelpDialog.barrierTypes": {
+    "value": "أنواع الحواجز"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "centerOfOscillation": {
+    "value": "مركز التذبذب"
+  },
+  "masses-and-springs-basics.title": {
+    "value": "الكتل و النوابض : أساسيات"
+  },
+  "screen.stretch": {
+    "value": "الاستطالة"
+  },
+  "screen.bounce": {
+    "value": "ارتداد"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  },
+  "restingPosition": {
+    "value": "وضعية الرَّاحة"
+  },
+  "unstretchedLength": {
+    "value": "طول النابض الأصلي"
+  }
+}

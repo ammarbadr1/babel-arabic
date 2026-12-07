@@ -1,0 +1,71 @@
+{
+  "rutherford-scattering.title": {
+    "value": "تشتت رذرفورد"
+  },
+  "rutherfordAtom": {
+    "value": "ذرة رذرفورد"
+  },
+  "plumPuddingAtom": {
+    "value": "ذرة على نموذج كيكة البرقوق"
+  },
+  "alphaParticleProperties": {
+    "value": "خصائص جسيم ألفا"
+  },
+  "energy": {
+    "value": "الطاقة:"
+  },
+  "atom": {
+    "value": "ذرة"
+  },
+  "numberOfProtons": {
+    "value": "عدد البروتونات"
+  },
+  "numberOfNeutrons": {
+    "value": "عدد النترونات"
+  },
+  "minEnergy": {
+    "value": "أقل"
+  },
+  "maxEnergy": {
+    "value": "أقصى"
+  },
+  "showTraces": {
+    "value": "إظهار الأثر"
+  },
+  "alphaParticle": {
+    "value": "جسيم ألفا"
+  },
+  "alphaParticles": {
+    "value": "جزيئات الفا"
+  },
+  "positiveCharge": {
+    "value": "شحنة موجبة"
+  },
+  "proton": {
+    "value": "البروتون"
+  },
+  "electron": {
+    "value": "الالكترون"
+  },
+  "neutron": {
+    "value": "النترون"
+  },
+  "nucleus": {
+    "value": "نواة"
+  },
+  "electronEnergyLevel": {
+    "value": "مستوى طاقة الالكترون"
+  },
+  "alphaParticleTrace": {
+    "value": "آثار جزيئة ألفا"
+  },
+  "legend": {
+    "value": "قائمة"
+  },
+  "pattern.0atomicScale": {
+    "value": "{0} بيكومتر (مقياس ذري)"
+  },
+  "pattern.0nuclearScale": {
+    "value": "{0} فيمتومتر (مقياس نووي)"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "projectile-motion.title": {
+    "value": "حركة المقذوفات"
+  },
+  "screen.lab": {
+    "value": "التجربة"
+  },
+  "screen.intro": {
+    "value": "المقدمة"
+  },
+  "screen.drag": {
+    "value": "المقاومة"
+  },
+  "screen.vectors": {
+    "value": "الأشعة"
+  },
+  "screen.stats": {
+    "value": "الإحصاء"
+  },
+  "pattern0Value1Units": {
+    "value": "{{value}}{{units}}"
+  },
+  "pattern0Value1UnitsWithSpace": {
+    "value": "{{value}} {{units}}"
+  },
+  "custom": {
+    "value": "اخرى..."
+  },
+  "enter": {
+    "value": "ادخل"
+  },
+  "angle": {
+    "value": "الزاوية"
+  },
+  "angleStandardDeviation": {
+    "value": "الانحراف المعياري للزاوية"
+  },
+  "speedStandardDeviation": {
+    "value": "الانحراف المعياري للسرعة"
+  },
+  "height": {
+    "value": "الإرتفاع"
+  },
+  "gravity": {
+    "value": "الجاذبية"
+  },
+  "m": {
+    "value": "م"
+  },
+  "meters": {
+    "value": "امتار"
+  },
+  "mass": {
+    "value": "الكتلة"
+  },
+  "kg": {
+    "value": "كغ"
+  },
+  "diameter": {
+    "value": "القطر"
+  },
+  "initialSpeed": {
+    "value": "السرعة الإبتدائية"
+  },
+  "altitude": {
+    "value": "الأرتفاع"
+  },
+  "speed": {
+    "value": "السرعة"
+  },
+  "metersPerSecond": {
+    "value": "م/ثا"
+  },
+  "metersPerSecondSquared": {
+    "value": "م/ثا²"
+  },
+  "dragCoefficient": {
+    "value": "معامل المقاومة"
+  },
+  "airResistance": {
+    "value": "مقاومة الهواء"
+  },
+  "time": {
+    "value": "الزمن"
+  },
+  "s": {
+    "value": "ثا"
+  },
+  "range": {
+    "value": "المدى"
+  },
+  "cannonball": {
+    "value": "قذيفة"
+  },
+  "pumpkin": {
+    "value": "يقطين"
+  },
+  "baseball": {
+    "value": "كرة البيسبول"
+  },
+  "car": {
+    "value": "سيارة"
+  },
+  "football": {
+    "value": "كرة القدم"
+  },
+  "human": {
+    "value": "شخص"
+  },
+  "piano": {
+    "value": "بيانو"
+  },
+  "projectileGroupSize": {
+    "value": "حجم مجموعة المقذوفات"
+  },
+  "golfBall": {
+    "value": "كرة الجولف"
+  },
+  "tankShell": {
+    "value": "المدفع"
+  },
+  "initialValues": {
+    "value": "القيمة الإبتدائية"
+  },
+  "velocityVectors": {
+    "value": "أشعة السرعة"
+  },
+  "accelerationVectors": {
+    "value": "أشعة التسارع"
+  },
+  "forceVectors": {
+    "value": "أشعة القوة"
+  },
+  "total": {
+    "value": "الكلي"
+  },
+  "components": {
+    "value": "المكونات"
+  },
+  "rangeMessage": {
+    "value": "{{min}} - {{max}} {{units}}"
+  }
+}

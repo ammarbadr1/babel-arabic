@@ -1,0 +1,80 @@
+{
+  "wave-on-a-string.title": {
+    "value": "موجة على وتر"
+  },
+  "rulers": {
+    "value": "مسطرة"
+  },
+  "timer": {
+    "value": "ساعة توقيت"
+  },
+  "amplitude": {
+    "value": "السعة"
+  },
+  "frequency": {
+    "value": "التواتر"
+  },
+  "pulseWidth": {
+    "value": "عرض النبضة"
+  },
+  "damping": {
+    "value": "التخميد"
+  },
+  "tension": {
+    "value": "الشد"
+  },
+  "low": {
+    "value": "منخفض"
+  },
+  "high": {
+    "value": "مرتفع"
+  },
+  "manual": {
+    "value": "يدوي"
+  },
+  "oscillate": {
+    "value": "اهتزازي"
+  },
+  "pulse": {
+    "value": "نبضي"
+  },
+  "restart": {
+    "value": "اعادة التشغيل"
+  },
+  "fixedEnd": {
+    "value": "نهاية مثبتة"
+  },
+  "looseEnd": {
+    "value": "نهاية غير مثبتة"
+  },
+  "noEnd": {
+    "value": "بدون نهاية"
+  },
+  "speedNormal": {
+    "value": "عادي"
+  },
+  "speedSlow": {
+    "value": "عرض بطيء"
+  },
+  "referenceLine": {
+    "value": "خط مرجعي"
+  },
+  "unitCm": {
+    "value": "سم"
+  },
+  "patternValueUnitHz": {
+    "value": "{0} هرتز"
+  },
+  "patternValueUnitCm": {
+    "value": "{0} سم"
+  },
+  "patternValueUnitS": {
+    "value": "{0} ثا"
+  },
+  "patternValueUnitPercentage": {
+    "value": "{0}%"
+  },
+  "keyboardHelpDialog.stringControls": {
+    "value": "أدوات التحكم بالوتر"
+  }
+}

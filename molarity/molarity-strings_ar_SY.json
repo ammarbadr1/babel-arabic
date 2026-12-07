@@ -1,0 +1,107 @@
+{
+  "molarity.label": {
+    "value": "مولارية"
+  },
+  "molarity.title": {
+    "value": "مولارية"
+  },
+  "full": {
+    "value": "مملوء"
+  },
+  "high": {
+    "value": "مرتفع"
+  },
+  "liters": {
+    "value": "لترات"
+  },
+  "low": {
+    "value": "منخفض"
+  },
+  "lots": {
+    "value": "مرتفع"
+  },
+  "moles": {
+    "value": "مولات"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "saturated": {
+    "value": "!مشبع"
+  },
+  "showValues": {
+    "value": "أظهر القيم"
+  },
+  "solute": {
+    "value": "المذاب"
+  },
+  "soluteAmount": {
+    "value": "كمية\nالمذاب"
+  },
+  "solutionConcentration": {
+    "value": "تركيز\nالمحلول"
+  },
+  "solutionVolume": {
+    "value": "حجم\nالمحلول"
+  },
+  "units.liters": {
+    "value": "ل"
+  },
+  "units.molarity": {
+    "value": "مول/ل"
+  },
+  "units.moles": {
+    "value": "مول"
+  },
+  "zero": {
+    "value": "صفر"
+  },
+  "cobaltIINitrate": {
+    "value": "IIنترات الكوبالت"
+  },
+  "cobaltChloride": {
+    "value": "كلورور الكوبالت"
+  },
+  "copperSulfate": {
+    "value": "كبريتات النحاس"
+  },
+  "drinkMix": {
+    "value": "مشروب: خليط"
+  },
+  "goldIIIChloride": {
+    "value": "كلوريد الذهب الثلاثي"
+  },
+  "nickelIIChloride": {
+    "value": "كلورور النيكل الثنائي"
+  },
+  "potassiumChromate": {
+    "value": "كرومات البوتاسيوم"
+  },
+  "potassiumDichromate": {
+    "value": "ثنائي كرومات البوتاسيوم"
+  },
+  "potassiumPermanganate": {
+    "value": "برمنغنات البوتاسيوم"
+  },
+  "pattern.0label": {
+    "value": "{0}:"
+  },
+  "pattern.0value.1units": {
+    "value": "{0} {1}"
+  },
+  "pattern.parentheses.0text": {
+    "value": "({0})"
+  },
+  "solutes": {
+    "value": "مواد مذابة"
+  },
+  "soluteLowercase": {
+    "value": "مادة مذابة"
+  },
+  "keyboard.sliderHelpHeading": {
+    "value": "كمية المذاب وحجم المحلول"
+  },
+  "keyboard.changeSoluteHelpHeading": {
+    "value": "خطوات تغيير المذاب"
+  }
+}

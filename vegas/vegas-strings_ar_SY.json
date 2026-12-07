@@ -1,0 +1,107 @@
+{
+  "vegas.title": {
+    "value": "عرض vegas التجريبي"
+  },
+  "screen.components": {
+    "value": "المكونات"
+  },
+  "screen.finiteChallenges": {
+    "value": "تحديات محدودة"
+  },
+  "screen.infiniteChallenges": {
+    "value": "تحديات غير محدودة"
+  },
+  "pattern.0challenge.1max": {
+    "value": "التحدي {0} من {1}"
+  },
+  "pattern.0hours.1minutes.2seconds": {
+    "value": "{0}:{1}:{2}"
+  },
+  "pattern.0minutes.1seconds": {
+    "value": "{0}:{1}"
+  },
+  "keepTrying": {
+    "value": "حاول مرة أخرى"
+  },
+  "good": {
+    "value": "جيد!"
+  },
+  "great": {
+    "value": "رائع!"
+  },
+  "excellent": {
+    "value": "ممتاز!"
+  },
+  "yourNewBest": {
+    "value": "الأفضل الجديد"
+  },
+  "pattern.0yourBest": {
+    "value": "(الأفضل : {0})"
+  },
+  "continue": {
+    "value": "تابع"
+  },
+  "label.level": {
+    "value": "المستوي:{0}"
+  },
+  "label.scorePattern": {
+    "value": "النتيجة: {0}"
+  },
+  "check": {
+    "value": "تحقق"
+  },
+  "next": {
+    "value": "التالي"
+  },
+  "button.newGame": {
+    "value": "لعبة جديدة"
+  },
+  "showAnswer": {
+    "value": "أظهر الإجابة"
+  },
+  "label.time": {
+    "value": "الزمن: {0}"
+  },
+  "label.score.max": {
+    "value": "الدرجة: {0} من {1}"
+  },
+  "tryAgain": {
+    "value": "حاول مرة أخرى"
+  },
+  "selectLevel": {
+    "value": "حدد المستوى"
+  },
+  "startOver": {
+    "value": "ابدأ من جديد"
+  },
+  "pattern.score.number": {
+    "value": "النتيجة: {{score}}"
+  },
+  "keepGoing": {
+    "value": "يستمر في التقدم"
+  },
+  "newLevel": {
+    "value": "مستوى جديد"
+  },
+  "score": {
+    "value": "نتيجة:"
+  },
+  "done": {
+    "value": "تم"
+  },
+  "youCompletedAllLevels": {
+    "value": "لقد أكملت جميع المستويات!"
+  },
+  "chooseYourLevel": {
+    "value": "أختر مستواك"
+  },
+  "levels": {
+    "value": "المستويات"
+  },
+  "keyboardHelpDialog.gameShortcuts": {
+    "value": "اختصارات اللعبة"
+  },
+  "keyboardHelpDialog.checkAnswer": {
+    "value": "التحقق من الإجابة"
+  }
+}

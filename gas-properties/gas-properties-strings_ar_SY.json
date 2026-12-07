@@ -1,0 +1,176 @@
+{
+  "gas-properties.title": {
+    "value": "خصائص الغازات"
+  },
+  "screen.ideal": {
+    "value": "مثالي"
+  },
+  "screen.explore": {
+    "value": "استكشف"
+  },
+  "screen.energy": {
+    "value": "الطاقة"
+  },
+  "screen.diffusion": {
+    "value": "الانتشار"
+  },
+  "holdConstant.title": {
+    "value": "المتغير الثابت"
+  },
+  "holdConstant.nothing": {
+    "value": "لايوجد"
+  },
+  "holdConstant.volume": {
+    "value": "الحجم"
+  },
+  "holdConstant.temperature": {
+    "value": "درجة الحرارة"
+  },
+  "holdConstant.pressureV": {
+    "value": "الضغط↕الحجم"
+  },
+  "holdConstant.pressureT": {
+    "value": "الضغط↕درجة الحرارة"
+  },
+  "particles": {
+    "value": "الجزيئات"
+  },
+  "heavy": {
+    "value": "ثقيلة"
+  },
+  "light": {
+    "value": "خفيفة"
+  },
+  "wallVelocity": {
+    "value": "سرعة الجدار"
+  },
+  "width": {
+    "value": "العرض"
+  },
+  "stopwatch": {
+    "value": "ساعة التوقيت"
+  },
+  "collisionCounter": {
+    "value": "عداد التصادمات"
+  },
+  "picoseconds": {
+    "value": "بيكوثانية"
+  },
+  "wallCollisions": {
+    "value": "التصادمات مع جدار الوعاء"
+  },
+  "samplePeriod": {
+    "value": "الفترة الزمنية للعينة"
+  },
+  "kelvin": {
+    "value": "كلفن"
+  },
+  "degreesCelsius": {
+    "value": "°س"
+  },
+  "valueUnits": {
+    "value": "{{units}} {{value}}"
+  },
+  "pressure": {
+    "value": "الضغط"
+  },
+  "kilopascals": {
+    "value": "كيلو باسكال"
+  },
+  "atmospheres": {
+    "value": "ضغط جوي"
+  },
+  "nanometers": {
+    "value": "نانومتر"
+  },
+  "averageSpeed": {
+    "value": "السرعة الوسطية"
+  },
+  "metersPerSecond": {
+    "value": "متر بالثانية"
+  },
+  "speed": {
+    "value": "السرعة"
+  },
+  "numberOfParticles": {
+    "value": "عدد الجزيئات"
+  },
+  "kineticEnergy": {
+    "value": "الطاقة الحركية"
+  },
+  "injectionTemperature": {
+    "value": "حرارة الجزيئات المحقونة"
+  },
+  "collisions": {
+    "value": "التصادمات"
+  },
+  "matchContainer": {
+    "value": "نفس حرارة الوعاء"
+  },
+  "setTo": {
+    "value": "الحرارة"
+  },
+  "returnLid": {
+    "value": "اعد الغطاء"
+  },
+  "data": {
+    "value": "معطيات"
+  },
+  "centerOfMass": {
+    "value": "مركز الكتلة"
+  },
+  "particleFlowRate": {
+    "value": "معدل تدفق الجزيئات"
+  },
+  "removeDivider": {
+    "value": "إزالة الحاجز"
+  },
+  "resetDivider": {
+    "value": "أعد الحاجز"
+  },
+  "tAvg": {
+    "value": "T<sub>متوسطة</sub> = {{value}}"
+  },
+  "tAvgK": {
+    "value": "T<sub>avg</sub> = {{value}} كلفن"
+  },
+  "massAMU": {
+    "value": "الكتلة الذرية"
+  },
+  "radiusPm": {
+    "value": "القطر"
+  },
+  "initialTemperatureK": {
+    "value": "درجة الحرارة الابتدائية"
+  },
+  "pressureNoise": {
+    "value": "ضجيج الضغط"
+  },
+  "pressureNoiseDescription": {
+    "value": "يضيف بعض التذبذب إلى مقياس الضغط ليبدو أكثر واقعية."
+  },
+  "scale": {
+    "value": "المقياس"
+  },
+  "oopsTemperatureEmpty": {
+    "value": "عذراً!<br><br>لا يمكن تثبيت درجة الحرارة<br>عندما يكون الوعاء فارغاً."
+  },
+  "oopsTemperatureOpen": {
+    "value": "عذراً!<br><br>لا يمكن تثبيت درجة الحرارة<br>عندما يكون الوعاء مفتوحاً."
+  },
+  "oopsPressureEmpty": {
+    "value": "عذراً!<br><br>لا يمكن تثبيت الضغط<br>عندما يكون الوعاء فارغاً."
+  },
+  "oopsPressureLarge": {
+    "value": "عذراً!<br><br>لا يمكن تثبيت الضغط.<br>سيصبح الحجم كبيراً جداً."
+  },
+  "oopsPressureSmall": {
+    "value": "عذراً!<br><br>لا يمكن تثبيت الضغط.<br>سيصبح الحجم صغيراً جداً."
+  },
+  "oopsMaximumTemperature": {
+    "value": "عذراً!<br><br>تم بلوغ درجة الحرارة العظمى."
+  },
+  "keyboardHelpDialog.changeUnits": {
+    "value": "تغيير الوحدات"
+  }
+}

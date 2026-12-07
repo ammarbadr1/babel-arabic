@@ -1,0 +1,77 @@
+{
+  "vector-addition.title": {
+    "value": "جمع الأشعة"
+  },
+  "screen.equations": {
+    "value": "المعادلات"
+  },
+  "screen.explore1D": {
+    "value": "استكشف 1D"
+  },
+  "screen.explore2D": {
+    "value": "استكشف 2D"
+  },
+  "screen.lab": {
+    "value": "المختبر"
+  },
+  "sum": {
+    "value": "جمع"
+  },
+  "values": {
+    "value": "القيم"
+  },
+  "components": {
+    "value": "مركبات الأشعة"
+  },
+  "noVectorSelected": {
+    "value": "لم يتم اختيار اي شعاع"
+  },
+  "vectorValues": {
+    "value": "قِيم الأشعة"
+  },
+  "symbol.x": {
+    "value": "x"
+  },
+  "symbol.y": {
+    "value": "y"
+  },
+  "baseVectors": {
+    "value": "أشعة الوحدة"
+  },
+  "equation": {
+    "value": "المعادلة"
+  },
+  "angleConvention": {
+    "value": "اصطلاح الزاوية"
+  },
+  "angleConventionDescription": {
+    "value": "الاصطلاح المستخدم لعرض قيم الزوايا."
+  },
+  "signedRange": {
+    "value": "بإشارة: من ‎-180°‎ إلى ‎180°‎"
+  },
+  "unsignedRange": {
+    "value": "بلا إشارة: من 0° إلى 360°"
+  },
+  "keyboardHelpDialog.graphAreaOrigin": {
+    "value": "مبدأ منطقة الرسم"
+  },
+  "keyboardHelpDialog.vectors": {
+    "value": "الأشعة"
+  },
+  "keyboardHelpDialog.removeFromGraphArea": {
+    "value": "الإزالة من منطقة الرسم"
+  },
+  "keyboardHelpDialog.selectOrDeselect": {
+    "value": "تحديد أو إلغاء التحديد"
+  },
+  "keyboardHelpDialog.moveVector": {
+    "value": "تحريك"
+  },
+  "keyboardHelpDialog.scaleRotateVector": {
+    "value": "التكبير والتدوير من الرأس"
+  },
+  "keyboardHelpDialog.checkVectorValues": {
+    "value": "التحقق من قيم الشعاع"
+  }
+}

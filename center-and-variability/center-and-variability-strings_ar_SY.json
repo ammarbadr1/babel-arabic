@@ -231,7 +231,7 @@
     ]
   },
   "valueKicksPattern": {
-    "value": "{{value}} Kicks",
+    "value": "{{value}} ركلة",
     "history": [
       {
         "userId": 869663,
@@ -319,7 +319,7 @@
     ]
   },
   "medianEqualsValueMPattern": {
-    "value": "الوسيط= {{value}} m",
+    "value": "الوسيط= {{value}} م",
     "history": [
       {
         "userId": 869663,
@@ -341,7 +341,7 @@
     ]
   },
   "meanEqualsValueMPattern": {
-    "value": "المتوسط الحسابي= {{value}} m",
+    "value": "المتوسط الحسابي= {{value}} م",
     "history": [
       {
         "userId": 869663,
@@ -539,7 +539,7 @@
     ]
   },
   "rangeEqualsValueMPattern": {
-    "value": "المدى= {{value}} m",
+    "value": "المدى= {{value}} م",
     "history": [
       {
         "userId": 869663,
@@ -693,7 +693,7 @@
     ]
   },
   "meanEqualsValueMetersPattern": {
-    "value": "المتوسط الحسابي= {{value}} meters",
+    "value": "المتوسط الحسابي = {{value}} متر",
     "history": [
       {
         "userId": 869663,
@@ -803,7 +803,7 @@
     ]
   },
   "madEqualsMADMetersPattern": {
-    "value": "MAD = {{mad}} meters",
+    "value": "MAD = {{mad}} متر",
     "history": [
       {
         "userId": 869663,
@@ -922,5 +922,23 @@
         "newValue": "المركز والتنوع"
       }
     ]
+  },
+  "iqrEqualsValueMPattern": {
+    "value": "IQR = {{value}} م"
+  },
+  "iqrEqualsUnknown": {
+    "value": "معدل الذكاء = ؟"
+  },
+  "madEqualsValueMPattern": {
+    "value": "MAD = {{value}} م"
+  },
+  "madEqualsUnknown": {
+    "value": "ماد = ؟"
+  },
+  "iqrEqualsQ3MinusQ3Pattern": {
+    "value": "IQR = {{q3}} – {{q1}}"
+  },
+  "iqrEqualsIQRUnitsPattern": {
+    "value": "IQR = {{iqr}} {{units}}"
   }
 }

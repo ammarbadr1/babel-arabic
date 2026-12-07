@@ -1,0 +1,77 @@
+{
+  "reactants-products-and-leftovers.title": {
+    "value": "المتفاعلات والنواتج والبقايا"
+  },
+  "screen.sandwiches": {
+    "value": "الشطائر"
+  },
+  "screen.molecules": {
+    "value": "المركبات"
+  },
+  "screen.game": {
+    "value": "لعبة"
+  },
+  "reactants": {
+    "value": "المتفاعلات"
+  },
+  "products": {
+    "value": "النواتج"
+  },
+  "leftovers": {
+    "value": "البقايا"
+  },
+  "showAll": {
+    "value": "عرض الكل"
+  },
+  "hideMolecules": {
+    "value": "إخفاء الجزيئات"
+  },
+  "hideNumbers": {
+    "value": "إخفاء الارقام"
+  },
+  "cheese": {
+    "value": "الجبن"
+  },
+  "meatAndCheese": {
+    "value": "اللحم و الجبن"
+  },
+  "custom": {
+    "value": "تخصيص"
+  },
+  "makeWater": {
+    "value": "تحضير الماء"
+  },
+  "makeAmmonia": {
+    "value": "تحضير الامونيا"
+  },
+  "combustMethane": {
+    "value": "احتراق الميثان"
+  },
+  "beforeReaction": {
+    "value": "قبل التفاعل"
+  },
+  "afterReaction": {
+    "value": "بعد التفاعل"
+  },
+  "beforeSandwich": {
+    "value": "قبل \"التفاعل\""
+  },
+  "afterSandwich": {
+    "value": "بعد \"التفاعل\""
+  },
+  "noReaction": {
+    "value": "لا تفاعل"
+  },
+  "chooseYourLevel": {
+    "value": "اختر مستوى"
+  },
+  "pattern_Level_0": {
+    "value": "مستوى {0}"
+  },
+  "questionMark": {
+    "value": "؟"
+  },
+  "doubleQuestionMark": {
+    "value": "؟؟"
+  }
+}

@@ -9,5 +9,20 @@
         "newValue": "تحتاج إلى ركلة واحدة على الأقل"
       }
     ]
+  },
+  "kick": {
+    "value": "ركلة"
+  },
+  "keyboardHelpDialog.grabOrReleaseItemHeading": {
+    "value": "كرة القدم"
+  },
+  "keyboardHelpDialog.grabOrReleaseItem": {
+    "value": "كرة القدم"
+  },
+  "keyboardHelpDialog.moveHeading": {
+    "value": "حرّك كرة القدم"
+  },
+  "keyboardHelpDialog.moveDescription": {
+    "value": "حرّك كرة القدم اللي معك"
   }
 }

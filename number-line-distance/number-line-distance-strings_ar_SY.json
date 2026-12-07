@@ -1,0 +1,137 @@
+{
+  "number-line-distance.title": {
+    "value": "رقم الخط: المسافة"
+  },
+  "screen.explore": {
+    "value": "إكتشف"
+  },
+  "screen.generic": {
+    "value": "نوعي"
+  },
+  "pointLabels": {
+    "value": "تسميات النقطة"
+  },
+  "distanceLabels": {
+    "value": "تسميات المسافة"
+  },
+  "distanceDescription": {
+    "value": "وصف المسافة"
+  },
+  "distanceStatement": {
+    "value": "بيان المسافة"
+  },
+  "tickMarks": {
+    "value": "علامات التجزئة"
+  },
+  "absoluteValue": {
+    "value": "قيمه مطلقه"
+  },
+  "directedDistance": {
+    "value": "المسافة الموجهة"
+  },
+  "symbol.x": {
+    "value": "x"
+  },
+  "symbol.y": {
+    "value": "y"
+  },
+  "symbol.east": {
+    "value": "ق"
+  },
+  "symbol.west": {
+    "value": "غ"
+  },
+  "symbol.meters": {
+    "value": "م"
+  },
+  "symbol.degreesCelsius": {
+    "value": "°س"
+  },
+  "symbol.A": {
+    "value": "أ"
+  },
+  "symbol.B": {
+    "value": "ب"
+  },
+  "unit": {
+    "value": "وحدة"
+  },
+  "units": {
+    "value": "وحدات"
+  },
+  "genericAbsoluteDistanceTemplate": {
+    "value": "منفصلة{{difference}} {{units}}{{primaryPointControllerLabel}}و {{secondaryPointControllerLabel}}"
+  },
+  "genericDirectedPositiveDistanceTemplate": {
+    "value": "أكثر إيجاباً من{{primaryPointControllerLabel}}. {{difference}} {{units}}هي{{secondaryPointControllerLabel}}"
+  },
+  "genericDirectedNegativeDistanceTemplate": {
+    "value": "أكثر سلباً من{{primaryPointControllerLabel}}. {{difference}} {{units}}هي{{secondaryPointControllerLabel}}"
+  },
+  "person": {
+    "value": "شخص"
+  },
+  "house": {
+    "value": "منزل"
+  },
+  "meter": {
+    "value": "متر"
+  },
+  "meters": {
+    "value": "أمتار"
+  },
+  "distanceSceneAbsoluteDistanceTemplate": {
+    "value": "منفصلة{{difference}} {{units}}{{primaryPointControllerLabel}}و {{secondaryPointControllerLabel}}"
+  },
+  "distanceSceneDirectedPositiveDistanceTemplate": {
+    "value": "{{secondaryPointControllerLabel}}هي{{difference}} {{units}} شرق {{primaryPointControllerLabel}}."
+  },
+  "distanceSceneDirectedNegativeDistanceTemplate": {
+    "value": "{{secondaryPointControllerLabel}}هي{{difference}} {{units}} غرب  {{primaryPointControllerLabel}}."
+  },
+  "degree": {
+    "value": "درجة"
+  },
+  "degrees": {
+    "value": "درجات"
+  },
+  "temperatureSceneAbsoluteDistanceTemplate": {
+    "value": "الفرق في درجة الحرارة هو {{difference}} {{units}}."
+  },
+  "temperatureSceneDirectedPositiveDistanceTemplate": {
+    "value": "موقع {{secondaryPointControllerLabel}} هو  {{difference}} {{units}} أكثر سخونة من الموقع {{primaryPointControllerLabel}}."
+  },
+  "temperatureSceneDirectedNegativeDistanceTemplate": {
+    "value": "موقع {{secondaryPointControllerLabel}} هو  {{difference}} {{units}} أكثر برودة من الموقع {{primaryPointControllerLabel}}."
+  },
+  "fish": {
+    "value": "سمكة"
+  },
+  "bird": {
+    "value": "عصفور"
+  },
+  "elevationSceneAbsoluteDistanceTemplate": {
+    "value": "{{secondaryPointControllerLabel}} و{{primaryPointControllerLabel}} لها مسافة عمودية من {{difference}} {{units}}."
+  },
+  "elevationSceneDirectedPositiveDistanceTemplate": {
+    "value": "{{secondaryPointControllerLabel}} هي   {{difference}} {{units}} فوق{{primaryPointControllerLabel}}.."
+  },
+  "elevationSceneDirectedNegativeDistanceTemplate": {
+    "value": "{{secondaryPointControllerLabel}} هي   {{difference}} {{units}} تحت {{primaryPointControllerLabel}}."
+  },
+  "variableSubscriptPattern": {
+    "value": "{{variable}}<sub style='font-style:normal'>{{subscript}}</sub>"
+  },
+  "mathSymbolPattern": {
+    "value": "<span style='font-family: \"Times New Roman\", Times, serif;font-style: italic'>{{symbol}}</span>"
+  },
+  "displacement": {
+    "value": "الانتقال"
+  },
+  "terminology": {
+    "value": "المصطلحات"
+  },
+  "terminologyControlDescription": {
+    "value": "اختر المصطلحات المستخدمة لوصف الفرق بين عددين صحيحين."
+  }
+}

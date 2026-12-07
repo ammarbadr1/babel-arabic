@@ -1,0 +1,44 @@
+{
+  "john-travoltage.title": {
+    "value": "جون والكهرباء الساكنة"
+  },
+  "or": {
+    "value": "أو"
+  },
+  "shiftKey": {
+    "value": "Shift"
+  },
+  "escKey": {
+    "value": "Esc"
+  },
+  "tabKey": {
+    "value": "Tab"
+  },
+  "handOrFoot": {
+    "value": "اليد أوالقدم"
+  },
+  "moveHandOrFoot": {
+    "value": "تحريك اليد أو القدم"
+  },
+  "moveFoot": {
+    "value": "حرك القدم"
+  },
+  "moveHand": {
+    "value": "حرك اليد"
+  },
+  "hotKeysAndHelp": {
+    "value": "اختصارات لوحة المفاتيح"
+  },
+  "arrowKeysMoveFoot": {
+    "value": "<strong>مفتاحا السهم الأيسر والأيمن</strong> يحرّكان اليد أو القدم."
+  },
+  "tabKeyDescription": {
+    "value": "<strong>مفتاح Tab</strong> ينقلك إلى العنصر التالي."
+  },
+  "shiftTabKeyDescription": {
+    "value": "<strong>Shift مع Tab</strong> ينقلك إلى العنصر السابق."
+  },
+  "escapeKeyDescription": {
+    "value": "<strong>مفتاح Esc</strong> يغلق نافذة حوار مثل هذه."
+  }
+}

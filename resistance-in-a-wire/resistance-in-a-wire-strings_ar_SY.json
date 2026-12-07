@@ -1,0 +1,38 @@
+{
+  "resistance-in-a-wire.title": {
+    "value": "مقاومة سلك"
+  },
+  "area": {
+    "value": "المساحة"
+  },
+  "areaSymbol": {
+    "value": "A"
+  },
+  "cm": {
+    "value": "سم"
+  },
+  "length": {
+    "value": "الطول"
+  },
+  "lengthSymbol": {
+    "value": "L"
+  },
+  "ohm": {
+    "value": "اوم"
+  },
+  "pattern.0label.1value.2units": {
+    "value": "{0} = {1} {2}"
+  },
+  "pattern.0resistanceUnits.1lengthUnits": {
+    "value": "{0}{1}"
+  },
+  "resistance": {
+    "value": "المقاومة"
+  },
+  "resistanceSymbol": {
+    "value": "R"
+  },
+  "resistivity": {
+    "value": "المقاومية"
+  }
+}

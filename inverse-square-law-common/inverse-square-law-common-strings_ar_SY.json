@@ -1,0 +1,38 @@
+{
+  "forceOnObjectByOtherObjectPattern": {
+    "value": "القوَّة على {{thisObject}} بتأثير {{otherObject}}"
+  },
+  "forceOnObjectByOtherObjectWithUnitsPattern": {
+    "value": "القوَّة على {{thisObject}} بتأثير {{otherObject}} ={{value}} نيوتن"
+  },
+  "forceValues": {
+    "value": "قيم القوَّة"
+  },
+  "pattern_0value_1units": {
+    "value": "{{units}} {{value}}"
+  },
+  "scientificNotation": {
+    "value": "الكتابة العلمية"
+  },
+  "decimalNotation": {
+    "value": "التعبير العشري"
+  },
+  "hidden": {
+    "value": "اخفاء"
+  },
+  "units.meter": {
+    "value": "متر"
+  },
+  "units.meters": {
+    "value": "امتار"
+  },
+  "units.newtons": {
+    "value": "نيوتن"
+  },
+  "units.picometers": {
+    "value": "بيكومتر"
+  },
+  "units.centimeters": {
+    "value": "سم"
+  }
+}

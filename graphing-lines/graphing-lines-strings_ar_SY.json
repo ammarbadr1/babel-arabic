@@ -1,0 +1,92 @@
+{
+  "graphing-lines.title": {
+    "value": "تمثيل الخطوط المستقيمة"
+  },
+  "eraseLines": {
+    "value": "مسح الخطوط المستقيمة"
+  },
+  "saveLine": {
+    "value": "حفظ الخط المستقيم"
+  },
+  "slope": {
+    "value": "الميل"
+  },
+  "slopeUndefined": {
+    "value": "(مجهول الميل) {0}={1}"
+  },
+  "graphTheLine": {
+    "value": "تمثيل المستقيم بيانياً"
+  },
+  "makeTheEquation": {
+    "value": "تشكيل المعادلة:"
+  },
+  "setTheSlope": {
+    "value": "عيّن الميل"
+  },
+  "setTheYIntercept": {
+    "value": "عيّن نقطة التقاطع على المحور ص"
+  },
+  "setThePoint": {
+    "value": "عيّن النقطة"
+  },
+  "putPointsOnLine": {
+    "value": "وضع النقاط على الخط المستقيم"
+  },
+  "lineToGraph": {
+    "value": "تمثيل المستقيم بيانياً:"
+  },
+  "yourLine": {
+    "value": "الخط المستقيم:"
+  },
+  "yourEquation": {
+    "value": "معادلتك:"
+  },
+  "aCorrectEquation": {
+    "value": "المعادلة الصحيحة:"
+  },
+  "undefined": {
+    "value": "مجهول"
+  },
+  "notALine": {
+    "value": "...ليست خطاً مستقيماً"
+  },
+  "symbol.x": {
+    "value": "س"
+  },
+  "symbol.y": {
+    "value": "ص"
+  },
+  "symbol.slope": {
+    "value": "الميل"
+  },
+  "symbol.intercept": {
+    "value": "ب"
+  },
+  "screen.slope": {
+    "value": "الميل"
+  },
+  "screen.slopeIntercept": {
+    "value": "تقاطع الميل"
+  },
+  "screen.pointSlope": {
+    "value": "نقطة الميل"
+  },
+  "screen.lineGame": {
+    "value": "لعبة المستقيمات"
+  },
+  "point.XY": {
+    "value": "({0}, {1})"
+  },
+  "point.unknown": {
+    "value": "( ؟،؟ )"
+  },
+  "slopeIs": {
+    "value": "الميل هو"
+  },
+  "chooseYourLevel": {
+    "value": "اختر المستوى المناسب لك!"
+  },
+  "pattern_Level_0": {
+    "value": "المستوى {0}"
+  }
+}

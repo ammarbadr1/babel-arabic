@@ -1,0 +1,38 @@
+{
+  "proportion-playground.title": {
+    "value": "ملعب النسب"
+  },
+  "screen.explore": {
+    "value": "استكشف"
+  },
+  "screen.predict": {
+    "value": "توقّع"
+  },
+  "costPerApple": {
+    "value": "سعر التفاحة"
+  },
+  "totalCost": {
+    "value": "التكلفة الكلية"
+  },
+  "appleCost": {
+    "value": "تكلفة التفاحة"
+  },
+  "apples": {
+    "value": "التفاح"
+  },
+  "apple": {
+    "value": "التفاحة"
+  },
+  "length": {
+    "value": "الطول"
+  },
+  "pricePattern": {
+    "value": "دولار {{price}}"
+  },
+  "pattern": {
+    "value": "النموذج"
+  },
+  "width": {
+    "value": "العرض"
+  }
+}

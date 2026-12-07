@@ -1,0 +1,575 @@
+{
+  "eating-exercise-and-energy.title": {
+    "value": "الغذاء والتمارين والطاقة"
+  },
+  "dashboard.title": {
+    "value": "طاقة الجسم"
+  },
+  "readout.elapsedTime": {
+    "value": "الزمن المنقضي"
+  },
+  "readout.age": {
+    "value": "العمر"
+  },
+  "readout.height": {
+    "value": "الطول"
+  },
+  "readout.mass": {
+    "value": "الوزن"
+  },
+  "readout.bmi": {
+    "value": "مؤشر كتلة الجسم"
+  },
+  "readout.bodyFat": {
+    "value": "دهون الجسم"
+  },
+  "readout.bmr": {
+    "value": "معدل الاستقلاب الأساسي"
+  },
+  "readout.intake": {
+    "value": "المأخوذ"
+  },
+  "readout.burn": {
+    "value": "المحروق"
+  },
+  "readout.balance": {
+    "value": "التوازن"
+  },
+  "readout.heartHealth": {
+    "value": "صحة القلب"
+  },
+  "readout.daysPattern": {
+    "value": "{{value}} يوم"
+  },
+  "readout.monthsPattern": {
+    "value": "{{value}} شهر"
+  },
+  "readout.elapsedYearsPattern": {
+    "value": "{{value}} سنة"
+  },
+  "readout.yearsPattern": {
+    "value": "{{value}} سنة"
+  },
+  "readout.centimetersPattern": {
+    "value": "{{value}} سم"
+  },
+  "readout.feetInchesPattern": {
+    "value": "{{feet}} قدم {{inches}} إنش"
+  },
+  "readout.kilogramsPattern": {
+    "value": "{{value}} كغ"
+  },
+  "readout.poundsPattern": {
+    "value": "{{value}} رطل"
+  },
+  "readout.percentPattern": {
+    "value": "{{value}}%"
+  },
+  "readout.caloriesPerDayPattern": {
+    "value": "{{value}} سعرة/يوم"
+  },
+  "readout.plainNumberPattern": {
+    "value": "{{value}}"
+  },
+  "controls.start": {
+    "value": "ابدأ"
+  },
+  "controls.pause": {
+    "value": "إيقاف مؤقت"
+  },
+  "controls.nextMonth": {
+    "value": "الشهر التالي"
+  },
+  "controls.speed": {
+    "value": "السرعة"
+  },
+  "controls.daysPerSecondPattern": {
+    "value": "{{value}} يوم/ثا"
+  },
+  "bodyControls.title": {
+    "value": "إعدادات الجسم"
+  },
+  "bodyControls.metric": {
+    "value": "متري"
+  },
+  "bodyControls.english": {
+    "value": "إنكليزي"
+  },
+  "bodyControls.gender": {
+    "value": "الجنس الحيوي"
+  },
+  "bodyControls.female": {
+    "value": "أنثى"
+  },
+  "bodyControls.male": {
+    "value": "ذكر"
+  },
+  "bodyControls.lifestyle": {
+    "value": "نمط الحياة"
+  },
+  "bodyControls.sedentary": {
+    "value": "قليل الحركة"
+  },
+  "bodyControls.moderate": {
+    "value": "معتدل"
+  },
+  "bodyControls.active": {
+    "value": "نشيط"
+  },
+  "bodyControls.autoBodyFat": {
+    "value": "دهون الجسم تلقائياً"
+  },
+  "preferences.displayUnits": {
+    "value": "وحدات العرض"
+  },
+  "graph.weightTrend": {
+    "value": "اتجاه الوزن"
+  },
+  "graph.calorieTrend": {
+    "value": "السعرات في اليوم"
+  },
+  "keyboardHelpDialog.foodAndActivity": {
+    "value": "الطعام والنشاط"
+  },
+  "keyboardHelpDialog.addFoodOrActivityItem": {
+    "value": "إضافة عنصر الطعام أو النشاط المحدد"
+  },
+  "keyboardHelpDialog.removeFoodOrActivityItem": {
+    "value": "إزالة عنصر الطعام أو النشاط المحدد"
+  },
+  "intakeControls.title": {
+    "value": "السعرات اليومية"
+  },
+  "intakeControls.itemSelectionTitle": {
+    "value": "الطعام والنشاط"
+  },
+  "intakeControls.edit": {
+    "value": "تعديل"
+  },
+  "intakeControls.clear": {
+    "value": "مسح"
+  },
+  "intakeControls.values": {
+    "value": "القيم"
+  },
+  "intakeControls.perServing": {
+    "value": "لكل حصة"
+  },
+  "intakeControls.per15Minutes": {
+    "value": "لكل 15 دقيقة"
+  },
+  "intakeControls.caloriesPattern": {
+    "value": "{{value}} سعرة"
+  },
+  "intakeControls.percentLegendPattern": {
+    "value": "{{label}}: {{value}}%"
+  },
+  "intakeControls.foodBar": {
+    "value": "الطعام"
+  },
+  "intakeControls.energyBar": {
+    "value": "المحروق"
+  },
+  "intakeControls.activityBar": {
+    "value": "النشاط"
+  },
+  "intakeControls.energyUse": {
+    "value": "استهلاك الطاقة"
+  },
+  "intakeControls.restingMetabolism": {
+    "value": "في الراحة"
+  },
+  "intakeControls.lifestyle": {
+    "value": "نمط الحياة"
+  },
+  "intakeControls.lipids": {
+    "value": "الدهون"
+  },
+  "intakeControls.carbohydrates": {
+    "value": "الكربوهيدرات"
+  },
+  "intakeControls.protein": {
+    "value": "البروتين"
+  },
+  "intakeControls.exercise": {
+    "value": "التمارين"
+  },
+  "intakeControls.foodItem": {
+    "value": "الطعام"
+  },
+  "intakeControls.exerciseItem": {
+    "value": "النشاط"
+  },
+  "intakeControls.presets": {
+    "value": "إعدادات جاهزة"
+  },
+  "intakeControls.pizza": {
+    "value": "بيتزا"
+  },
+  "intakeControls.fastMeal": {
+    "value": "وجبة سريعة"
+  },
+  "intakeControls.jog": {
+    "value": "هرولة"
+  },
+  "intakeControls.run": {
+    "value": "ركض"
+  },
+  "foodItems.balancedDailyDiet": {
+    "value": "نظام غذائي يومي متوازن"
+  },
+  "foodItems.servingCornFlakes": {
+    "value": "حصة رقائق الذرة"
+  },
+  "foodItems.cola12Oz": {
+    "value": "كولا (355 مل)"
+  },
+  "foodItems.slicePizza": {
+    "value": "شريحة بيتزا"
+  },
+  "foodItems.largeFastFoodValueMeal": {
+    "value": "وجبة سريعة كبيرة"
+  },
+  "foodItems.taco": {
+    "value": "تاكو"
+  },
+  "foodItems.burrito": {
+    "value": "بوريتو"
+  },
+  "foodItems.entirePizza12": {
+    "value": "بيتزا كاملة قطرها 30 سم"
+  },
+  "foodItems.peanutButterAndJellySandwich": {
+    "value": "شطيرة زبدة فول سوداني ومربى"
+  },
+  "foodItems.subSandwich": {
+    "value": "شطيرة طويلة"
+  },
+  "foodItems.hotDogWithBun": {
+    "value": "نقانق مع خبز"
+  },
+  "foodItems.hamburger": {
+    "value": "همبرغر"
+  },
+  "foodItems.quarterLbHamburger": {
+    "value": "همبرغر كبير (ربع رطل)"
+  },
+  "foodItems.largeFries": {
+    "value": "بطاطا مقلية كبيرة"
+  },
+  "foodItems.saladWithDressing": {
+    "value": "سلطة مع صلصة"
+  },
+  "foodItems.cupStrawberries": {
+    "value": "كوب فريز"
+  },
+  "foodItems.cupGrapefruit": {
+    "value": "كوب ليمون هندي"
+  },
+  "foodItems.apple": {
+    "value": "تفاحة"
+  },
+  "foodItems.banana": {
+    "value": "موزة"
+  },
+  "foodItems.grapes": {
+    "value": "عنب"
+  },
+  "foodItems.cupYogurtLowFatPlain": {
+    "value": "كوب لبن قليل الدسم"
+  },
+  "foodItems.cupYogurtFlavored": {
+    "value": "كوب لبن منكّه"
+  },
+  "foodItems.cupMilkWhole": {
+    "value": "كوب حليب كامل الدسم"
+  },
+  "foodItems.cupMilk2": {
+    "value": "كوب حليب 2% دسم"
+  },
+  "foodItems.cupMilkSkim": {
+    "value": "كوب حليب خالي الدسم"
+  },
+  "foodItems.appleJuice1Cup248G": {
+    "value": "عصير تفاح (كوب واحد)"
+  },
+  "foodItems.orangeJuiceNotConcentrate8Oz": {
+    "value": "عصير برتقال (240 مل)"
+  },
+  "foodItems.iceTea8FlOz": {
+    "value": "شاي مثلج (240 مل)"
+  },
+  "foodItems.lemonade8FlOz": {
+    "value": "عصير ليمون (240 مل)"
+  },
+  "foodItems.dietCola12Oz": {
+    "value": "كولا دايت (355 مل)"
+  },
+  "foodItems.hotChocolateWholeMilk": {
+    "value": "شوكولا ساخنة بحليب كامل الدسم"
+  },
+  "foodItems.latteWithWholeMilk": {
+    "value": "لاتيه بحليب كامل الدسم"
+  },
+  "foodItems.largeSugaryBlendedCoffeeDrink": {
+    "value": "مشروب قهوة مثلج محلّى كبير"
+  },
+  "foodItems.largeMilkshake": {
+    "value": "ميلك شيك كبير"
+  },
+  "foodItems.milkshake": {
+    "value": "ميلك شيك"
+  },
+  "foodItems.bakedPotatoInSkinWithSalt": {
+    "value": "بطاطا مشوية"
+  },
+  "foodItems.halfCupSweetYellowCorn": {
+    "value": "نصف كوب ذرة صفراء حلوة"
+  },
+  "foodItems.halfCupCauliflowerBoiled": {
+    "value": "نصف كوب قرنبيط مسلوق"
+  },
+  "foodItems.halfCupCarrotsChopped": {
+    "value": "نصف كوب جزر مقطّع"
+  },
+  "foodItems.halfCupBroccoliCooked": {
+    "value": "نصف كوب بروكلي مطبوخ"
+  },
+  "foodItems.servingHoneyHam100G": {
+    "value": "حصة لحم مدخّن بالعسل"
+  },
+  "foodItems.porkChop3Oz84G": {
+    "value": "شريحة لحم خنزير (85 غ)"
+  },
+  "foodItems.chicken": {
+    "value": "دجاج"
+  },
+  "foodItems.beef": {
+    "value": "لحم بقر"
+  },
+  "foodItems.setOf3SlicesOfBacon": {
+    "value": "3 شرائح لحم مقدد"
+  },
+  "foodItems.smallBagPotatoChips": {
+    "value": "كيس صغير من رقائق البطاطا"
+  },
+  "foodItems.quarterCupMixedNutsWithPeanuts": {
+    "value": "ربع كوب مكسرات مشكّلة"
+  },
+  "foodItems.servingCreamFilledCookies": {
+    "value": "بسكويت محشو بالكريما"
+  },
+  "foodItems.candyBar": {
+    "value": "لوح شوكولا"
+  },
+  "foodItems.bananaSplit": {
+    "value": "بوظة بالموز"
+  },
+  "foodItems.riceCup": {
+    "value": "كوب رز"
+  },
+  "foodItems.bowlOfPasta": {
+    "value": "صحن معكرونة"
+  },
+  "foodItems.sliceOfBread": {
+    "value": "شريحة خبز"
+  },
+  "foodItems.bagel": {
+    "value": "كعكة بيغل"
+  },
+  "foodItems.pancakes": {
+    "value": "فطائر بان كيك"
+  },
+  "foodItems.syrup": {
+    "value": "شراب سكري"
+  },
+  "foodItems.egg": {
+    "value": "بيضة"
+  },
+  "foodItems.butter": {
+    "value": "زبدة"
+  },
+  "foodItems.creamCheese": {
+    "value": "جبنة كريمية"
+  },
+  "exerciseItems.swimmingLaps": {
+    "value": "سباحة أشواط"
+  },
+  "exerciseItems.basketball": {
+    "value": "كرة السلة"
+  },
+  "exerciseItems.skateboarding": {
+    "value": "التزلج على اللوح"
+  },
+  "exerciseItems.bikingToWorkOrForLeisure10Mph": {
+    "value": "ركوب الدراجة للتنزه"
+  },
+  "exerciseItems.jogging": {
+    "value": "الهرولة"
+  },
+  "exerciseItems.runningStairs": {
+    "value": "صعود الدرج ركضاً"
+  },
+  "exerciseItems.running8Mph75MinMile": {
+    "value": "الركض بسرعة 13 كم/س"
+  },
+  "exerciseItems.running10Mph6MinMile": {
+    "value": "الركض بسرعة 16 كم/س"
+  },
+  "exerciseItems.backpacking": {
+    "value": "المشي مع حقيبة ظهر"
+  },
+  "exerciseItems.rockOrMountainClimbing": {
+    "value": "تسلق الصخور أو الجبال"
+  },
+  "exerciseItems.snowshoeing": {
+    "value": "المشي بأحذية الثلج"
+  },
+  "exerciseItems.crossCountrySkiing": {
+    "value": "التزلج الريفي"
+  },
+  "exerciseItems.downhillSkiingModerateEffort": {
+    "value": "التزلج على المنحدرات"
+  },
+  "exerciseItems.pilates": {
+    "value": "بيلاتس"
+  },
+  "exerciseItems.judoKarateTaeKwanDo": {
+    "value": "جودو أو كاراتيه أو تايكوندو"
+  },
+  "exerciseItems.surfing": {
+    "value": "ركوب الأمواج"
+  },
+  "exerciseItems.canoeing": {
+    "value": "التجديف بالكانو"
+  },
+  "exerciseItems.kayaking": {
+    "value": "التجديف بالكاياك"
+  },
+  "exerciseItems.whitewaterRafting": {
+    "value": "التجديف في المياه السريعة"
+  },
+  "exerciseItems.rowingCrew": {
+    "value": "التجديف الجماعي"
+  },
+  "exerciseItems.horsebackRiding": {
+    "value": "ركوب الخيل"
+  },
+  "exerciseItems.mountainOrBMXBiking": {
+    "value": "ركوب الدراجة الجبلية"
+  },
+  "exerciseItems.roadBiking1015Mph": {
+    "value": "ركوب الدراجة على الطريق 16-24 كم/س"
+  },
+  "exerciseItems.roadBikingRacing16MphUp": {
+    "value": "ركوب الدراجة بسرعة السباق"
+  },
+  "exerciseItems.unicycling": {
+    "value": "ركوب الدراجة الأحادية"
+  },
+  "exerciseItems.weightLiftingLightEffort": {
+    "value": "رفع أثقال خفيفة"
+  },
+  "exerciseItems.weightLiftingBodyBuilding": {
+    "value": "رفع الأثقال لبناء الأجسام"
+  },
+  "exerciseItems.iceSkating": {
+    "value": "التزلج على الجليد"
+  },
+  "exerciseItems.rollerBlading": {
+    "value": "التزلج بالعجلات"
+  },
+  "exerciseItems.bowling": {
+    "value": "البولينغ"
+  },
+  "exerciseItems.beachVolleyball": {
+    "value": "كرة الطائرة الشاطئية"
+  },
+  "exerciseItems.nonCompetitiveVolleyball": {
+    "value": "كرة الطائرة للترفيه"
+  },
+  "exerciseItems.playingCatchFootballOrBaseball": {
+    "value": "رمي الكرة والتقاطها"
+  },
+  "exerciseItems.tennisSingles": {
+    "value": "تنس فردي"
+  },
+  "exerciseItems.tennisDoubles": {
+    "value": "تنس زوجي"
+  },
+  "exerciseItems.tableTennis": {
+    "value": "كرة الطاولة"
+  },
+  "exerciseItems.squash": {
+    "value": "الإسكواش"
+  },
+  "exerciseItems.soccer": {
+    "value": "كرة القدم"
+  },
+  "exerciseItems.lacrosse": {
+    "value": "اللاكروس"
+  },
+  "exerciseItems.ultimateFrisbee": {
+    "value": "الفريسبي"
+  },
+  "exerciseItems.hockeyIceOrField": {
+    "value": "الهوكي"
+  },
+  "exerciseItems.walkingForPleasureLikeOnABreak": {
+    "value": "المشي للتنزه"
+  },
+  "exerciseItems.pushingAStrollerWithAKid": {
+    "value": "دفع عربة أطفال"
+  },
+  "exerciseItems.mowingLawn": {
+    "value": "قص العشب"
+  },
+  "exerciseItems.gardening": {
+    "value": "العناية بالحديقة"
+  },
+  "exerciseItems.vacuuming": {
+    "value": "التنظيف بالمكنسة الكهربائية"
+  },
+  "exerciseItems.jumpingRope": {
+    "value": "نط الحبل"
+  },
+  "exerciseItems.dancing": {
+    "value": "الرقص"
+  },
+  "exerciseItems.dancingFastDiscoFolkLineDancing": {
+    "value": "الرقص السريع"
+  },
+  "exerciseItems.dancingBalletOrModern": {
+    "value": "الباليه أو الرقص الحديث"
+  },
+  "exerciseItems.fishingInStreamFlyfishing": {
+    "value": "صيد السمك في النهر"
+  },
+  "exerciseItems.golfWalkingAndCarryingClubs": {
+    "value": "الغولف مشياً مع حمل المضارب"
+  },
+  "exerciseItems.golfUsingPowerCart": {
+    "value": "الغولف باستخدام عربة كهربائية"
+  },
+  "exerciseItems.drivingHeavyTruck": {
+    "value": "قيادة شاحنة ثقيلة"
+  },
+  "healthNote.title": {
+    "value": "ملاحظة صحية"
+  },
+  "healthNote.body": {
+    "value": "<b>تنبيه:</b> هذه المحاكاة مخصصة لتعلّم توازن الطاقة بصورة مبسطة. وهي ليست نصيحة طبية، ولا تشمل كثيراً من العوامل الصحية مثل الوراثة والأدوية والحمل والمرض والاحتياجات الغذائية الفردية.<br><br>\n<b>مؤشر كتلة الجسم:</b> يقارن مؤشر كتلة الجسم بين الوزن والطول. وهو تقدير سريع قد يفيد في ملاحظة الأنماط لدى المجموعات، لكنه لا يقيس العضلات أو العظام أو دهون الجسم قياساً مباشراً.<br><br>\n<b>معدل الاستقلاب الأساسي:</b> هو الطاقة التي يستهلكها جسمك يومياً للوظائف الأساسية مثل التنفس وضخ الدم والحفاظ على ثبات درجة حرارة الجسم في أثناء الراحة.<br><br>\n<b>دهون الجسم:</b> هي النسبة المئوية من وزن الجسم التي تتكون من نسيج دهني. يحتاج الجسم إلى قدر من الدهون لتخزين الطاقة وإنتاج الهرمونات والعزل الحراري وحماية الأعضاء.<br><br>\n<b>صحة القلب:</b> هي درجة مبسطة في هذه المحاكاة. ترتفع حتى 100% مع النشاط والتمارين، وتنخفض مع زيادة دهون الجسم، لكنها ليست قياساً طبياً لصحة قلب شخص حقيقي."
+  },
+  "healthWarnings.starvingTitle": {
+    "value": "مجاعة!"
+  },
+  "healthWarnings.starvingBody": {
+    "value": "دهون الجسم أقل من حد المجاعة. زِد كمية الطعام أو قلّل حرق السعرات."
+  },
+  "healthWarnings.stoppedTitle": {
+    "value": "توقفت المحاكاة"
+  },
+  "healthWarnings.stoppedBody": {
+    "value": "أدت المجاعة المستمرة إلى توقف نموذج الجسم. أعد الضبط للبدء من جديد."
+  }
+}

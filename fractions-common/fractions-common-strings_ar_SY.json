@@ -1,0 +1,29 @@
+{
+  "representationMax": {
+    "value": "الأعلى"
+  },
+  "mixedNumber": {
+    "value": "رقم كسري"
+  },
+  "levelTitlePattern": {
+    "value": "المستوى {{number}}"
+  },
+  "myMatches": {
+    "value": "مطابقاتي"
+  },
+  "ok": {
+    "value": "حسناً"
+  },
+  "timeNumberSec": {
+    "value": "الزمن {0} ثانية"
+  },
+  "mixedNumbersChooseYourLevel": {
+    "value": "الأعداد المختلطة/ الكسرية: اختر المستوى المناسب لك!"
+  },
+  "fractionsChooseYourLevel": {
+    "value": "الكسور: اختر المستوى المناسب لك!"
+  },
+  "equation": {
+    "value": "معادلة"
+  }
+}

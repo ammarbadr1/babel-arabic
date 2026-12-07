@@ -1,0 +1,221 @@
+{
+  "photoelectric-effect.title": {
+    "value": "الفعل الكهرضوئي"
+  },
+  "screen.intro": {
+    "value": "مقدمة"
+  },
+  "screen.experiment": {
+    "value": "التجربة"
+  },
+  "screen.energy": {
+    "value": "الطاقة"
+  },
+  "materials.sodium": {
+    "value": "الصوديوم"
+  },
+  "materials.copper": {
+    "value": "النحاس"
+  },
+  "materials.calcium": {
+    "value": "الكالسيوم"
+  },
+  "materials.platinum": {
+    "value": "البلاتين"
+  },
+  "materials.zinc": {
+    "value": "التوتياء"
+  },
+  "materials.custom": {
+    "value": "مخصص"
+  },
+  "materials.mystery": {
+    "value": "مجهول"
+  },
+  "materials.mystery1": {
+    "value": "مجهول 1"
+  },
+  "materials.mystery2": {
+    "value": "مجهول 2"
+  },
+  "materials.mystery3": {
+    "value": "مجهول 3"
+  },
+  "materials.mystery4": {
+    "value": "مجهول 4"
+  },
+  "materials.mystery5": {
+    "value": "مجهول 5"
+  },
+  "experiment.graph.voltageCurrentTitle": {
+    "value": "شدة التيار بدلالة التوتر"
+  },
+  "experiment.graph.intensityCurrentTitle": {
+    "value": "شدة التيار بدلالة شدة الضوء"
+  },
+  "experiment.graph.frequencyEnergyTitle": {
+    "value": "الطاقة الحركية للإلكترون بدلالة تواتر الضوء"
+  },
+  "experiment.graph.actionButton": {
+    "value": "إجراء الخط البياني"
+  },
+  "experiment.graph.voltageAxisLabel": {
+    "value": "التوتر (فولت)"
+  },
+  "experiment.graph.currentAxisLabel": {
+    "value": "شدة التيار (ميكرو أمبير)"
+  },
+  "experiment.graph.intensityAxisLabel": {
+    "value": "شدة الضوء (%)"
+  },
+  "experiment.graph.frequencyAxisLabel": {
+    "value": "التواتر (x10<sup>15</sup> هرتز)"
+  },
+  "experiment.graph.energyAxisLabel": {
+    "value": "الطاقة الحركية العظمى للإلكترون E<sub>k max</sub> (إلكترون فولت)"
+  },
+  "experiment.graph.snapshotsDialogTitle": {
+    "value": "اللقطات المحفوظة"
+  },
+  "experiment.graph.snapshotSaved": {
+    "value": "تم الحفظ!"
+  },
+  "experiment.graph.materialLabel": {
+    "value": "المادة"
+  },
+  "experiment.graph.snapshotLabelValuePattern": {
+    "value": "{{label}}: {{value}}"
+  },
+  "experiment.graph.referenceLine": {
+    "value": "الخط المرجعي"
+  },
+  "experiment.graph.snapshotsGalleryButtonAccessibleName": {
+    "value": "عرض اللقطات المحفوظة"
+  },
+  "experiment.graph.snapshotsGalleryButtonAccessibleHelpText": {
+    "value": "يفتح نافذة حوار تعرض خطاً بيانياً لكل لقطة محفوظة."
+  },
+  "photonEmitter.single": {
+    "value": "مفرد"
+  },
+  "photonEmitter.burst": {
+    "value": "دفعة"
+  },
+  "photonEmitter.fire": {
+    "value": "إطلاق"
+  },
+  "energy.energyGraphAccordionBox.title": {
+    "value": "مخططات الطاقة"
+  },
+  "energy.materialPropertiesAccordionBox.title": {
+    "value": "خصائص المادة"
+  },
+  "energy.graph.yAxisLabel": {
+    "value": "الطاقة (إلكترون فولت)"
+  },
+  "energy.graph.fermiLevelLabel": {
+    "value": "E<sub>F</sub>"
+  },
+  "energy.graph.noElectronEjected": {
+    "value": "لم يُنتزع أي إلكترون"
+  },
+  "energy.graph.diagramControls.label": {
+    "value": "سوية فيرمي E<sub>F</sub>"
+  },
+  "energy.graph.diagramControls.workFunction": {
+    "value": "عمل الانتزاع"
+  },
+  "energy.graph.diagramControls.workFunctionWithSymbolPattern": {
+    "value": "{{workFunction}} ({{symbol}})"
+  },
+  "energy.graph.diagramControls.photonArrow": {
+    "value": "سهم الفوتون"
+  },
+  "energy.graph.legend.bindingEnergy": {
+    "value": "طاقة ارتباط الإلكترون"
+  },
+  "energy.graph.legend.photonEnergy": {
+    "value": "طاقة الفوتون"
+  },
+  "energy.graph.legend.kineticEnergy": {
+    "value": "الطاقة الحركية للإلكترون"
+  },
+  "energy.graph.legend.emptyStates": {
+    "value": "الحالات الفارغة"
+  },
+  "energy.graph.legend.filledStates": {
+    "value": "الحالات المشغولة"
+  },
+  "showElectrons": {
+    "value": "إظهار الإلكترونات"
+  },
+  "highestEnergyOnly": {
+    "value": "الطاقة العظمى فقط"
+  },
+  "velocityVectors": {
+    "value": "أشعة السرعة"
+  },
+  "spectrumTrack.uvLabel": {
+    "value": "UV"
+  },
+  "spectrumTrack.irLabel": {
+    "value": "IR"
+  },
+  "workFunction.label": {
+    "value": "عمل الانتزاع (إلكترون فولت)"
+  },
+  "intensity.label": {
+    "value": "شدة الضوء"
+  },
+  "intensity.percentReadoutPattern": {
+    "value": "{{value}} %"
+  },
+  "sourceIntensity.percentReadoutPattern": {
+    "value": "{{value}} %"
+  },
+  "wavelength.label": {
+    "value": "طول الموجة"
+  },
+  "wavelength.valueReadoutPattern": {
+    "value": "{{value}} نانومتر"
+  },
+  "voltage.label": {
+    "value": "التوتر"
+  },
+  "voltage.valueReadoutPattern": {
+    "value": "{{value}} فولت"
+  },
+  "current.label": {
+    "value": "شدة التيار"
+  },
+  "preferences.showPhotons.label": {
+    "value": "إظهار الفوتونات"
+  },
+  "preferences.showPhotons.description": {
+    "value": "يُصدر المنبع الضوئي فوتونات"
+  },
+  "preferences.showAllGraphData.label": {
+    "value": "إظهار كل بيانات الخط البياني"
+  },
+  "preferences.showAllGraphData.description": {
+    "value": "عرض جميع نقاط البيانات لوسائط التجربة الحالية."
+  },
+  "preferences.mysteryMaterial.label": {
+    "value": "إضافة مادة مجهولة ثانية"
+  },
+  "preferences.mysteryMaterial.description": {
+    "value": "خيار إضافي لمادة الهدف مع قيم فيزيائية قابلة للتخصيص."
+  },
+  "preferences.mysteryMaterial.workFunction.label": {
+    "value": "عمل الانتزاع للمادة المجهولة"
+  },
+  "preferences.mysteryMaterial.workFunction.description": {
+    "value": "يحدد عمل الانتزاع للمادة المجهولة 2."
+  },
+  "preferences.mysteryMaterial.bandDepth.label": {
+    "value": "عمق الحزمة للمادة المجهولة"
+  },
+  "preferences.mysteryMaterial.bandDepth.description": {
+    "value": "يحدد عمق الحزمة للمادة المجهولة 2."
+  }
+}

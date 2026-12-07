@@ -1,0 +1,77 @@
+{
+  "charge1": {
+    "value": "الشُّحنة 1"
+  },
+  "charge2": {
+    "value": "الشُّحنة 2"
+  },
+  "charge1Abbreviated": {
+    "value": "q<sub>1</sub>"
+  },
+  "charge2Abbreviated": {
+    "value": "q<sub>2</sub>"
+  },
+  "coulombs-law.title": {
+    "value": "قانون كولوم"
+  },
+  "pmScale": {
+    "value": "1 بيكومتر = 1 &times; 10<sup>-12</sup> م"
+  },
+  "screen.macroScale": {
+    "value": "المقياس المجهري"
+  },
+  "screen.atomicScale": {
+    "value": "المقياس الذري"
+  },
+  "units.atomicUnits": {
+    "value": "e"
+  },
+  "units.atomicLegendScale": {
+    "value": "10 بيكومتر"
+  },
+  "units.macroLegendScale": {
+    "value": "1 سم"
+  },
+  "units.microcoulombs": {
+    "value": "ميكرو كولوم"
+  },
+  "chargePositionsHeading": {
+    "value": "مواقع الشحنة"
+  },
+  "moveChargesLabel": {
+    "value": "حرِّك الشحنات"
+  },
+  "moveInLargerStepsLabel": {
+    "value": "حرِّك الشحنات بخطوات أكبر"
+  },
+  "moveInSmallerStepsLabel": {
+    "value": "حرِّك الشحنات بخطوات أقل"
+  },
+  "jumpLeftLabel": {
+    "value": "اقفز لليسار"
+  },
+  "jumpRightLabel": {
+    "value": "اقفز لليمين"
+  },
+  "moveRulerHeading": {
+    "value": "حرِّك المسطرة"
+  },
+  "moveRulerLabel": {
+    "value": "حرِّك المسطرة"
+  },
+  "chargeAmountHeading": {
+    "value": "مستوى الشحنة"
+  },
+  "adjustAmountLabel": {
+    "value": "عدِّل الكمية"
+  },
+  "adjustInLargerStepsLabel": {
+    "value": "عدِّل الكمية بخطوات أكبر"
+  },
+  "jumpToMinimumLabel": {
+    "value": "اقفز للحد الأدنى"
+  },
+  "jumpToMaximumLabel": {
+    "value": "اقفز للحد الأقصى"
+  }
+}

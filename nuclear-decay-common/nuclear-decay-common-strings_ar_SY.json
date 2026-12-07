@@ -1,0 +1,158 @@
+{
+  "nuclear-decay-common.title": {
+    "value": "التفكك النووي - مشترك"
+  },
+  "resetNucleus": {
+    "value": "إعادة ضبط النواة"
+  },
+  "nuclearEquation": {
+    "value": "المعادلة النووية"
+  },
+  "halfLife": {
+    "value": "فترة عمر النصف"
+  },
+  "halfLives": {
+    "value": "فترات عمر النصف"
+  },
+  "isotope": {
+    "value": "نظائر"
+  },
+  "time": {
+    "value": "الزمن (ثا)"
+  },
+  "addAtom": {
+    "value": "أضف ذرة"
+  },
+  "alphaParticleEnergy": {
+    "value": "طاقة جسيم ألفا"
+  },
+  "potentialEnergy": {
+    "value": "الطاقة الكامنة"
+  },
+  "preDecayWell": {
+    "value": "العمق قبل التفكك"
+  },
+  "distance": {
+    "value": "المسافة"
+  },
+  "energy": {
+    "value": "طاقة"
+  },
+  "energyDiagram": {
+    "value": "مخطط الطاقة"
+  },
+  "custom": {
+    "value": "خاص/مخصص"
+  },
+  "decayTime": {
+    "value": "فترة الاضمحلال"
+  },
+  "proton": {
+    "value": "بروتون"
+  },
+  "neutron": {
+    "value": "نترون"
+  },
+  "particleCounts": {
+    "value": "أعداد الجسيمات"
+  },
+  "timeSeconds": {
+    "value": "{{time}} ثانية"
+  },
+  "seconds": {
+    "value": "ثانية"
+  },
+  "dataProbeTimePattern": {
+    "value": "{{time}} ثا"
+  },
+  "alphaParticle": {
+    "value": "جسيم<br>ألفا"
+  },
+  "isotopeA": {
+    "value": "النظير أ"
+  },
+  "isotopeB": {
+    "value": "النظير ب"
+  },
+  "customIsotope": {
+    "value": "نظير مخصص"
+  },
+  "decayedIsotope": {
+    "value": "النظير المتفكك"
+  },
+  "protonsPattern": {
+    "value": "البروتونات: {{protons}}"
+  },
+  "neutronsPattern": {
+    "value": "النترونات: {{neutrons}}"
+  },
+  "isotopeNameNumberPattern": {
+    "value": "{{name}}-{{massNumber}}"
+  },
+  "isotopeNumberSymbolPattern": {
+    "value": "<sup>{{massNumber}}</sup>{{symbol}}"
+  },
+  "isotopeInfoTitle": {
+    "value": "{{nameAndNumber}} ({{numberSymbol}})"
+  },
+  "labels": {
+    "value": "التسميات"
+  },
+  "stopwatch": {
+    "value": "الميقاتية"
+  },
+  "dataProbe": {
+    "value": "مسبار البيانات"
+  },
+  "percentRemaining": {
+    "value": "النظير المتبقي (%)"
+  },
+  "timeScale": {
+    "value": "مقياس الزمن"
+  },
+  "timesMap.ms": {
+    "value": "ميلي ثا"
+  },
+  "timesMap.s": {
+    "value": "ثا"
+  },
+  "timesMap.min": {
+    "value": "د"
+  },
+  "timesMap.hr": {
+    "value": "س"
+  },
+  "timesMap.day": {
+    "value": "يوم"
+  },
+  "timesMap.yr": {
+    "value": "سنة"
+  },
+  "keyboardHelpDialog.halfLifeAndEnergyControls.heading": {
+    "value": "أدوات التحكم بعمر النصف والطاقة"
+  },
+  "keyboardHelpDialog.halfLifeAndEnergyControls.adjust": {
+    "value": "عمر النصف أو الطاقة الكامنة أو الطاقة الابتدائية"
+  },
+  "keyboardHelpDialog.halfLifeControl.heading": {
+    "value": "التحكم بعمر النصف"
+  },
+  "keyboardHelpDialog.halfLifeControl.adjust": {
+    "value": "عمر النصف"
+  },
+  "keyboardHelpDialog.dataProbe.heading": {
+    "value": "مسبار البيانات"
+  },
+  "keyboardHelpDialog.dataProbe.probe": {
+    "value": "المسبار"
+  },
+  "keyboardHelpDialog.numberOfAtoms": {
+    "value": "عدد الذرات"
+  },
+  "keyboardHelpDialog.moveStopwatch.heading": {
+    "value": "تحريك الميقاتية"
+  },
+  "keyboardHelpDialog.moveStopwatch.move": {
+    "value": "تحريك"
+  }
+}

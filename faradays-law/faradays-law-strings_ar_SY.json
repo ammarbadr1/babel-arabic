@@ -1,0 +1,53 @@
+{
+  "faradays-law.title": {
+    "value": "قانون فاراداي"
+  },
+  "faradays-law.n": {
+    "value": "ش"
+  },
+  "faradays-law.s": {
+    "value": "ج"
+  },
+  "faradays-law.voltage": {
+    "value": "التوتر"
+  },
+  "faradays-law.showFieldLines": {
+    "value": "خطوط الحقل المغناطيسي"
+  },
+  "faradays-law.voltmeter": {
+    "value": "فولتميتر"
+  },
+  "keyboardHelpDialog.barMagnet": {
+    "value": "ساق مغناطيس"
+  },
+  "keyboardHelpDialog.magnet": {
+    "value": "مغناطيس"
+  },
+  "keyboardHelpDialog.moveBarMagnet": {
+    "value": "تحريك المغناطيس المستقيم"
+  },
+  "keyboardHelpDialog.moveGrabbedBarMagnet": {
+    "value": "حرك الشريط المغناطيسي الذي تم امساكه"
+  },
+  "keyboardHelpDialog.moveGrabbedMagnet": {
+    "value": "حرك المغناطيس"
+  },
+  "keyboardHelpDialog.moveGrabbedMagnetWith": {
+    "value": "حرك المغناطيس لأعلى ولليسار، وللأسفل، أو اليمين باستخدام قاعدة المفاتيح، أو باستخدام مفتاح الاحرف     D,W,A,S"
+  },
+  "keyboardHelpDialog.moveGrabbedMagnetSlower": {
+    "value": "حرك  <br>المغناطيس ببطء"
+  },
+  "keyboardHelpDialog.moveGrabbedMagnetSlowerWith": {
+    "value": "حرك المغناطيس الذي تم إمساكه بشكل أبطأ باستخدام Shift بالإضافة إلى مفاتيح الأسهم ، أو Shift بالإضافة إلى مفاتيح الأحرف W أو A أو S أو D."
+  },
+  "keyboardHelpDialog.autoSlideGrabbedBarMagnet": {
+    "value": "الشريحة التلقائية للشريط المغناطيسي الممسوك"
+  },
+  "keyboardHelpDialog.autoSlideGrabbedBarMagnetText": {
+    "value": "التحكم بالشريحة التلقائية <br> المغناطيس أفقيًا و <br> تبديل اتجاه الشريحة"
+  },
+  "keyboardHelpDialog.autoSlideGrabbedBarMagnetWith": {
+    "value": "يسمح للمغناطيس الذي تم امساكه  تلقائيًا بالانزلاق أفقيًا وتبديل اتجاه الشريحة باستخدام مفاتيح الأرقام 1 أو 2 أو 3."
+  }
+}

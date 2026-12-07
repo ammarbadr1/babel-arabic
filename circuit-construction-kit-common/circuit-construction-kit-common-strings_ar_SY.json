@@ -1,0 +1,278 @@
+{
+  "circuit-construction-kit-common.title": {
+    "value": "مجموعة بناء الدارات"
+  },
+  "schematicStandard": {
+    "value": "الرمز الاصطلاحي"
+  },
+  "realBulb": {
+    "value": "مصباح حقيقي"
+  },
+  "ieee": {
+    "value": "IEEE"
+  },
+  "iec": {
+    "value": "IEC"
+  },
+  "british": {
+    "value": "بريطاني"
+  },
+  "animationSpeedLimitReached": {
+    "value": "تم الوصول إلى الحد الأقصى لسرعة المحاكة! تم تخفيض سرعة المحاكاة{{percent}} ٪ إلى طبيعي"
+  },
+  "acSource": {
+    "value": "التوتر المتناوب"
+  },
+  "advanced": {
+    "value": "متقدم"
+  },
+  "resistor": {
+    "value": "مقاوم"
+  },
+  "capacitor": {
+    "value": "مكثف"
+  },
+  "inductor": {
+    "value": "المحث"
+  },
+  "stopwatch": {
+    "value": "ساعة ايقاف"
+  },
+  "fuse": {
+    "value": "صمّام كهربائي"
+  },
+  "time": {
+    "value": "الزمن"
+  },
+  "oneSecond": {
+    "value": "ثانية واحدة"
+  },
+  "capacitance": {
+    "value": "سعة المكثّف"
+  },
+  "inductance": {
+    "value": "الحث"
+  },
+  "currentRating": {
+    "value": "أقصى تيار"
+  },
+  "tiny": {
+    "value": "صغيرة جداً"
+  },
+  "lots": {
+    "value": "كبيرة"
+  },
+  "phaseShift": {
+    "value": "مرحلة التحول"
+  },
+  "coin": {
+    "value": "قطعة معدنية"
+  },
+  "dollarBill": {
+    "value": "ورقة من فئة الدولار"
+  },
+  "eraser": {
+    "value": "ممحاة"
+  },
+  "pencil": {
+    "value": "قلم رصاص"
+  },
+  "thinPencil": {
+    "value": "قلم رصاص رفيع"
+  },
+  "hand": {
+    "value": "يد"
+  },
+  "dog": {
+    "value": "كلب"
+  },
+  "paperClip": {
+    "value": "دبوس ورق"
+  },
+  "wireResistivity": {
+    "value": "المقاومة النوعية للسلك"
+  },
+  "batteryResistance": {
+    "value": "مقاومة البطارية"
+  },
+  "sourceResistance": {
+    "value": "مقاومة المصدر"
+  },
+  "battery": {
+    "value": "بطارية"
+  },
+  "lightBulb": {
+    "value": "مصباح كهربائي"
+  },
+  "addRealBulbs": {
+    "value": "أضف مصابيحاً حقيقيةً"
+  },
+  "switch": {
+    "value": "مفتاح كهربائي"
+  },
+  "wire": {
+    "value": "سلك كهربائي"
+  },
+  "electrons": {
+    "value": "الكترونات"
+  },
+  "conventional": {
+    "value": "اصطلاحي"
+  },
+  "tapCircuitElementToEdit": {
+    "value": "اضغط على عنصر الدائرة للتحرير"
+  },
+  "current": {
+    "value": "تيار"
+  },
+  "showCurrent": {
+    "value": "أظهِر التيّار"
+  },
+  "resistance": {
+    "value": "مقاومة"
+  },
+  "voltage": {
+    "value": "التوتر"
+  },
+  "voltageWithUnits": {
+    "value": "التوتر (فولت)"
+  },
+  "voltageChart": {
+    "value": "مخطط التوتر"
+  },
+  "currentWithUnits": {
+    "value": "تيار (أمبير)"
+  },
+  "currentChart": {
+    "value": "مخطط التيار"
+  },
+  "frequency": {
+    "value": "تواتر"
+  },
+  "voltmeter": {
+    "value": "فولتميتر"
+  },
+  "ammeter": {
+    "value": "أميتر"
+  },
+  "ammeters": {
+    "value": "أميترات"
+  },
+  "labels": {
+    "value": "التسميات"
+  },
+  "values": {
+    "value": "القيم"
+  },
+  "ohms": {
+    "value": "أوم"
+  },
+  "voltageUnits": {
+    "value": "{{voltage}} فولت"
+  },
+  "voltageVoltsValuePattern": {
+    "value": "{{voltage}} فولت"
+  },
+  "frequencyHzValuePattern": {
+    "value": "{{frequency}} هرتز"
+  },
+  "currentUnits": {
+    "value": "{{current}} أمبير"
+  },
+  "capacitanceUnits": {
+    "value": "{{capacitance}} فاراد"
+  },
+  "inductanceUnits": {
+    "value": "{{inductance}} H"
+  },
+  "fuseValue": {
+    "value": "{{resistance}} ميلي أوم<br><span style=\"font-size: 16px;\">≤ {{currentRating}} أمبير</span>"
+  },
+  "resistanceOhmsSymbol": {
+    "value": "{{resistance}}   Ω"
+  },
+  "capacitanceFaradsSymbol": {
+    "value": "{{resistance}} F"
+  },
+  "inductanceHenriesSymbol": {
+    "value": "{{resistance}} H"
+  },
+  "resistanceOhmsValuePattern": {
+    "value": "{{resistance}} أوم"
+  },
+  "theSwitchIsClosed": {
+    "value": "المفتاح الكهربائي مغلق"
+  },
+  "theSwitchIsOpen": {
+    "value": "المفتاح الكهربائي مفتوح"
+  },
+  "ammeterReadout": {
+    "value": "قراءة الأميتر"
+  },
+  "magnitude": {
+    "value": "المقدار"
+  },
+  "signed": {
+    "value": "القيمة العددية"
+  },
+  "dataOutOfRange": {
+    "value": "خارج المدى"
+  },
+  "extremeBattery": {
+    "value": "بطارية فائقة"
+  },
+  "extremeBulb": {
+    "value": "مصباح فائق"
+  },
+  "extremeResistor": {
+    "value": "مقاومة فائقة"
+  },
+  "keyboardCues.toCut": {
+    "value": "لـ<b>القطع</b>"
+  },
+  "keyboardCues.toEditComponent": {
+    "value": "لـ<b>تعديل العنصر</b>"
+  },
+  "keyboardCues.toChooseConnection": {
+    "value": "لـ<b>اختيار الوصلة</b>"
+  },
+  "keyboardCues.toChooseMeasurement": {
+    "value": "لـ<b>اختيار القياس</b>"
+  },
+  "keyboardHelpDialog.circuitComponentsAndTools.heading": {
+    "value": "عناصر الدارة وأجهزة القياس"
+  },
+  "keyboardHelpDialog.circuitComponentsAndTools.removeFromToolbox": {
+    "value": "الإخراج من صندوق الأدوات"
+  },
+  "keyboardHelpDialog.circuitComponentsAndTools.returnToToolbox": {
+    "value": "الإعادة إلى صندوق الأدوات"
+  },
+  "keyboardHelpDialog.circuitComponentsAndTools.editComponent": {
+    "value": "تعديل العنصر"
+  },
+  "keyboardHelpDialog.circuitComponentsAndTools.cutConnections": {
+    "value": "قطع الوصلات"
+  },
+  "keyboardHelpDialog.focus.heading": {
+    "value": "من أي مكان في الشاشة"
+  },
+  "keyboardHelpDialog.focus.focusToolbox": {
+    "value": "الانتقال إلى صندوق عناصر الدارة"
+  },
+  "keyboardHelpDialog.focus.focusConstructionArea": {
+    "value": "الانتقال إلى منطقة البناء"
+  },
+  "keyboardHelpDialog.chooseConnection.heading": {
+    "value": "اختيار الوصلة أو القياس"
+  },
+  "keyboardHelpDialog.chooseConnection.thingSingular": {
+    "value": "خيار"
+  },
+  "keyboardHelpDialog.chooseConnection.thingPlural": {
+    "value": "خيارات"
+  },
+  "keyboardHelpDialog.chooseConnection.cancelConnection": {
+    "value": "4. إلغاء"
+  }
+}

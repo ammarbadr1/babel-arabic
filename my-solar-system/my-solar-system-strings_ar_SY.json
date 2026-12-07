@@ -1,0 +1,128 @@
+{
+  "my-solar-system.title": {
+    "value": "نظامي الشمسي"
+  },
+  "screen.intro": {
+    "value": "مقدمة"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  },
+  "centerOfMass": {
+    "value": "مركز الكتلة"
+  },
+  "followCenterOfMass": {
+    "value": "اتبع مركز الكتلة"
+  },
+  "returnBodies": {
+    "value": "إرجاع الأجسام"
+  },
+  "dataPanel.X": {
+    "value": "x"
+  },
+  "dataPanel.Y": {
+    "value": "y"
+  },
+  "dataPanel.Vx": {
+    "value": "V<sub>x</sub>"
+  },
+  "dataPanel.Vy": {
+    "value": "V<sub>y</sub>"
+  },
+  "mass": {
+    "value": "وزن"
+  },
+  "dataPanel.mass": {
+    "value": "الكتلة"
+  },
+  "dataPanel.velocity": {
+    "value": "السرعة"
+  },
+  "dataPanel.position": {
+    "value": "الموضع"
+  },
+  "dataPanel.bodies": {
+    "value": "أجسام"
+  },
+  "dataPanel.moreData": {
+    "value": "مزيد من البيانات"
+  },
+  "mode.sunAndPlanet": {
+    "value": "الشمس والكوكب"
+  },
+  "mode.sunPlanetAndMoon": {
+    "value": "الشمس والكوكب والقمر"
+  },
+  "mode.sunPlanetAndComet": {
+    "value": "الشمس والكوكب والمذنب"
+  },
+  "mode.trojanAsteroids": {
+    "value": "كويكبات طروادة"
+  },
+  "mode.ellipses": {
+    "value": "الحذف"
+  },
+  "mode.hyperbolic": {
+    "value": "القطعي"
+  },
+  "mode.slingshot": {
+    "value": "مقلاع"
+  },
+  "mode.doubleSlingshot": {
+    "value": "مقلاع مزدوج"
+  },
+  "mode.binaryStarPlanet": {
+    "value": "النجم الثنائي ، الكوكب"
+  },
+  "mode.fourStarBallet": {
+    "value": "اربع نجوم باليه"
+  },
+  "mode.doubleDouble": {
+    "value": "ضعف الضعف"
+  },
+  "mode.custom": {
+    "value": "العادة"
+  },
+  "mode.orbitalSystem1": {
+    "value": "النظام المداري 1"
+  },
+  "mode.orbitalSystem2": {
+    "value": "النظام المداري 2"
+  },
+  "mode.orbitalSystem3": {
+    "value": "النظام المداري 3"
+  },
+  "mode.orbitalSystem4": {
+    "value": "النظام المداري 4"
+  },
+  "units.kg": {
+    "value": "10 <sup> 28 </sup> كغم"
+  },
+  "unitsInfo.title": {
+    "value": "ملاحظات على الوحدات"
+  },
+  "unitsInfo.content": {
+    "value": "<b>ملاحظة 1:</b> الوحدة الفلكية (و.ف) تُقدر بحوالي 150 مليون كيلومتر. وهذه هي المسافة المتوسطة بين الشمس والأرض."
+  },
+  "unitsInfo.content2": {
+    "value": "<b>ملاحظة 2:</b> قيم الكتل في هذه المحاكاة تتراوح بين كتلة المشتري و1.5 كتلة الشمس. جميع الكائنات الفلكية تظهر سلوكًا مماثلاً تحت تأثير حقل جاذبية قوي، بما في ذلك الكواكب الأصغر، والكويكبات، والكوميتات."
+  },
+  "unitsInfo.content3": {
+    "value": "<b>ملاحظة 3:</b> نظرًا للنطاق الكبير للقيم في هذه المحاكاة، قد تكون أشعة قوة الجاذبية في بعض الأحيان صغيرة جدًا أو كبيرة جدًا للعرض. يمكن إعادة تحجيم أشعة قوة الجاذبية باستخدام عنصر التحكم في التكبير."
+  },
+  "pattern.labelParenthesesUnits": {
+    "value": "{{label}} ({{units}})"
+  },
+  "pattern.range": {
+    "value": "{{min}} إلى {{max}}"
+  },
+  "keyboardHelpDialog.chooseAnOrbitalSystem": {
+    "value": "اختيار نظام مداري"
+  },
+  "keyboardHelpDialog.orbitalSystems": {
+    "value": "أنظمة مدارية"
+  },
+  "keyboardHelpDialog.orbitalSystem": {
+    "value": "نظام مداري"
+  }
+}

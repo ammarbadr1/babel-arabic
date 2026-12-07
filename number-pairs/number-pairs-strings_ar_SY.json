@@ -1,0 +1,185 @@
+{
+  "number-pairs.title": {
+    "value": "أزواج الأعداد"
+  },
+  "screen.intro": {
+    "value": "المقدمة"
+  },
+  "screen.ten": {
+    "value": "عشرة"
+  },
+  "screen.twenty": {
+    "value": "عشرون"
+  },
+  "screen.sum": {
+    "value": "مجموع"
+  },
+  "screen.game": {
+    "value": "اللعبة"
+  },
+  "keyboardHelpDialog.objectHeading": {
+    "value": "شئ"
+  },
+  "keyboardHelpDialog.object": {
+    "value": "شئ"
+  },
+  "keyboardHelpDialog.beadHeading": {
+    "value": "حبة"
+  },
+  "keyboardHelpDialog.bead": {
+    "value": "خرزة"
+  },
+  "keyboardHelpDialog.countingObjectOrBeadHeading": {
+    "value": "تفاحة واحدة أو حبة"
+  },
+  "keyboardHelpDialog.countingObjectOrBead": {
+    "value": "تفاحة واحدة أو حبة"
+  },
+  "keyboardHelpDialog.introScreen.moveGrabbableItemHeading": {
+    "value": "حرّك الجسم الذي تم الإمساك به"
+  },
+  "keyboardHelpDialog.tenScreen.moveGrabbableItemHeading": {
+    "value": "حرك القطة الصغيرة أو الخرزة التي تم الإمساك بها"
+  },
+  "keyboardHelpDialog.twentyScreen.moveGrabbableItemHeading": {
+    "value": "نقل الكائن الملتقط في منطقة العد"
+  },
+  "keyboardHelpDialog.sumScreen.moveGrabbableItemHeading": {
+    "value": "حرك القطة الصغيرة أو الخرزة التي تم الإمساك بها"
+  },
+  "keyboardHelpDialog.gameScreen.moveKittenItemHeading": {
+    "value": "تحريك القطة"
+  },
+  "keyboardHelpDialog.jumpToLastKitten": {
+    "value": "اقفز إلى آخر قطة صغيرة"
+  },
+  "keyboardHelpDialog.jumpToFirstKitten": {
+    "value": "اقفز إلى أول قطة صغيرة"
+  },
+  "keyboardHelpDialog.changeKittenColor": {
+    "value": "تغيير لون القطة"
+  },
+  "keyboardHelpDialog.kittenSectionHeading": {
+    "value": "تفاعل مع القطط الصغيرة"
+  },
+  "keyboardHelpDialog.moveToRightSidePattern": {
+    "value": "نقل العناصر التي تم الاستيلاء عليها {{items}} إلى الجانب الأيمن"
+  },
+  "keyboardHelpDialog.moveToLeftSidePattern": {
+    "value": "نقل العناصر التي تم الاستيلاء عليها {{items}} إلى الجانب الأيسر"
+  },
+  "keyboardHelpDialog.moveGrabbedObjectToOppositeSide": {
+    "value": "نقل الكائن الملتقط إلى الجانب المقابل"
+  },
+  "keyboardHelpDialog.moveBeadsToOppositeSide": {
+    "value": "انقل الخرز إلى الجانب المقابل"
+  },
+  "keyboardHelpDialog.adjustObjectsTitle": {
+    "value": "ضبط عدد الكائنات الملونة"
+  },
+  "keyboardHelpDialog.numberOfObjects": {
+    "value": "عدد الأشياء"
+  },
+  "phrase": {
+    "value": "عبارة"
+  },
+  "numberBond": {
+    "value": "ربط الأعداد"
+  },
+  "numberBondLowercase": {
+    "value": "رابطة عددية"
+  },
+  "barModel": {
+    "value": "نموذج الشريط"
+  },
+  "barModelLowercase": {
+    "value": "نموذج الأشرطة"
+  },
+  "equation": {
+    "value": "معادلة"
+  },
+  "decompositionPhrasePattern": {
+    "value": "يمكن تحليل <total>{{total}}</total> إلى <left>{{leftAddend}}</left> و<right>{{rightAddend}}</right>"
+  },
+  "decompositionPhraseSpeechPattern": {
+    "value": "يمكن تحليل {{total}} إلى {{leftAddend}} و {{rightAddend}}"
+  },
+  "sumPhrasePattern": {
+    "value": "<left>{{leftAddend}}</left> زائد <right>{{rightAddend}}</right> يساوي <total>{{total}}</total>"
+  },
+  "sumPhraseSpeechPattern": {
+    "value": "{{leftAddend}} زائد {{rightAddend}} يساوي {{total}}"
+  },
+  "aNumber": {
+    "value": "رقم"
+  },
+  "someNumber": {
+    "value": "بعض الأعداد"
+  },
+  "anotherNumber": {
+    "value": "عدد آخر"
+  },
+  "addends": {
+    "value": "إضافات"
+  },
+  "tickNumbers": {
+    "value": "أرقام العلامات"
+  },
+  "totalJump": {
+    "value": "القفزة الكلية"
+  },
+  "total": {
+    "value": "المجموع"
+  },
+  "automaticallyHearPhrase": {
+    "value": "سماع العبارة تلقائيًا"
+  },
+  "automaticallyHearPhraseDescription": {
+    "value": "استمع إلى عبارة التحديث تلقائيًا أثناء تفاعلك."
+  },
+  "numberModelType": {
+    "value": "نوع نموذج العدد"
+  },
+  "numberModelTypeDescription": {
+    "value": "اختر بين تمثيل رابطة الأعداد التقليدية أو نموذج الشريط النسبي."
+  },
+  "sumScreenNumberModelOrientation": {
+    "value": "مجموع اتجاه نموذج رقم الشاشة"
+  },
+  "sumScreenNumberModelOrientationDescription": {
+    "value": "على شاشة المجموع فقط، يؤدي هذا إلى تغيير اتجاه الإجمالي في نموذج تحليل الأرقام."
+  },
+  "tryAgain": {
+    "value": "حاول مجدداً"
+  },
+  "levelPattern": {
+    "value": "المستوى {{level}}"
+  },
+  "gameScreen.levelDescriptions.level1": {
+    "value": "حدّ ناقص في {{numberModelType}} ({{yValueMin}}-{{yValueMax}})"
+  },
+  "gameScreen.levelDescriptions.level2": {
+    "value": "حدّ ناقص في {{numberModelType}} ({{yValue}} فقط)"
+  },
+  "gameScreen.levelDescriptions.level3": {
+    "value": "حدّ ناقص في معادلة تفكيك ({{yValue}} فقط)"
+  },
+  "gameScreen.levelDescriptions.level4": {
+    "value": "حدّ ناقص في معادلة جمع ({{yValue}} فقط)"
+  },
+  "gameScreen.levelDescriptions.level5": {
+    "value": "حدّ ناقص في {{numberModelType}} ({{yValueMin}}-{{yValueMax}})"
+  },
+  "gameScreen.levelDescriptions.level6": {
+    "value": "حدّ ناقص في معادلة تفكيك ({{yValueMin}}-{{yValueMax}})"
+  },
+  "gameScreen.levelDescriptions.level7": {
+    "value": "حدّ أو مجموع ناقص في معادلة جمع ({{yValueMin}}-{{yValueMax}})"
+  },
+  "gameScreen.levelDescriptions.level8": {
+    "value": "معادلات على مستقيم الأعداد ({{yValueMin}}-{{yValueMax}})"
+  },
+  "gameScreen.infoDialog.levelWithDescription": {
+    "value": "المستوى {{level}}: {{description}}"
+  }
+}

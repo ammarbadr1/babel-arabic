@@ -1,0 +1,134 @@
+{
+  "ph-scale.title": {
+    "value": "مقياس pH"
+  },
+  "screen.macro": {
+    "value": "ماكرو"
+  },
+  "screen.micro": {
+    "value": "ميكرو"
+  },
+  "screen.mySolution": {
+    "value": "محلول مخصص"
+  },
+  "choice.milk": {
+    "value": "الحليب"
+  },
+  "choice.chickenSoup": {
+    "value": "حساء دجاج"
+  },
+  "choice.batteryAcid": {
+    "value": "حمض البطارية"
+  },
+  "choice.vomit": {
+    "value": "القيئ"
+  },
+  "choice.soda": {
+    "value": "المياه الغازية"
+  },
+  "choice.orangeJuice": {
+    "value": "عصير البرتقال"
+  },
+  "choice.coffee": {
+    "value": "القهوة"
+  },
+  "choice.spit": {
+    "value": "اللعاب"
+  },
+  "choice.blood": {
+    "value": "الدّم"
+  },
+  "choice.handSoap": {
+    "value": "صابون اليدين"
+  },
+  "choice.water": {
+    "value": "الماء"
+  },
+  "choice.drainCleaner": {
+    "value": "منظّف البالوعة"
+  },
+  "units.liters": {
+    "value": "لتر"
+  },
+  "units.moles": {
+    "value": "جزيء"
+  },
+  "units.molesPerLiter": {
+    "value": "جزيء/لتر"
+  },
+  "pattern.0value.1units": {
+    "value": "{0} {1}"
+  },
+  "pattern.H3O.OH.ratio": {
+    "value": "{{H3O}} / {{OH}} {{ratio}}"
+  },
+  "pH": {
+    "value": "pH"
+  },
+  "acidic": {
+    "value": "حمضي"
+  },
+  "basic": {
+    "value": "قاعدي"
+  },
+  "neutral": {
+    "value": "متعادل"
+  },
+  "concentration": {
+    "value": "التركيز"
+  },
+  "quantity": {
+    "value": "الكمية"
+  },
+  "particleCounts": {
+    "value": "أعداد الجسيمات"
+  },
+  "ratio": {
+    "value": "النسبة"
+  },
+  "linear": {
+    "value": "خطي"
+  },
+  "logarithmic": {
+    "value": "لوغاريتمي"
+  },
+  "offScale": {
+    "value": "بدون مقياس"
+  },
+  "keyboardHelpDialog.chooseASolute": {
+    "value": "اختر محلولاً"
+  },
+  "keyboardHelpDialog.solute": {
+    "value": "محلول"
+  },
+  "keyboardHelpDialog.solutes": {
+    "value": "محاليل"
+  },
+  "keyboardHelpDialog.moveThePHProbe": {
+    "value": "تحريك مسبار pH"
+  },
+  "keyboardHelpDialog.jumpPHProbe": {
+    "value": "الانتقال إلى مناطق داخل الكأس وحولها"
+  },
+  "keyboardHelpDialog.moveTheGraphIndicators": {
+    "value": "تحريك مؤشرات الخط البياني"
+  },
+  "keyboardHelpDialog.move": {
+    "value": "تحريك"
+  },
+  "keyboardHelpDialog.moveSlower": {
+    "value": "تحريك أبطأ"
+  },
+  "keyboardHelpDialog.adjustSpinner": {
+    "value": "تغيير القيمة"
+  },
+  "keyboardHelpDialog.spinnerHeading": {
+    "value": "ضبط pH"
+  },
+  "autoFill": {
+    "value": "ملء تلقائي"
+  },
+  "autoFillDescription": {
+    "value": "يصبّ تلقائياً بعض السائل من القطارة."
+  }
+}

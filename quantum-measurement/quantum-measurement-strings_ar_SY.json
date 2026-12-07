@@ -1,0 +1,278 @@
+{
+  "quantum-measurement.title": {
+    "value": "القياس الكمي"
+  },
+  "screen.coins": {
+    "value": "عملات معدنية"
+  },
+  "screen.photons": {
+    "value": "الفوتونات"
+  },
+  "screen.spin": {
+    "value": "يلف"
+  },
+  "screen.blochSphere": {
+    "value": "كرة بلوخ"
+  },
+  "atom": {
+    "value": "الذرة"
+  },
+  "atoms": {
+    "value": "الذرات"
+  },
+  "averagePolarization": {
+    "value": "الاستقطاب المتوسط"
+  },
+  "averagePolarizationRate": {
+    "value": "متوسط ​​معدل الاستقطاب"
+  },
+  "averagePolarizationDialog.title": {
+    "value": "تمثيل الاستقطاب المتوسط"
+  },
+  "averagePolarizationDialog.subTitle": {
+    "value": "في معادلة الاستقطاب المتوسط:"
+  },
+  "averagePolarizationDialog.numberOfPhotonsPatternPhrase": {
+    "value": "{{function}} - عدد الفوتونات التي تم اكتشافها بواسطة كاشف الاستقطاب {{direction}}"
+  },
+  "averagePolarizationDialog.totalNumberOfPhotonsPatternPhrase": {
+    "value": "{{function}} - العدد الإجمالي للفوتونات المكتشفة"
+  },
+  "averagePolarizationDialog.explanatoryParagraph": {
+    "value": "تُعطي المعادلة قيمةً تتراوح بين +1 و-1. تُمثل هذه القيمة متوسطًا مُرجّحًا لاستقطاب الفوتونات المُكتشفة، إذا عُيّن كل كشف للاستقطاب الرأسي بقيمة +1، وكل كشف للاستقطاب الأفقي بقيمة -1. يُمكن أيضًا تعيين هذه القيمة لتمثيل شعاع يقع بين +1 و-1."
+  },
+  "averagePolarizationRepresentation": {
+    "value": "تمثيل الاستقطاب الوسطي"
+  },
+  "coin": {
+    "value": "عملة"
+  },
+  "coinBias": {
+    "value": "تحيز العملة (الحالة)"
+  },
+  "custom": {
+    "value": "مخصص"
+  },
+  "decimalValues": {
+    "value": "القيم العشرية"
+  },
+  "eventsPerSecondPattern": {
+    "value": "{{value}}/ثا"
+  },
+  "expectationValue": {
+    "value": "قيمة التوقع"
+  },
+  "flip": {
+    "value": "اقلب"
+  },
+  "flipAndReveal": {
+    "value": "اقلب واكشف"
+  },
+  "fortyFiveDegrees": {
+    "value": "45 درجة"
+  },
+  "hide": {
+    "value": "اخفِ"
+  },
+  "horizontal": {
+    "value": "أفقي"
+  },
+  "identicalCoins": {
+    "value": "عملات متطابقة"
+  },
+  "initialOrientation": {
+    "value": "الاتجاه الابتدائي"
+  },
+  "basisState": {
+    "value": "الحالة الأساسية"
+  },
+  "H": {
+    "value": "H"
+  },
+  "itemToPreparePattern": {
+    "value": "{{item}} للتحضير"
+  },
+  "magneticField": {
+    "value": "الحقل المغنطيسي"
+  },
+  "manyPhotons": {
+    "value": "العديد من الفوتونات"
+  },
+  "mirror": {
+    "value": "مرآة"
+  },
+  "multipleCoinMeasurements": {
+    "value": "قياسات متعددة للعملات"
+  },
+  "nameAndAbbreviationPattern": {
+    "value": "{{name}} (<b>{{abbreviation}}</b>)"
+  },
+  "newCoin": {
+    "value": "عملة جديدة"
+  },
+  "observe": {
+    "value": "راقب"
+  },
+  "start": {
+    "value": "يبدأ"
+  },
+  "photonPolarizationAngle": {
+    "value": "زاوية استقطاب الفوتون"
+  },
+  "polarizationDetectorLabelPattern": {
+    "value": "كاشف استقطاب<br>{{orientation}}"
+  },
+  "polarizingBeamSplitter": {
+    "value": "مجزئ<br>حزمة<br>مستقطِب"
+  },
+  "propagation": {
+    "value": "الانتشار"
+  },
+  "propagationIntoPage": {
+    "value": "الانتشار<br>(في الصفحة)"
+  },
+  "classical": {
+    "value": "كلاسيكي"
+  },
+  "classicalCoin": {
+    "value": "عملة كلاسيكية"
+  },
+  "P": {
+    "value": "P"
+  },
+  "photonSource": {
+    "value": "مصدر الفوتون"
+  },
+  "preparedState": {
+    "value": "حالة الأستعداد"
+  },
+  "probability": {
+    "value": "احتمال"
+  },
+  "probabilityOfValuePattern": {
+    "value": "P({{value}})"
+  },
+  "numberOfCoinsPattern": {
+    "value": "N = {{number}}"
+  },
+  "quantum": {
+    "value": "كمومي"
+  },
+  "quantumCoinQuoted": {
+    "value": "عملة كمومية"
+  },
+  "reprepare": {
+    "value": "أعد التحضير"
+  },
+  "reprepareAndReveal": {
+    "value": "أعد التحضير وراقب"
+  },
+  "reveal": {
+    "value": "اكشف"
+  },
+  "singleCoinMeasurements": {
+    "value": "قياسات عملة واحدة"
+  },
+  "singlePhoton": {
+    "value": "فوتون واحد"
+  },
+  "spinStateToPrepare": {
+    "value": "حالة الدوران للتحضير"
+  },
+  "stateToPrepare": {
+    "value": "حالة الاستعداد"
+  },
+  "V": {
+    "value": "V"
+  },
+  "N": {
+    "value": "N"
+  },
+  "vectorRepresentation": {
+    "value": "تمثيل الأشعة"
+  },
+  "vertical": {
+    "value": "رَأسِيّ"
+  },
+  "SternGerlachMeasurements": {
+    "value": "قياسات ستيرن-جيرلاخ (SG)"
+  },
+  "sourceMode": {
+    "value": "وضع المصدر"
+  },
+  "spinSource": {
+    "value": "مصدر الدوران 1/2"
+  },
+  "total": {
+    "value": "المجموع"
+  },
+  "blochSphere": {
+    "value": "كرة بلوخ"
+  },
+  "unpolarized": {
+    "value": "غير مستقطب"
+  },
+  "unknownProbabilitySymbol": {
+    "value": "؟"
+  },
+  "projection": {
+    "value": "الإسقاط:"
+  },
+  "blockUp": {
+    "value": "كتلة لأعلى"
+  },
+  "blockDown": {
+    "value": "كتلة لأسفل"
+  },
+  "expectedPercentage": {
+    "value": "النسبة المئوية المتوقعة"
+  },
+  "none": {
+    "value": "لا أحد"
+  },
+  "lots": {
+    "value": "الكثير"
+  },
+  "experimentNPattern": {
+    "value": "التجربة {{number}} {{order}}"
+  },
+  "spinMeasurementAxis": {
+    "value": "محور قياس الدوران"
+  },
+  "basisColon": {
+    "value": "أساس:"
+  },
+  "polarAngleParenthesesSymbolPattern": {
+    "value": "الزاوية القطبية ({{symbol}})"
+  },
+  "azimuthalAngleParenthesesSymbolPattern": {
+    "value": "الزاوية السمتية ({{symbol}})"
+  },
+  "singleParticle": {
+    "value": "جسيم واحد"
+  },
+  "continuous": {
+    "value": "مستمر"
+  },
+  "behavior": {
+    "value": "سلوك"
+  },
+  "numberOfAtoms": {
+    "value": "عدد الذرات"
+  },
+  "measurementDelay": {
+    "value": "تأخير القياس (نانو ثا)"
+  },
+  "preferences.showGlobalPhase.title": {
+    "value": "عرض الطور العام"
+  },
+  "preferences.showGlobalPhase.description": {
+    "value": "عرض الطور العام للحالة الكمومية على شاشة كرة بلوخ"
+  },
+  "preferences.classicalCoinsStartHidden.title": {
+    "value": "العملات الكلاسيكية تبدأ مخفية"
+  },
+  "preferences.classicalCoinsStartHidden.description": {
+    "value": "اخفِ القطع النقدية الكلاسيكية بعد إعدادها"
+  }
+}

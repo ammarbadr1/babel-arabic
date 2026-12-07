@@ -1,0 +1,14 @@
+{
+  "beta-decay.title": {
+    "value": "تفكك بيتا"
+  },
+  "screen.singleAtom": {
+    "value": "ذرة واحدة"
+  },
+  "screen.multipleAtoms": {
+    "value": "ذرات متعددة"
+  },
+  "screen.decayRate": {
+    "value": "معدل التفكك"
+  }
+}

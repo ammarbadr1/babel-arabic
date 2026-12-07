@@ -1,0 +1,149 @@
+{
+  "collision-lab.title": {
+    "value": "مختبر التّصادُم"
+  },
+  "screen.intro": {
+    "value": "مقدِّمة"
+  },
+  "screen.explore1D": {
+    "value": "استكشاف في بعد واحد"
+  },
+  "screen.explore2D": {
+    "value": "استكشاف في بعدين"
+  },
+  "screen.inelastic": {
+    "value": "غير مرن"
+  },
+  "pattern.range": {
+    "value": "{{units}} {{max}} {{min}}"
+  },
+  "pattern.labelParenthesesUnits": {
+    "value": "{{label}} ({{units}})"
+  },
+  "pattern.valueUnits": {
+    "value": "{{units}}{{value}}"
+  },
+  "pattern.valueSpaceUnits": {
+    "value": "{{units}} {{value}}"
+  },
+  "pattern.symbolSubSymbol": {
+    "value": "{{symbol1}}<sub>{{symbol2}}</sub>"
+  },
+  "pattern.labelEqualsValueUnits": {
+    "value": "{{units}}{{value}} = {{label}}"
+  },
+  "pattern.labelEqualsValueSpaceUnits": {
+    "value": "{{units}} {{value}} = {{label}}"
+  },
+  "pattern.vectorSymbolEqualsValueSpaceUnits": {
+    "value": "|{{symbol}}| = {{value}} {{units}}"
+  },
+  "units.kilograms": {
+    "value": "كلغ"
+  },
+  "units.meters": {
+    "value": "م"
+  },
+  "units.seconds": {
+    "value": "ثا"
+  },
+  "units.metersPerSecond": {
+    "value": "م/ثا"
+  },
+  "units.kilogramMetersPerSecond": {
+    "value": "كغ م/ثا"
+  },
+  "units.percent": {
+    "value": "%"
+  },
+  "units.joules": {
+    "value": "جول"
+  },
+  "symbol.x": {
+    "value": "x"
+  },
+  "symbol.y": {
+    "value": "y"
+  },
+  "symbol.momentum": {
+    "value": "p"
+  },
+  "symbol.velocity": {
+    "value": "v"
+  },
+  "mass": {
+    "value": "الكتلة"
+  },
+  "position": {
+    "value": "الموقع"
+  },
+  "velocity": {
+    "value": "السرعة المتّجهة"
+  },
+  "momentum": {
+    "value": "كمية الحركة"
+  },
+  "path": {
+    "value": "المسار"
+  },
+  "total": {
+    "value": "المُحصّلة"
+  },
+  "elasticity": {
+    "value": "المرونة"
+  },
+  "inelastic": {
+    "value": "غير مرن"
+  },
+  "elastic": {
+    "value": "مرن"
+  },
+  "values": {
+    "value": "القِيَم"
+  },
+  "momentaDiagram": {
+    "value": "رسوم توضيحية لكميات الحركة"
+  },
+  "reflectingBorder": {
+    "value": "حاجز عاكس"
+  },
+  "kineticEnergy": {
+    "value": "الطاقة الحركية"
+  },
+  "centerOfMass": {
+    "value": "مركز الكتلة"
+  },
+  "constantSize": {
+    "value": "حجم ثابت"
+  },
+  "stick": {
+    "value": "التِصاق"
+  },
+  "slip": {
+    "value": "إنزلاق"
+  },
+  "moreData": {
+    "value": "بيانات أكثر"
+  },
+  "balls": {
+    "value": "الكرات"
+  },
+  "enter": {
+    "value": "Enter"
+  },
+  "returnBalls": {
+    "value": "أَعِد الكرات"
+  },
+  "changeInMomentum": {
+    "value": "التغيّر في كمية الحركة"
+  },
+  "custom": {
+    "value": "اختيارُالمسار"
+  },
+  "inelasticCollision": {
+    "value": "تصادم غير مرن"
+  },
+  "approximatePattern": {
+    "value": "{{value}}~"
+  }
+}

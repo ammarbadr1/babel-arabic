@@ -1,0 +1,38 @@
+{
+  "filterSlider.label": {
+    "value": "مرشّح اللّون"
+  },
+  "RgbBulbsModule.title": {
+    "value": "مصابيح ح خ ز"
+  },
+  "color-vision.title": {
+    "value": "رؤية اللّون"
+  },
+  "bulbSlider.label": {
+    "value": "لون المصباح"
+  },
+  "SingleBulbModule.title": {
+    "value": "مصباح وحيد"
+  },
+  "valuePercentPattern": {
+    "value": "{{value}}%"
+  },
+  "red": {
+    "value": "أحمر"
+  },
+  "green": {
+    "value": "أخضر"
+  },
+  "blue": {
+    "value": "أزرق"
+  },
+  "redLight": {
+    "value": "ضوء أحمر"
+  },
+  "greenLight": {
+    "value": "ضوء أخضر"
+  },
+  "blueLight": {
+    "value": "ضوء أزرق"
+  }
+}

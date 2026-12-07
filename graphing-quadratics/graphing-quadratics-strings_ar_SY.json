@@ -1,0 +1,83 @@
+{
+  "graphing-quadratics.title": {
+    "value": "رسم معادلات الدرجة الثانية"
+  },
+  "screen.explore": {
+    "value": "استكشف"
+  },
+  "screen.standardForm": {
+    "value": "الصيغة النظامية"
+  },
+  "screen.vertexForm": {
+    "value": "الصيغة التربيعية"
+  },
+  "screen.focusAndDirectrix": {
+    "value": "المحرق والدليل"
+  },
+  "vertex": {
+    "value": "الذروة"
+  },
+  "axisOfSymmetry": {
+    "value": "محور التناظر"
+  },
+  "roots": {
+    "value": "الجذور"
+  },
+  "coordinates": {
+    "value": "جملة المحاور"
+  },
+  "equations": {
+    "value": "معادلة"
+  },
+  "noRealRoots": {
+    "value": "جذور تخيلية"
+  },
+  "pointOnParabola": {
+    "value": "نقطة على القطع المكافئ"
+  },
+  "quadraticTerms": {
+    "value": "معاملات الدرجة الثانية"
+  },
+  "directrix": {
+    "value": "محور الدليل"
+  },
+  "focus": {
+    "value": "المحرق"
+  },
+  "x": {
+    "value": "x"
+  },
+  "y": {
+    "value": "y"
+  },
+  "a": {
+    "value": "a"
+  },
+  "b": {
+    "value": "b"
+  },
+  "c": {
+    "value": "c"
+  },
+  "h": {
+    "value": "h"
+  },
+  "k": {
+    "value": "k"
+  },
+  "p": {
+    "value": "p"
+  },
+  "coordinateUnknown": {
+    "value": "؟"
+  },
+  "keyboardHelpDialog.pointToolShortcuts": {
+    "value": "اختصارات أداة النقطة"
+  },
+  "keyboardHelpDialog.moveOffGrid": {
+    "value": "التحريك خارج الشبكة"
+  },
+  "keyboardHelpDialog.jumpToNextCurve": {
+    "value": "الانتقال إلى المنحني التالي"
+  }
+}

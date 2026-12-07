@@ -1,0 +1,83 @@
+{
+  "adjustableFit": {
+    "value": "تناسب قابل للتعديل"
+  },
+  "bestFit": {
+    "value": "الأنسب"
+  },
+  "cubic": {
+    "value": "مكعب"
+  },
+  "curve": {
+    "value": "منحنى"
+  },
+  "curve-fitting.title": {
+    "value": "منحنى المناسب"
+  },
+  "deviations": {
+    "value": "الانحرافات"
+  },
+  "equation": {
+    "value": "معادلة"
+  },
+  "linear": {
+    "value": "خطي"
+  },
+  "undefined": {
+    "value": "غير معرف"
+  },
+  "fEqualsNumberOfParametersPattern": {
+    "value": "{{fSymbol}} = عدد وسائط المواءمة (مثلاً {{fSymbol}} = 4 للمواءمة التكعيبية)"
+  },
+  "nEqualsNumberOfDataPointsPattern": {
+    "value": "{{nSymbol}} = عدد نقاط البيانات"
+  },
+  "deltaEqualsPattern": {
+    "value": "Δ<sub>{{y}}</sub> = {{deltaValue}}"
+  },
+  "pointCoordinatesPattern": {
+    "value": "({{xCoordinate}}, {{yCoordinate}})"
+  },
+  "theReducedChiSquaredStatisticIs": {
+    "value": "إحصاء مربع كاي المخفض هو:"
+  },
+  "quadratic": {
+    "value": "تربيعي"
+  },
+  "residuals": {
+    "value": "المخلفات"
+  },
+  "values": {
+    "value": "قيم"
+  },
+  "aSymbol": {
+    "value": "a"
+  },
+  "bSymbol": {
+    "value": "b"
+  },
+  "cSymbol": {
+    "value": "c"
+  },
+  "dSymbol": {
+    "value": "d"
+  },
+  "fSymbol": {
+    "value": "f"
+  },
+  "nSymbol": {
+    "value": "N"
+  },
+  "xSymbol": {
+    "value": "x"
+  },
+  "ySymbol": {
+    "value": "y"
+  },
+  "rSymbol": {
+    "value": "r"
+  },
+  "chiSymbol": {
+    "value": "X"
+  }
+}

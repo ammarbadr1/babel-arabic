@@ -1,0 +1,74 @@
+{
+  "sound-waves.title": {
+    "value": "الموجات الصوتية"
+  },
+  "screen.singleSource": {
+    "value": "المقدمة"
+  },
+  "screen.measure": {
+    "value": "يقيس"
+  },
+  "measure.clearWaves": {
+    "value": "أمواج صافية"
+  },
+  "screen.twoSource": {
+    "value": "مصدران"
+  },
+  "screen.reflection": {
+    "value": "انعكاس"
+  },
+  "atm": {
+    "value": "صراف آلي"
+  },
+  "zero": {
+    "value": "0.0"
+  },
+  "one": {
+    "value": "1.0"
+  },
+  "hzPattern": {
+    "value": "{{value}} هرتز"
+  },
+  "screen.airPressure": {
+    "value": "ضغط الهواء"
+  },
+  "audioControlPanel.title": {
+    "value": "عناصر التحكم في الصوت"
+  },
+  "audioControlPanel.audioEnabled": {
+    "value": "صوت المستمع"
+  },
+  "soundModeControlPanel.title": {
+    "value": "وضع الصوت"
+  },
+  "soundModeControlPanel.continuous": {
+    "value": "مستمر"
+  },
+  "soundModeControlPanel.pulse": {
+    "value": "نبض"
+  },
+  "soundModeControlPanel.firePulse": {
+    "value": "نبض النار"
+  },
+  "reflectionControlPanel.positionSlider": {
+    "value": "موضع الحائط"
+  },
+  "reflectionControlPanel.rotationSlider": {
+    "value": "زاوية الجدار"
+  },
+  "airDensityControlPanel.title": {
+    "value": "كثافة الهواء في الصندوق"
+  },
+  "airDensityControlPanel.reset": {
+    "value": "إعادة ضبط"
+  },
+  "amplitude": {
+    "value": "السعة"
+  },
+  "frequency": {
+    "value": "تكرار"
+  },
+  "meters": {
+    "value": "م"
+  }
+}

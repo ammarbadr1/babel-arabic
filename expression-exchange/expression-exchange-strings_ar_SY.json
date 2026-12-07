@@ -1,0 +1,50 @@
+{
+  "coinValues": {
+    "value": "قيم العملات المعدنية"
+  },
+  "done": {
+    "value": "تم انجازه"
+  },
+  "numberCentsPattern": {
+    "value": "{{number}} سنت"
+  },
+  "expression-exchange.title": {
+    "value": "استبدال العبارات الجبرية"
+  },
+  "explore": {
+    "value": "استكشف"
+  },
+  "basics": {
+    "value": "المبادئ"
+  },
+  "negatives": {
+    "value": "سالب"
+  },
+  "game": {
+    "value": "لعبة"
+  },
+  "myCollection": {
+    "value": "مجموعتي"
+  },
+  "allCoefficients": {
+    "value": "كل المعاملات"
+  },
+  "total": {
+    "value": "المجموع"
+  },
+  "variableValues": {
+    "value": "قيم المتغير"
+  },
+  "variables": {
+    "value": "المتغيرات"
+  },
+  "levelNumberPattern": {
+    "value": "المستوي {{levelNumber}}"
+  },
+  "next": {
+    "value": "التالي"
+  },
+  "youCompletedAllLevels": {
+    "value": "لقد أكملت \\ n جميع المستويات!"
+  }
+}

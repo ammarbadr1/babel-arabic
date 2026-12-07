@@ -1,0 +1,68 @@
+{
+  "capacitance": {
+    "value": "سعة المكثّف"
+  },
+  "conventional": {
+    "value": "اصطلاحي"
+  },
+  "currentDirection": {
+    "value": "اتجاه التيّار"
+  },
+  "barGraphs": {
+    "value": "رسم بياني بالأعمدة"
+  },
+  "capacitor-lab-basics.title": {
+    "value": "مختبر أساسيّات المكثّف"
+  },
+  "screen.capacitance": {
+    "value": "سعة المكثّف"
+  },
+  "screen.lightBulb": {
+    "value": "المصباح الكهربائي"
+  },
+  "electricField": {
+    "value": "الحقل الكهربائي"
+  },
+  "electrons": {
+    "value": "الإلكترونات"
+  },
+  "plateArea": {
+    "value": "مساحة اللوحة"
+  },
+  "topPlateCharge": {
+    "value": "شحنة اللوحة العليا"
+  },
+  "plateCharges": {
+    "value": "شحنات الألواح"
+  },
+  "separation": {
+    "value": "المسافة الفاصلة"
+  },
+  "storedEnergy": {
+    "value": "الطاقة المُختزَنة"
+  },
+  "voltage": {
+    "value": "التوتر"
+  },
+  "voltsPattern": {
+    "value": "{{value}} فولت"
+  },
+  "millimetersPattern": {
+    "value": "{{value}} مم"
+  },
+  "millimetersSquaredPattern": {
+    "value": "{{value}} مم<sup>2</sup>"
+  },
+  "picoJoulesPattern": {
+    "value": "{{value}} بيكو جول"
+  },
+  "picoFaradsPattern": {
+    "value": "{{value}} بيكو فاراد"
+  },
+  "picoCoulombsPattern": {
+    "value": "{{value}} بيكو كولوم"
+  },
+  "volts.unknown": {
+    "value": "؟"
+  }
+}

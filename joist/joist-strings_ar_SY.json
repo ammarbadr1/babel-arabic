@@ -504,5 +504,161 @@
         "newValue": "زيادة تباين الألوان لرؤية أفضل في الفصول الدراسية."
       }
     ]
+  },
+  "joist.title": {
+    "value": "عرض joist التجريبي"
+  },
+  "done": {
+    "value": "اكتمل"
+  },
+  "menuItem.options": {
+    "value": "خيارات ..."
+  },
+  "menuItem.outputLog": {
+    "value": "سجل المخرجات"
+  },
+  "menuItem.enhancedSound": {
+    "value": "صوت إضافي"
+  },
+  "menuItem.mailInputEventsLog": {
+    "value": "ارسل المدخلات عبر البريد الإلكتروني"
+  },
+  "menuItem.outputInputEventsLog": {
+    "value": "أحداث المدخلات والمخرجات"
+  },
+  "menuItem.submitInputEventsLog": {
+    "value": "إرسل المدخلات"
+  },
+  "menuItem.settings": {
+    "value": "إعدادات ..."
+  },
+  "title.settings": {
+    "value": "إعدادات"
+  },
+  "showPointers": {
+    "value": "عرض المؤشرات"
+  },
+  "privacyPolicy": {
+    "value": "سياسة الخصوصية"
+  },
+  "donateToPhet": {
+    "value": "تبرع لفت"
+  },
+  "license.title": {
+    "value": "رخصة"
+  },
+  "credits.leadDesign": {
+    "value": "تصميم العميل المحتمل: {0}"
+  },
+  "credits.softwareDevelopment": {
+    "value": "تطوير البرمجيات: {0}"
+  },
+  "credits.team": {
+    "value": "الفريق: {0}"
+  },
+  "credits.contributors": {
+    "value": "المساهمون: {0}"
+  },
+  "credits.qualityAssurance": {
+    "value": "ضمان الجودة: {0}"
+  },
+  "credits.graphicArts": {
+    "value": "فنون الرسومية: {0}"
+  },
+  "credits.soundDesign": {
+    "value": "تصميم الصوت: {0}"
+  },
+  "credits.translation": {
+    "value": "ترجمة"
+  },
+  "credits.thanks": {
+    "value": "شكرا"
+  },
+  "options.title": {
+    "value": "خيارات"
+  },
+  "ieErrorPage.platformError": {
+    "value": "خطأ في المنصّة"
+  },
+  "ieErrorPage.ieIsNotSupported": {
+    "value": "المتصفح Explorer غير مدعوم"
+  },
+  "ieErrorPage.useDifferentBrowser": {
+    "value": "الرجاء استخدام متصفح آخر لتشغيل هذه المحاكاة"
+  },
+  "preferences.tabs.general.title": {
+    "value": "عام"
+  },
+  "preferences.tabs.localization.languageSelection.title": {
+    "value": "اللغات"
+  },
+  "preferences.tabs.localization.languageSelection.description": {
+    "value": "غيّر اللغة لترجمة النص على الشاشة. الأوصاف الإضافية، إن وُجدت، تبقى باللغة الإنجليزية."
+  },
+  "preferences.tabs.localization.regionAndCulture.description": {
+    "value": "حدد تصوير الأشخاص أو الأماكن أو الأشياء في المحاكاة. ليس المقصود من الصور أن تمثل التنوع الكامل لمنطقة أو ثقافة ما."
+  },
+  "preferences.tabs.localization.regionAndCulture.africa": {
+    "value": "أفريقيا"
+  },
+  "preferences.tabs.localization.regionAndCulture.africaModest": {
+    "value": "أفريقيا (متواضعة)"
+  },
+  "preferences.tabs.localization.regionAndCulture.asia": {
+    "value": "آسيا"
+  },
+  "preferences.tabs.localization.regionAndCulture.latinAmerica": {
+    "value": "أمريكا اللاتينية"
+  },
+  "preferences.tabs.localization.regionAndCulture.oceania": {
+    "value": "أوقيانوسيا"
+  },
+  "preferences.tabs.localization.regionAndCulture.random": {
+    "value": "عشوائي"
+  },
+  "preferences.tabs.localization.regionAndCulture.unitedStatesOfAmerica": {
+    "value": "الولايات المتحدة الأمريكية"
+  },
+  "preferences.tabs.localization.regionAndCulture.portrayalSets.africa": {
+    "value": "أفريقيا"
+  },
+  "preferences.tabs.localization.regionAndCulture.portrayalSets.africaModest": {
+    "value": "أفريقيا (متواضعة)"
+  },
+  "preferences.tabs.localization.regionAndCulture.portrayalSets.asia": {
+    "value": "آسيا"
+  },
+  "preferences.tabs.localization.regionAndCulture.portrayalSets.latinAmerica": {
+    "value": "أمريكا اللاتينية"
+  },
+  "preferences.tabs.localization.regionAndCulture.portrayalSets.oceania": {
+    "value": "أوقيانوسيا"
+  },
+  "preferences.tabs.localization.regionAndCulture.portrayalSets.multicultural": {
+    "value": "متعدد الثقافات"
+  },
+  "preferences.tabs.localization.regionAndCulture.portrayalSets.unitedStatesOfAmerica": {
+    "value": "الولايات المتحدة الأمريكية"
+  },
+  "PhetButton.name": {
+    "value": "زر قائمة PhET"
+  },
+  "HomeButton.name": {
+    "value": "الزر الرئيسي"
+  },
+  "adaptedFrom": {
+    "value": "مقتبس من"
+  },
+  "titlePattern": {
+    "value": "{0} {1}"
+  },
+  "preferences.tabs.input.gestureControls.title": {
+    "value": "التحكم بالإيماءات"
+  },
+  "preferences.tabs.input.gestureControls.description": {
+    "value": "استخدم اللمس مع حركات سحب ونقرات مخصصة بدلاً من ذلك. لا يتوفر اللمس المباشر عند تفعيل التحكم بالإيماءات."
+  },
+  "preferences.tabs.general.simulationSpecificSettings": {
+    "value": "إعدادات خاصة بالمحاكاة"
   }
 }

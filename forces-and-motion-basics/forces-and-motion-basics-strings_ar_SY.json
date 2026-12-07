@@ -1,0 +1,161 @@
+{
+  "none": {
+    "value": "معدوم"
+  },
+  "force": {
+    "value": "القوة"
+  },
+  "values": {
+    "value": "القيم"
+  },
+  "redWins": {
+    "value": "الاحمر يفوز"
+  },
+  "frictionForce": {
+    "value": "قوة الاحتكاك"
+  },
+  "pause": {
+    "value": "قف"
+  },
+  "friction": {
+    "value": "الاحتكاك"
+  },
+  "forces-and-motion-basics.title": {
+    "value": "القوى و الحركة : الاوليات"
+  },
+  "leftForce": {
+    "value": "القوة اليسرى"
+  },
+  "appliedForce": {
+    "value": "القوة المؤثرة"
+  },
+  "rightForce": {
+    "value": "القوة اليمنى"
+  },
+  "pattern.0massUnitsKilograms": {
+    "value": "{0} كجم"
+  },
+  "pattern.0valueUnitsNewtons": {
+    "value": "{0} نيوتن"
+  },
+  "acceleration": {
+    "value": "التعجيل (التسارع)"
+  },
+  "pattern.0name.1valueUnitsAcceleration": {
+    "value": "{0}: {1} م/ث<sup>2</sup>"
+  },
+  "pattern.0name.1valueUnitsVelocity": {
+    "value": "{0} م/ث"
+  },
+  "lots": {
+    "value": "كثير"
+  },
+  "forces": {
+    "value": "القوى"
+  },
+  "netForce": {
+    "value": "القوة المحصلة"
+  },
+  "motion": {
+    "value": "الحركة"
+  },
+  "go": {
+    "value": "انطلق!"
+  },
+  "sumOfForcesEqualsZero": {
+    "value": "مجموع القوى = 0"
+  },
+  "blueWins": {
+    "value": "الازرق يفوز"
+  },
+  "sumOfForces": {
+    "value": "مجموع القوى"
+  },
+  "speed": {
+    "value": "السرعة"
+  },
+  "stopwatch": {
+    "value": "الميقاتية"
+  },
+  "return": {
+    "value": "العودة للبداية"
+  },
+  "masses": {
+    "value": "الكتل"
+  },
+  "pattern.0valueUnitsN": {
+    "value": "{0} نيوتن"
+  },
+  "unknownValueIndicator": {
+    "value": "؟"
+  },
+  "netForcePullerColors": {
+    "value": "ألوان الساحبين في القوة المحصلة"
+  },
+  "blueAndRed": {
+    "value": "أزرق وأحمر"
+  },
+  "purpleAndOrange": {
+    "value": "بنفسجي وبرتقالي"
+  },
+  "purpleWins": {
+    "value": "فاز البنفسجي!"
+  },
+  "orangeWins": {
+    "value": "فاز البرتقالي!"
+  },
+  "keyboardHelpDialog.fromAnywhereInScreen": {
+    "value": "من أي مكان في الشاشة"
+  },
+  "keyboardHelpDialog.startGame": {
+    "value": "بدء لعبة شد الحبل"
+  },
+  "keyboardHelpDialog.pauseGame": {
+    "value": "إيقاف لعبة شد الحبل مؤقتاً"
+  },
+  "keyboardHelpDialog.returnCartToCenter": {
+    "value": "إعادة العربة إلى المنتصف"
+  },
+  "keyboardHelpDialog.pullerNavigation": {
+    "value": "التنقل بين الساحبين"
+  },
+  "keyboardHelpDialog.selectPuller": {
+    "value": "تحديد ساحب"
+  },
+  "keyboardHelpDialog.grabPuller": {
+    "value": "إمساك الساحب المحدد"
+  },
+  "keyboardHelpDialog.moveGrabbedPuller": {
+    "value": "تحريك الساحب الممسوك"
+  },
+  "keyboardHelpDialog.dropPuller": {
+    "value": "إفلات الساحب"
+  },
+  "keyboardHelpDialog.objectNavigation": {
+    "value": "التنقل بين الأجسام"
+  },
+  "keyboardHelpDialog.selectObject": {
+    "value": "تحديد جسم"
+  },
+  "keyboardHelpDialog.grabObject": {
+    "value": "إمساك الجسم المحدد"
+  },
+  "keyboardHelpDialog.moveGrabbedObject": {
+    "value": "تحريك الجسم الممسوك"
+  },
+  "keyboardHelpDialog.dropObject": {
+    "value": "إفلات الجسم"
+  },
+  "keyboardHelpDialog.adjustAppliedForce": {
+    "value": "ضبط القوة المؤثرة"
+  },
+  "keyboardHelpDialog.zeroAppliedForce": {
+    "value": "جعل القوة المؤثرة صفراً"
+  },
+  "keyboardHelpDialog.returnToToolbox": {
+    "value": "الإعادة إلى صندوق الأدوات"
+  },
+  "keyboardHelpDialog.cancelMovement": {
+    "value": "إلغاء الحركة"
+  }
+}

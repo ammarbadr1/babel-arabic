@@ -1,0 +1,209 @@
+{
+  "build-a-nucleus.title": {
+    "value": "بناء نواة"
+  },
+  "screen.decay": {
+    "value": "التحللات الاشعاعية"
+  },
+  "screen.chartIntro": {
+    "value": "مقدمة عن الرسم البياني"
+  },
+  "protonsColon": {
+    "value": "بروتونات"
+  },
+  "neutronsColon": {
+    "value": "نترونات"
+  },
+  "seconds": {
+    "value": "الثواني"
+  },
+  "halfLifeColon": {
+    "value": "العمر النصفي"
+  },
+  "unknown": {
+    "value": "غير معروف"
+  },
+  "unknownSpacePattern": {
+    "value": "مجهول{{space}}"
+  },
+  "s": {
+    "value": "s"
+  },
+  "lessStable": {
+    "value": "اقل استقرارا"
+  },
+  "moreStable": {
+    "value": "اكثر استقرارا"
+  },
+  "halfLifeTimescale": {
+    "value": "الجدول الزمني للعمر النصفي"
+  },
+  "timeForLightToCrossANucleus": {
+    "value": "الزمن اللازم للضوء لعبور نواة"
+  },
+  "timeForLightToCrossAnAtom": {
+    "value": "الزمن اللازم للضوء لعبور ذرة"
+  },
+  "timeForLightToCrossOneThousandAtoms": {
+    "value": "الزمن اللازم للضوء لعبور 1000 ذرة"
+  },
+  "timeForSoundToTravelOneMillimeter": {
+    "value": "الزمن اللازم للصوت للانتقال 1mm"
+  },
+  "aBlinkOfAnEye": {
+    "value": "طرفة عين"
+  },
+  "oneMinute": {
+    "value": "دقيقة واحدة"
+  },
+  "oneYear": {
+    "value": "سنة واحدة"
+  },
+  "averageHumanLifespan": {
+    "value": "متوسط عمر الانسان"
+  },
+  "ageOfTheUniverse": {
+    "value": "عمر الكون"
+  },
+  "lifetimeOfLongestLivedStars": {
+    "value": "العمر الزمني لأطول النجوم عمرا"
+  },
+  "A": {
+    "value": "A"
+  },
+  "B": {
+    "value": "B"
+  },
+  "C": {
+    "value": "C"
+  },
+  "D": {
+    "value": "D"
+  },
+  "E": {
+    "value": "E"
+  },
+  "F": {
+    "value": "F"
+  },
+  "G": {
+    "value": "G"
+  },
+  "H": {
+    "value": "H"
+  },
+  "I": {
+    "value": "I"
+  },
+  "J": {
+    "value": "J"
+  },
+  "availableDecays": {
+    "value": "التحللات الاشعاعية المتاحة"
+  },
+  "proton": {
+    "value": "بروتون"
+  },
+  "neutronUppercase": {
+    "value": "نترون"
+  },
+  "neutronLowercase": {
+    "value": "نترون"
+  },
+  "electron": {
+    "value": "الكترون"
+  },
+  "positron": {
+    "value": "بوزيترون"
+  },
+  "alphaDecay": {
+    "value": "تحلل α"
+  },
+  "betaMinusDecay": {
+    "value": "انحلال بيتا-<sup>-</sup>"
+  },
+  "betaPlusDecay": {
+    "value": "تفكك β<sup>+</sup>"
+  },
+  "protonEmission": {
+    "value": "إنبعاث بروتون"
+  },
+  "neutronEmission": {
+    "value": "إنبعاث نترون"
+  },
+  "symbol": {
+    "value": "الرمز الكيميائي"
+  },
+  "stable": {
+    "value": "مستقر"
+  },
+  "unstable": {
+    "value": "غير مستقر"
+  },
+  "doesNotForm": {
+    "value": "لا يتكون"
+  },
+  "protons": {
+    "value": "بروتونات"
+  },
+  "neutronsUppercase": {
+    "value": "نترونات"
+  },
+  "neutronsLowercase": {
+    "value": "نترونات"
+  },
+  "nameMassPattern": {
+    "value": "{{name}} - {{mass}}"
+  },
+  "elementDoesNotFormPattern": {
+    "value": "{{nameMass}} {{doesNotForm}}"
+  },
+  "zeroParticlesDoesNotFormPattern": {
+    "value": "{{mass}} {{particleType}} {{doesNotForm}}"
+  },
+  "electronCloud": {
+    "value": "السحابة الإليكترونية"
+  },
+  "clusterOfNeutronsPattern": {
+    "value": "مجموعة من {{neutronNumber}} نترون"
+  },
+  "availableDecaysInfoPanelText": {
+    "value": "قد توجد تحللات أخرى، لكن التحللات المستخدمة هي الأكثر شيوعا. في حال عدم وجود تحلل إشعاعي معروف، لا يتم عرض اي تحلل متاح"
+  },
+  "energy": {
+    "value": "الطاقة"
+  },
+  "nuclearShellModel": {
+    "value": "نموذج القشرة النووية"
+  },
+  "partialNuclideChart": {
+    "value": "مخطط النويات الجزئية"
+  },
+  "axis.protonNumber": {
+    "value": "رقم البوترون"
+  },
+  "axis.neutronNumber": {
+    "value": "عدد النترونات"
+  },
+  "mostLikelyDecayType": {
+    "value": "نوع التحلل الأكثر شيوعاً"
+  },
+  "percentageInParenthesesPattern": {
+    "value": "({{decayLikelihoodPercent}}%)"
+  },
+  "magicNumbers": {
+    "value": "الأعداد السحرية"
+  },
+  "fullChartInfoPanelTextPattern": {
+    "value": "يتوفر مخطط تفاعلي كامل للنويدات وتفككاتها من مشروع Energy Education في جامعة كالغاري، انظر {{link}}."
+  },
+  "fullChartLowercase": {
+    "value": "المخطط الكامل"
+  },
+  "fullNuclideChart": {
+    "value": "مخطط النويات الكلي"
+  },
+  "fullChartCapitalized": {
+    "value": "المخطط الكامل"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tambo.title": {
+    "value": "عرض Tambo التجريبي"
+  },
+  "screen.simLikeComponents": {
+    "value": "مكونات شبيهة بالمحاكاة"
+  },
+  "screen.uiComponents": {
+    "value": "مكونات الواجهة"
+  },
+  "screen.testing": {
+    "value": "الاختبار"
+  }
+}

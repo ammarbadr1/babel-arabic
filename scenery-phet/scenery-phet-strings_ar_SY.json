@@ -284,5 +284,866 @@
         "newValue": "من أجل <b>امساك</b> أو <b>اطلاق</b>"
       }
     ]
+  },
+  "scenery-phet.title": {
+    "value": "عرض scenery-phet التجريبي"
+  },
+  "screen.buttons": {
+    "value": "الأزرار"
+  },
+  "screen.components": {
+    "value": "المكونات"
+  },
+  "screen.dialogs": {
+    "value": "نوافذ الحوار"
+  },
+  "screen.keyboard": {
+    "value": "لوحة المفاتيح"
+  },
+  "screen.sliders": {
+    "value": "المزالق"
+  },
+  "screen.spinners": {
+    "value": "أدوات التدوير العددي"
+  },
+  "WavelengthSlider.pattern_0wavelength_1units": {
+    "value": "{0} {1}"
+  },
+  "frequencyUnitsPattern": {
+    "value": "{{frequency}} تيرا هرتز"
+  },
+  "stopwatchValueUnitsPattern": {
+    "value": "{{value}} {{units}}"
+  },
+  "units_nm": {
+    "value": "نانومتر"
+  },
+  "shortCircuit": {
+    "value": "ماس كهربائي!"
+  },
+  "heat": {
+    "value": "تسخين"
+  },
+  "cool": {
+    "value": "تبريد"
+  },
+  "key.tab": {
+    "value": "زرTab في لوحة المفاتيح"
+  },
+  "key.shift": {
+    "value": "زرShift في لوحة المفاتيح"
+  },
+  "key.capsLock": {
+    "value": "زر Caps Lock فى لوحة المفاتيح"
+  },
+  "key.enter": {
+    "value": "ادخال"
+  },
+  "key.return": {
+    "value": "Enter"
+  },
+  "key.backspace": {
+    "value": "مسافة للخلف"
+  },
+  "key.delete": {
+    "value": "يمسح"
+  },
+  "key.space": {
+    "value": "مساحة"
+  },
+  "key.fn": {
+    "value": "زر Fn فى لوحة المفاتيح"
+  },
+  "key.pageUp": {
+    "value": "اعلى الصفحة"
+  },
+  "key.pageDown": {
+    "value": "أسفل الصفحة"
+  },
+  "key.home": {
+    "value": "الشاشة الرئيسية"
+  },
+  "key.end": {
+    "value": "النهاية"
+  },
+  "key.a": {
+    "value": "أ"
+  },
+  "key.b": {
+    "value": "B"
+  },
+  "key.c": {
+    "value": "ج"
+  },
+  "key.d": {
+    "value": "د"
+  },
+  "key.e": {
+    "value": "E"
+  },
+  "key.f": {
+    "value": "F"
+  },
+  "key.g": {
+    "value": "G"
+  },
+  "key.h": {
+    "value": "H"
+  },
+  "key.i": {
+    "value": "I"
+  },
+  "key.j": {
+    "value": "J"
+  },
+  "key.k": {
+    "value": "ك"
+  },
+  "key.l": {
+    "value": "ل"
+  },
+  "key.m": {
+    "value": "M"
+  },
+  "key.n": {
+    "value": "N"
+  },
+  "key.o": {
+    "value": "O"
+  },
+  "key.p": {
+    "value": "P"
+  },
+  "key.q": {
+    "value": "Q"
+  },
+  "key.r": {
+    "value": "ر"
+  },
+  "key.s": {
+    "value": "س"
+  },
+  "key.t": {
+    "value": "T"
+  },
+  "key.u": {
+    "value": "U"
+  },
+  "key.v": {
+    "value": "V"
+  },
+  "key.w": {
+    "value": "W"
+  },
+  "key.x": {
+    "value": "X"
+  },
+  "key.y": {
+    "value": "Y"
+  },
+  "key.z": {
+    "value": "Z"
+  },
+  "key.zero": {
+    "value": "0"
+  },
+  "key.one": {
+    "value": "1"
+  },
+  "key.two": {
+    "value": "2"
+  },
+  "key.three": {
+    "value": "3"
+  },
+  "key.four": {
+    "value": "4"
+  },
+  "key.five": {
+    "value": "5"
+  },
+  "key.six": {
+    "value": "6"
+  },
+  "key.seven": {
+    "value": "7"
+  },
+  "key.eight": {
+    "value": "8"
+  },
+  "key.nine": {
+    "value": "9"
+  },
+  "webglWarning.title": {
+    "value": "يعمل بجودة منخفضة للرسومات"
+  },
+  "webglWarning.body": {
+    "value": "WebGL غير ممكّن أو غير متوفر. اضغط لتتعلم المزيد"
+  },
+  "webglWarning.contextLossFailure": {
+    "value": "عذرًا ، لقد حدث خطأ في الرسومات"
+  },
+  "webglWarning.contextLossReload": {
+    "value": "اعادة تحميل"
+  },
+  "webglWarning.ie11StencilBody": {
+    "value": "قم بتحديث Internet Explorer عن طريق تثبيت تصحيحات Windows Update الموصى بها."
+  },
+  "keyboardHelpDialog.spinnerControls": {
+    "value": "عناصر تحكم الدوران"
+  },
+  "keyboardHelpDialog.jumpToMinimum": {
+    "value": "القفز إلى الحد الأدنى"
+  },
+  "keyboardHelpDialog.jumpToMaximum": {
+    "value": "القفز إلى الحد الأقصى"
+  },
+  "keyboardHelpDialog.spinner": {
+    "value": "دولاب دوار"
+  },
+  "keyboardHelpDialog.heatCoolControls": {
+    "value": "أدوات التحكم بالتسخين/التبريد"
+  },
+  "keyboardHelpDialog.maximumHeat": {
+    "value": "أقصى تسخين"
+  },
+  "keyboardHelpDialog.maximumCool": {
+    "value": "أقصى تبريد"
+  },
+  "keyboardHelpDialog.heatCoolOff": {
+    "value": "إيقاف"
+  },
+  "keyboardHelpDialog.generalNavigation": {
+    "value": "البحث العام"
+  },
+  "keyboardHelpDialog.moveToNextItem": {
+    "value": "انتقل إلى العنصر التالي"
+  },
+  "keyboardHelpDialog.moveToPreviousItem": {
+    "value": "انتقل إلى العنصر السابق"
+  },
+  "keyboardHelpDialog.or": {
+    "value": "أو"
+  },
+  "keyboardHelpDialog.hyphen": {
+    "value": "-"
+  },
+  "keyboardHelpDialog.grabOrReleaseHeadingPattern": {
+    "value": "أنتزع أو حرِّر{{thing}}"
+  },
+  "keyboardHelpDialog.grabOrReleaseLabelPattern": {
+    "value": "أمسك أو حرِّر{{thing}}"
+  },
+  "keyboardHelpDialog.comboBox.chooseAThingPattern": {
+    "value": "اختر {{thingTitle}}"
+  },
+  "keyboardHelpDialog.comboBox.headingString": {
+    "value": "افتح القائمة"
+  },
+  "keyboardHelpDialog.comboBox.popUpListPattern": {
+    "value": "1. قائمة منبثقة من {{thingPlural}}"
+  },
+  "keyboardHelpDialog.comboBox.moveThroughPattern": {
+    "value": "2. تحرك من خلال {{thingPlural}}"
+  },
+  "keyboardHelpDialog.comboBox.chooseNewPattern": {
+    "value": "3. اختر جديد {{thingSingular}}"
+  },
+  "keyboardHelpDialog.comboBox.closeWithoutChanging": {
+    "value": "4. إغلاق القائمة دون تغيير"
+  },
+  "keyboardHelpDialog.comboBox.options": {
+    "value": "خيارات"
+  },
+  "keyboardHelpDialog.comboBox.option": {
+    "value": "خيار"
+  },
+  "keyboardHelpDialog.moveDraggableItems": {
+    "value": "نقل العناصر القابلة للسحب"
+  },
+  "keyboardHelpDialog.move": {
+    "value": "يتحرك"
+  },
+  "keyboardHelpDialog.moveSlower": {
+    "value": "يتحرك بشكل أبطأ"
+  },
+  "keyboardHelpDialog.faucetControls.faucetControls": {
+    "value": "أدوات التحكم في الصنبور"
+  },
+  "keyboardHelpDialog.faucetControls.adjustFaucetFlow": {
+    "value": "ضبط تدفق الصنبور"
+  },
+  "keyboardHelpDialog.faucetControls.adjustInSmallerSteps": {
+    "value": "التعديل بخطوات أصغر"
+  },
+  "keyboardHelpDialog.faucetControls.adjustInLargerSteps": {
+    "value": "التعديل بخطوات أكبر"
+  },
+  "keyboardHelpDialog.faucetControls.closeFaucet": {
+    "value": "اغلاق الصنبور"
+  },
+  "keyboardHelpDialog.faucetControls.openFaucetFully": {
+    "value": "افتح الصنبور بالكامل"
+  },
+  "keyboardHelpDialog.faucetControls.openFaucetBriefly": {
+    "value": "افتح الصنبور لفترة وجيزة"
+  },
+  "keyboardHelpDialog.timingControls.timingControls": {
+    "value": "ضوابط التوقيت"
+  },
+  "keyboardHelpDialog.timingControls.pauseOrPlayAction": {
+    "value": "توقف مؤقتًا أو لعب الحركة"
+  },
+  "speed.normal": {
+    "value": "طبيعي"
+  },
+  "speed.slow": {
+    "value": "بطئ"
+  },
+  "speed.fast": {
+    "value": "سريع"
+  },
+  "symbol.ohms": {
+    "value": "Ω"
+  },
+  "symbol.resistivity": {
+    "value": "ρ"
+  },
+  "comboBoxDisplay.valueUnits": {
+    "value": "{{value}} {{units}}"
+  },
+  "wavelengthNMValuePattern": {
+    "value": "{0} نانومتر"
+  },
+  "measuringTapeReadoutPattern": {
+    "value": "{{distance}} {{units}}"
+  },
+  "wavelength": {
+    "value": "الطول الموجي"
+  },
+  "rulerCapitalized": {
+    "value": "مسطرة"
+  },
+  "ruler": {
+    "value": "مسطرة"
+  },
+  "zero": {
+    "value": "صفر"
+  },
+  "one": {
+    "value": "واحد"
+  },
+  "two": {
+    "value": "اثنان"
+  },
+  "three": {
+    "value": "ثلاثة"
+  },
+  "four": {
+    "value": "أربعة"
+  },
+  "five": {
+    "value": "خمسة"
+  },
+  "six": {
+    "value": "ستة"
+  },
+  "seven": {
+    "value": "سبعة"
+  },
+  "eight": {
+    "value": "ثمانية"
+  },
+  "nine": {
+    "value": "تسعة"
+  },
+  "ten": {
+    "value": "عشرة"
+  },
+  "offScaleIndicator.pointsOffScale": {
+    "value": "نقاط<br>خارج المقياس!"
+  },
+  "ResetAllButton.name": {
+    "value": "إعادة تعيين الكل"
+  },
+  "SoundToggleButton.name": {
+    "value": "تبديل الصوت"
+  },
+  "scientificNotation": {
+    "value": "{{value}} × {{base}}<sup>{{exponent}}</sup>"
+  },
+  "units.centimeters.symbol": {
+    "value": "سم"
+  },
+  "units.centimeters.symbolPattern": {
+    "value": "{{value}} سم"
+  },
+  "units.centimetersSquared.symbol": {
+    "value": "سم<sup>2</sup>"
+  },
+  "units.centimetersSquared.symbolPattern": {
+    "value": "{{value}} سم<sup>2</sup>"
+  },
+  "units.hertz.symbol": {
+    "value": "هرتز"
+  },
+  "units.hertz.symbolPattern": {
+    "value": "{{value}} هرتز"
+  },
+  "units.percent.symbol": {
+    "value": "%"
+  },
+  "units.percent.symbolPattern": {
+    "value": "{{value}}%"
+  },
+  "units.seconds.symbol": {
+    "value": "ثا"
+  },
+  "units.seconds.symbolPattern": {
+    "value": "{{value}} ثا"
+  },
+  "units.milliseconds.symbol": {
+    "value": "ميلي ثا"
+  },
+  "units.milliseconds.symbolPattern": {
+    "value": "{{value}} ميلي ثا"
+  },
+  "units.microseconds.symbol": {
+    "value": "ميكرو ثا"
+  },
+  "units.microseconds.symbolPattern": {
+    "value": "{{value}} ميكرو ثا"
+  },
+  "units.femtoseconds.symbol": {
+    "value": "فمتو ثا"
+  },
+  "units.femtoseconds.symbolPattern": {
+    "value": "{{value}} فمتو ثا"
+  },
+  "units.amperes.symbol": {
+    "value": "أمبير"
+  },
+  "units.amperes.symbolPattern": {
+    "value": "{{value}} أمبير"
+  },
+  "units.volts.symbol": {
+    "value": "فولت"
+  },
+  "units.volts.symbolPattern": {
+    "value": "{{value}} فولت"
+  },
+  "units.newtons.symbol": {
+    "value": "نيوتن"
+  },
+  "units.newtons.symbolPattern": {
+    "value": "{{value}} نيوتن"
+  },
+  "units.watts.symbol": {
+    "value": "واط"
+  },
+  "units.watts.symbolPattern": {
+    "value": "{{value}} واط"
+  },
+  "units.joules.symbol": {
+    "value": "جول"
+  },
+  "units.joules.symbolPattern": {
+    "value": "{{value}} جول"
+  },
+  "units.kelvin.symbol": {
+    "value": "كلفن"
+  },
+  "units.kelvin.symbolPattern": {
+    "value": "{{value}} كلفن"
+  },
+  "units.degrees.symbol": {
+    "value": "°"
+  },
+  "units.degrees.symbolPattern": {
+    "value": "{{value}} °"
+  },
+  "units.degreesCelsius.symbol": {
+    "value": "°س"
+  },
+  "units.degreesCelsius.symbolPattern": {
+    "value": "{{value}} °س"
+  },
+  "units.degreesFahrenheit.symbol": {
+    "value": "°ف"
+  },
+  "units.degreesFahrenheit.symbolPattern": {
+    "value": "{{value}} °ف"
+  },
+  "units.liters.symbol": {
+    "value": "ل"
+  },
+  "units.liters.symbolPattern": {
+    "value": "{{value}} ل"
+  },
+  "units.litersPerSecond.symbol": {
+    "value": "ل/ثا"
+  },
+  "units.litersPerSecond.symbolPattern": {
+    "value": "{{value}} ل/ثا"
+  },
+  "units.meters.symbol": {
+    "value": "م"
+  },
+  "units.meters.symbolPattern": {
+    "value": "{{value}} م"
+  },
+  "units.metersPerSecond.symbol": {
+    "value": "م/ثا"
+  },
+  "units.metersPerSecond.symbolPattern": {
+    "value": "{{value}} م/ثا"
+  },
+  "units.metersPerSecondSquared.symbol": {
+    "value": "م/ثا<sup>2</sup>"
+  },
+  "units.metersPerSecondSquared.symbolPattern": {
+    "value": "{{value}} م/ثا<sup>2</sup>"
+  },
+  "units.metersPerSecondPerSecond.symbol": {
+    "value": "م/ثا/ثا"
+  },
+  "units.metersPerSecondPerSecond.symbolPattern": {
+    "value": "{{value}} م/ثا/ثا"
+  },
+  "units.grams.symbol": {
+    "value": "غ"
+  },
+  "units.grams.symbolPattern": {
+    "value": "{{value}} غ"
+  },
+  "units.kilograms.symbol": {
+    "value": "كغ"
+  },
+  "units.kilograms.symbolPattern": {
+    "value": "{{value}} كغ"
+  },
+  "units.kilogramsPerLiter.symbol": {
+    "value": "كغ/ل"
+  },
+  "units.kilogramsPerLiter.symbolPattern": {
+    "value": "{{value}} كغ/ل"
+  },
+  "units.kilogramsPerCubicMeter.symbol": {
+    "value": "كغ/م<sup>3</sup>"
+  },
+  "units.kilogramsPerCubicMeter.symbolPattern": {
+    "value": "{{value}} كغ/م<sup>3</sup>"
+  },
+  "units.kilopascals.symbol": {
+    "value": "كيلو باسكال"
+  },
+  "units.kilopascals.symbolPattern": {
+    "value": "{{value}} كيلو باسكال"
+  },
+  "units.nanometers.symbol": {
+    "value": "نانومتر"
+  },
+  "units.nanometers.symbolPattern": {
+    "value": "{{value}} نانومتر"
+  },
+  "units.nanometersPerPicosecond.symbol": {
+    "value": "نانومتر/بيكو ثا"
+  },
+  "units.nanometersPerPicosecond.symbolPattern": {
+    "value": "{{value}} نانومتر/بيكو ثا"
+  },
+  "units.kilometersPerSecond.symbol": {
+    "value": "كم/ثا"
+  },
+  "units.kilometersPerSecond.symbolPattern": {
+    "value": "{{value}} كم/ثا"
+  },
+  "units.picometers.symbol": {
+    "value": "بيكومتر"
+  },
+  "units.picometers.symbolPattern": {
+    "value": "{{value}} بيكومتر"
+  },
+  "units.picometersPerSecond.symbol": {
+    "value": "بيكومتر/ثا"
+  },
+  "units.picometersPerSecond.symbolPattern": {
+    "value": "{{value}} بيكومتر/ثا"
+  },
+  "units.picometersPerSecondSquared.symbol": {
+    "value": "بيكومتر/ثا<sup>2</sup>"
+  },
+  "units.picometersPerSecondSquared.symbolPattern": {
+    "value": "{{value}} بيكومتر/ثا<sup>2</sup>"
+  },
+  "units.nanoseconds.symbol": {
+    "value": "نانو ثا"
+  },
+  "units.nanoseconds.symbolPattern": {
+    "value": "{{value}} نانو ثا"
+  },
+  "units.picoseconds.symbol": {
+    "value": "بيكو ثا"
+  },
+  "units.picoseconds.symbolPattern": {
+    "value": "{{value}} بيكو ثا"
+  },
+  "units.molarAbsorptivity.symbol": {
+    "value": "ل/(مول·سم)"
+  },
+  "units.molarAbsorptivity.symbolPattern": {
+    "value": "{{value}} ل/(مول·سم)"
+  },
+  "units.ohms.symbol": {
+    "value": "أوم"
+  },
+  "units.ohms.symbolPattern": {
+    "value": "{{value}} أوم"
+  },
+  "units.ohmCentimeters.symbol": {
+    "value": "أوم·سم"
+  },
+  "units.ohmCentimeters.symbolPattern": {
+    "value": "{{value}} أوم·سم"
+  },
+  "units.millivolts.symbol": {
+    "value": "ميلي فولت"
+  },
+  "units.millivolts.symbolPattern": {
+    "value": "{{value}} ميلي فولت"
+  },
+  "units.milliamperes.symbol": {
+    "value": "ميلي أمبير"
+  },
+  "units.milliamperes.symbolPattern": {
+    "value": "{{value}} ميلي أمبير"
+  },
+  "units.microamperes.symbol": {
+    "value": "ميكرو أمبير"
+  },
+  "units.microamperes.symbolPattern": {
+    "value": "{{value}} ميكرو أمبير"
+  },
+  "units.farads.symbol": {
+    "value": "فاراد"
+  },
+  "units.farads.symbolPattern": {
+    "value": "{{value}} فاراد"
+  },
+  "units.webers.symbol": {
+    "value": "ويبر"
+  },
+  "units.webers.symbolPattern": {
+    "value": "{{value}} ويبر"
+  },
+  "units.gauss.symbol": {
+    "value": "غاوس"
+  },
+  "units.gauss.symbolPattern": {
+    "value": "{{value}} غاوس"
+  },
+  "units.pascalSeconds.symbol": {
+    "value": "باسكال·ثا"
+  },
+  "units.pascalSeconds.symbolPattern": {
+    "value": "{{value}} باسكال·ثا"
+  },
+  "units.newtonsPerMeter.symbol": {
+    "value": "نيوتن/م"
+  },
+  "units.newtonsPerMeter.symbolPattern": {
+    "value": "{{value}} نيوتن/م"
+  },
+  "units.newtonSecondsPerMeter.symbol": {
+    "value": "نيوتن·ثا/م"
+  },
+  "units.newtonSecondsPerMeter.symbolPattern": {
+    "value": "{{value}} نيوتن·ثا/م"
+  },
+  "units.moles.symbol": {
+    "value": "مول"
+  },
+  "units.moles.symbolPattern": {
+    "value": "{{value}} مول"
+  },
+  "units.molesPerSecond.symbol": {
+    "value": "مول/ثا"
+  },
+  "units.molesPerSecond.symbolPattern": {
+    "value": "{{value}} مول/ثا"
+  },
+  "units.molar.symbol": {
+    "value": "مول/ل"
+  },
+  "units.molar.symbolPattern": {
+    "value": "{{value}} مول/ل"
+  },
+  "units.molesPerLiter.symbol": {
+    "value": "مول/ل"
+  },
+  "units.molesPerLiter.symbolPattern": {
+    "value": "{{value}} مول/ل"
+  },
+  "units.radians.symbol": {
+    "value": "راديان"
+  },
+  "units.radians.symbolPattern": {
+    "value": "{{value}} راديان"
+  },
+  "units.radiansPerSecond.symbol": {
+    "value": "راديان/ثا"
+  },
+  "units.radiansPerSecond.symbolPattern": {
+    "value": "{{value}} راديان/ثا"
+  },
+  "units.radiansPerSecondSquared.symbol": {
+    "value": "راديان/ثا<sup>2</sup>"
+  },
+  "units.radiansPerSecondSquared.symbolPattern": {
+    "value": "{{value}} راديان/ثا<sup>2</sup>"
+  },
+  "units.years.symbol": {
+    "value": "سنة"
+  },
+  "units.years.symbolPattern": {
+    "value": "{{value}} سنة"
+  },
+  "units.astronomicalUnits.symbol": {
+    "value": "و.ف"
+  },
+  "units.astronomicalUnits.symbolPattern": {
+    "value": "{{value}} و.ف"
+  },
+  "units.astronomicalUnitsSquared.symbol": {
+    "value": "و.ف<sup>2</sup>"
+  },
+  "units.astronomicalUnitsSquared.symbolPattern": {
+    "value": "{{value}} و.ف<sup>2</sup>"
+  },
+  "units.viewCoordinatesPerSecond.symbol": {
+    "value": "إحداثيات العرض/ثا"
+  },
+  "units.viewCoordinatesPerSecond.symbolPattern": {
+    "value": "{{value}} إحداثيات العرض/ثا"
+  },
+  "units.atomicMassUnits.symbol": {
+    "value": "و.ك.ذ"
+  },
+  "units.atomicMassUnits.symbolPattern": {
+    "value": "{{value}} و.ك.ذ"
+  },
+  "units.coulombs.symbol": {
+    "value": "كولوم"
+  },
+  "units.coulombs.symbolPattern": {
+    "value": "{{value}} كولوم"
+  },
+  "units.cubicMeters.symbol": {
+    "value": "م<sup>3</sup>"
+  },
+  "units.cubicMeters.symbolPattern": {
+    "value": "{{value}} م<sup>3</sup>"
+  },
+  "units.cubicPicometers.symbol": {
+    "value": "بيكومتر<sup>3</sup>"
+  },
+  "units.cubicPicometers.symbolPattern": {
+    "value": "{{value}} بيكومتر<sup>3</sup>"
+  },
+  "units.electronVolt.symbol": {
+    "value": "إلكترون فولت"
+  },
+  "units.electronVolt.symbolPattern": {
+    "value": "{{value}} إلكترون فولت"
+  },
+  "units.millimeters.symbol": {
+    "value": "مم"
+  },
+  "units.millimeters.symbolPattern": {
+    "value": "{{value}} مم"
+  },
+  "units.micrometers.symbol": {
+    "value": "ميكرومتر"
+  },
+  "units.micrometers.symbolPattern": {
+    "value": "{{value}} ميكرومتر"
+  },
+  "units.particlesPerPicosecond.symbol": {
+    "value": "جسيم/بيكو ثا"
+  },
+  "units.particlesPerPicosecond.symbolPattern": {
+    "value": "{{value}} جسيم/بيكو ثا"
+  },
+  "units.photonsPerSecond.symbol": {
+    "value": "فوتون/ثا"
+  },
+  "units.photonsPerSecond.symbolPattern": {
+    "value": "{{value}} فوتون/ثا"
+  },
+  "units.revolutionsPerMinute.symbol": {
+    "value": "دورة/د"
+  },
+  "units.revolutionsPerMinute.symbolPattern": {
+    "value": "{{value}} دورة/د"
+  },
+  "units.atmospheres.symbol": {
+    "value": "جو"
+  },
+  "units.atmospheres.symbolPattern": {
+    "value": "{{value}} جو"
+  },
+  "units.kilogramMetersPerSecond.symbol": {
+    "value": "كغ·م/ثا"
+  },
+  "units.kilogramMetersPerSecond.symbolPattern": {
+    "value": "{{value}} كغ·م/ثا"
+  },
+  "units.picometersPerPicosecond.symbol": {
+    "value": "بيكومتر/بيكو ثا"
+  },
+  "units.picometersPerPicosecond.symbolPattern": {
+    "value": "{{value}} بيكومتر/بيكو ثا"
+  },
+  "units.electronMasses.symbol": {
+    "value": "كتلة إلكترون"
+  },
+  "units.electronMasses.symbolPattern": {
+    "value": "{{value}} كتلة إلكترون"
+  },
+  "units.electronVolts.symbol": {
+    "value": "إلكترون فولت"
+  },
+  "units.electronVolts.symbolPattern": {
+    "value": "{{value}} إلكترون فولت"
+  },
+  "units.electronVoltsPerNanometerSquared.symbol": {
+    "value": "إلكترون فولت/نانومتر<sup>2</sup>"
+  },
+  "units.electronVoltsPerNanometerSquared.symbolPattern": {
+    "value": "{{value}} إلكترون فولت/نانومتر<sup>2</sup>"
+  },
+  "units.inverseFemtoseconds.symbol": {
+    "value": "فمتو ثا<sup>-1</sup>"
+  },
+  "units.inverseFemtoseconds.symbolPattern": {
+    "value": "{{value}} فمتو ثا<sup>-1</sup>"
+  },
+  "units.inverseNanometers.symbol": {
+    "value": "نانومتر<sup>-1</sup>"
+  },
+  "units.inverseNanometers.symbolPattern": {
+    "value": "{{value}} نانومتر<sup>-1</sup>"
+  },
+  "units.inverseSquareRootNanometers.symbol": {
+    "value": "نانومتر<sup>-1/2</sup>"
+  },
+  "units.inverseSquareRootNanometers.symbolPattern": {
+    "value": "{{value}} نانومتر<sup>-1/2</sup>"
+  },
+  "units.voltsPerNanometer.symbol": {
+    "value": "فولت/نانومتر"
+  },
+  "units.voltsPerNanometer.symbolPattern": {
+    "value": "{{value}} فولت/نانومتر"
   }
 }

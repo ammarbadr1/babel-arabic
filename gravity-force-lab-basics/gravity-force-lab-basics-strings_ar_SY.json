@@ -1,0 +1,26 @@
+{
+  "gravity-force-lab-basics.title": {
+    "value": "مختبر قوة الجاذبية: الأساسيات"
+  },
+  "mass1Label": {
+    "value": "الكتلة 1"
+  },
+  "mass2Label": {
+    "value": "الكتلة 2"
+  },
+  "distanceUnitsPattern": {
+    "value": "{{distance}} كم"
+  },
+  "distance": {
+    "value": "المسافة"
+  },
+  "billionKg": {
+    "value": "مليار كغ"
+  },
+  "mass1ControlLabel": {
+    "value": "الكتلة 1"
+  },
+  "mass2ControlLabel": {
+    "value": "الكتلة 2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "circuit-construction-kit-ac.title": {
+    "value": "ادوات بناء الدائرة: AC"
+  },
+  "screen.ac-voltage": {
+    "value": "توتر AC"
+  },
+  "screen.rlc": {
+    "value": "RLC"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  }
+}

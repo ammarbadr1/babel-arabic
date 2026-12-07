@@ -1,0 +1,212 @@
+{
+  "least-squares-regression.title": {
+    "value": "انحدار المربعات الصغرى"
+  },
+  "bestFitLine": {
+    "value": "أفضل توافُق للخط المستقيم"
+  },
+  "myLine": {
+    "value": "خطّي"
+  },
+  "residuals": {
+    "value": "الفروق"
+  },
+  "squaredResiduals": {
+    "value": "الفروق المربعة"
+  },
+  "sum": {
+    "value": "المجموع"
+  },
+  "a": {
+    "value": "أ"
+  },
+  "b": {
+    "value": "ب"
+  },
+  "symbol.x": {
+    "value": "س"
+  },
+  "symbol.y": {
+    "value": "ص"
+  },
+  "sourcePattern": {
+    "value": "المصدر: {0}"
+  },
+  "symbol.r": {
+    "value": "ر"
+  },
+  "correlationCoefficient": {
+    "value": "معامل الارتباط"
+  },
+  "custom.graphTitle": {
+    "value": "تخصيص"
+  },
+  "temperatureFahrenheitLatitude.graphTitle": {
+    "value": "درجة الحرارة (˚ف) مقابل خط العرض"
+  },
+  "temperatureFahrenheitLatitude.xAxisTitle": {
+    "value": "خط العرض"
+  },
+  "temperatureFahrenheitLatitude.yAxisTitle": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير(˚ف)"
+  },
+  "temperatureFahrenheitLatitude.reference": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير في خمسين مدن أمريكية كبرى مقارنة بخطوط العرض فيها"
+  },
+  "temperatureFahrenheitLongitude.graphTitle": {
+    "value": "درجة الحرارة (˚ف)  مقابل خط الطول"
+  },
+  "temperatureFahrenheitLongitude.xAxisTitle": {
+    "value": "خط الطو"
+  },
+  "temperatureFahrenheitLongitude.yAxisTitle": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير(˚ف)"
+  },
+  "temperatureFahrenheitLongitude.reference": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير في خمسين مدن أمريكية كبرى مقارنة بخطوط الطول فيها"
+  },
+  "temperatureCelsiusLatitude.graphTitle": {
+    "value": "درجة الحرارة (˚م) مقابل خط العرض"
+  },
+  "temperatureCelsiusLatitude.xAxisTitle": {
+    "value": "خط العرض"
+  },
+  "temperatureCelsiusLatitude.yAxisTitle": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير(˚م)"
+  },
+  "temperatureCelsiusLatitude.reference": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير في خمسين مدن أمريكية كبرى مقارنة بخطوط العرض فيها"
+  },
+  "temperatureCelsiusLongitude.graphTitle": {
+    "value": "درجة الحرارة (˚م) مقابل خط الطول"
+  },
+  "temperatureCelsiusLongitude.xAxisTitle": {
+    "value": "خط الطول"
+  },
+  "temperatureCelsiusLongitude.yAxisTitle": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير(˚م)"
+  },
+  "temperatureCelsiusLongitude.reference": {
+    "value": "متوسط درجة الحرارة خلال شهر يناير في خمسين مدن أمريكية كبرى مقارنة بخطوط الطول فيها"
+  },
+  "spendingSalary.graphTitle": {
+    "value": "المصاريف مقابل الرواتب"
+  },
+  "spendingSalary.xAxisTitle": {
+    "value": "متوسط راتب المعلّم (دأ) بالآلاف"
+  },
+  "spendingSalary.yAxisTitle": {
+    "value": "متوسط الإنفاق لكل طالب (دأ) بالآلاف"
+  },
+  "spendingSalary.reference": {
+    "value": "متوسط المصاريف للطالب مقارنة ب متوسط دخل المعلّم في خمسين مدن أمريكية كبرى في عام ١٩٨٦"
+  },
+  "wageYear.graphTitle": {
+    "value": "الحد الأدنى للأجور مقابل الزمن"
+  },
+  "wageYear.xAxisTitle": {
+    "value": "السنوات منذ عام ١٩٤٧"
+  },
+  "wageYear.yAxisTitle": {
+    "value": "الحد الأدنى للأجور(دأ) بعد تعديل التضخُم"
+  },
+  "wageYear.reference": {
+    "value": "الحد الأدنى للأجورفي الولايات المتحدة الأمريكية منذ عام ١٩٤٧ حتى عام ٢٠٠٥ بعد تعديل التضخُم"
+  },
+  "mortalityYear.graphTitle": {
+    "value": "معدّل وفيات خروف مقابل الزمن"
+  },
+  "mortalityYear.xAxisTitle": {
+    "value": "السنوات منذ عام ١٩٧٤"
+  },
+  "mortalityYear.yAxisTitle": {
+    "value": "عدد وفيات خروف البحر"
+  },
+  "mortalityYear.reference": {
+    "value": "إجمالي الوفيات خرف البحر في ولاية فلوريدا منذ عام ١٩٧٤ حتى عام ٢٠٠٤"
+  },
+  "userYear.graphTitle": {
+    "value": "مستخدمي الانترنت مقابل الزمن"
+  },
+  "userYear.xAxisTitle": {
+    "value": "السنوات منذ عام ١٩٩٠"
+  },
+  "userYear.yAxisTitle": {
+    "value": "إجمالي مستخدمي الإنترنت (بالمليارات)"
+  },
+  "userYear.reference": {
+    "value": "إجمالي مستخدمي الإنترنت في كافة أنحاء العالم منذ عام ١٩٩٠ حتى عام ٢٠١٠"
+  },
+  "gasolineYear.graphTitle": {
+    "value": "سعر الوقود الأمريكي مقابل الزمن"
+  },
+  "gasolineYear.xAxisTitle": {
+    "value": "السنوات منذ عام ١٩٧٦"
+  },
+  "gasolineYear.yAxisTitle": {
+    "value": "سعر الجالون (دأ)"
+  },
+  "gasolineYear.reference": {
+    "value": "متوسط سعر البنزين السنوي منذ عام ١٩٧٩ ىحتى عام ٢٠١٤ ، غير معدّل للتضخم."
+  },
+  "lifeTV.graphTitle": {
+    "value": "متوسط العمر المتوقع مقابل أجهزة التلفاز"
+  },
+  "lifeTV.xAxisTitle": {
+    "value": "متوسط عدد الأشخاص لكل تلفاز"
+  },
+  "lifeTV.yAxisTitle": {
+    "value": "العمر المتوقع (سنة/ سنوات)"
+  },
+  "lifeTV.reference": {
+    "value": "يتم مقارنة متوسط العمر المتوقع في ٤٠ دولة مع متوسط عدد الأشخاص لكل تلفاز في هذه الدولة."
+  },
+  "speedDistance.graphTitle": {
+    "value": "السرعة المدارية مقابل المسافة من الشمس"
+  },
+  "speedDistance.xAxisTitle": {
+    "value": "المسافة من الشمس (أي)"
+  },
+  "speedDistance.yAxisTitle": {
+    "value": "متوسط السرعة المدارية (كلم/ ث)"
+  },
+  "speedDistance.reference": {
+    "value": "السرعة المدارية للكوكب عن البُعد من الشمس"
+  },
+  "temperatureFahrenheitChirp.graphTitle": {
+    "value": "درجة الحرارة (˚ف) مقابل زقزقة الصرصور الليلي"
+  },
+  "temperatureFahrenheitChirp.xAxisTitle": {
+    "value": "عدد زقزقات الصرصور الليلي في ١٥ ثانية"
+  },
+  "temperatureFahrenheitChirp.yAxisTitle": {
+    "value": "درجة الحرارة (˚ف)"
+  },
+  "temperatureFahrenheitChirp.reference": {
+    "value": "عدد زقزقة الصرصور الليلي في فترة زمنية مقدارها ١٥ ثانية مقارنةً بدرجة الحرارة في نفس الوقت"
+  },
+  "temperatureCelsiusChirp.graphTitle": {
+    "value": "درجة الحرارة (˚م) مقابل زقزقة الصرصور الليلي"
+  },
+  "temperatureCelsiusChirp.xAxisTitle": {
+    "value": "عدد زقزقات الصرصور الليلي في ١٥ ثانية"
+  },
+  "temperatureCelsiusChirp.yAxisTitle": {
+    "value": "درجة الحرارة (˚م)"
+  },
+  "temperatureCelsiusChirp.reference": {
+    "value": "عدد زقزقة الصرصور الليلي في فترة زمنية مقدارها ١٥ ثانية مقارنةً بدرجة الحرارة في نفس الوقت"
+  },
+  "heightShoe.graphTitle": {
+    "value": "طول القامة مقابل حجم الحذاء"
+  },
+  "heightShoe.xAxisTitle": {
+    "value": "حجم الحذاء (طبقاً للمقياس الأمريكي)"
+  },
+  "heightShoe.yAxisTitle": {
+    "value": "طول القامة (بوصة)"
+  },
+  "heightShoe.reference": {
+    "value": "حجم الحذاء المستخدم للتنبؤ بطول القامة"
+  }
+}

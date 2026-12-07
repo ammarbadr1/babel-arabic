@@ -1,0 +1,128 @@
+{
+  "build-an-atom.title": {
+    "value": "بناء الذرة"
+  },
+  "ion": {
+    "value": "أيون"
+  },
+  "stableSlashUnstable": {
+    "value": "أظهر مستقر/غير مستقر"
+  },
+  "symbol": {
+    "value": "الرمز"
+  },
+  "findTheElement": {
+    "value": ":أوجد العنصر"
+  },
+  "massNumber": {
+    "value": "العدد الكتلي"
+  },
+  "atom": {
+    "value": "ذرة"
+  },
+  "netCharge": {
+    "value": "الشحنة الإجمالية"
+  },
+  "element": {
+    "value": "العنصر"
+  },
+  "model": {
+    "value": "نموذج:"
+  },
+  "shells": {
+    "value": "مدارات"
+  },
+  "cloud": {
+    "value": "سحابة"
+  },
+  "whatIsTheMassNumber": {
+    "value": "ما<br>العدد الكتلي؟<br>"
+  },
+  "whatIsTheTotalCharge": {
+    "value": "ما<br>الشحنة الكلية؟<br>"
+  },
+  "electronsColon": {
+    "value": "إلكترونات:"
+  },
+  "electronsColonPattern": {
+    "value": "إلكترونات: {0}"
+  },
+  "game": {
+    "value": "لعبة"
+  },
+  "neutralAtom": {
+    "value": "ذرة محايدة"
+  },
+  "neutralSlashIon": {
+    "value": "أظهر محايد/أيون"
+  },
+  "neutrons": {
+    "value": "نترونات"
+  },
+  "periodicTable": {
+    "value": "الجدول الدوري"
+  },
+  "protonsColon": {
+    "value": "بروتونات:"
+  },
+  "protonsColonPattern": {
+    "value": "بروتونات: {0}"
+  },
+  "neutronsColon": {
+    "value": "نترونات:"
+  },
+  "neutronsColonPattern": {
+    "value": "نيترونات: {0}"
+  },
+  "electrons": {
+    "value": "إلكترونات"
+  },
+  "isIt": {
+    "value": ": هل هو"
+  },
+  "protons": {
+    "value": "بروتونات"
+  },
+  "chooseYourGame": {
+    "value": "اختر لعبتك!"
+  },
+  "gamesInfoTitle": {
+    "value": "ألعاب"
+  },
+  "chargeNotation": {
+    "value": "ترميز الشحنة"
+  },
+  "level1DescriptionPattern": {
+    "value": "<b>لعبة {{levelNumber}}:</b> تحديد العناصر بناءً على الجسيمات دون الذرية <br>"
+  },
+  "level2DescriptionPattern": {
+    "value": "<b>اللعبة {{levelNumber}}:</b> احسب الكتلة أو الشحنة <br>"
+  },
+  "level3DescriptionPattern": {
+    "value": "<b>اللعبة {{levelNumber}}:</b> املأ معلومات الرمز الذري المفقودة <br>"
+  },
+  "level4DescriptionPattern": {
+    "value": "<b>اللعبة {{levelNumber}}:</b> مراجعة مختلطة"
+  },
+  "keyboardHelpContent.particleNavigationHeading": {
+    "value": "التنقل بين الجسيمات"
+  },
+  "keyboardHelpContent.grabOrRelease": {
+    "value": "إمساك أو إفلات"
+  },
+  "keyboardHelpContent.selectParticleInAtom": {
+    "value": "تحديد جسيم في الذرة"
+  },
+  "keyboardHelpContent.moveGrabbedParticle": {
+    "value": "تحريك الجسيم الممسوك"
+  },
+  "keyboardHelpContent.returnToBucket": {
+    "value": "إعادة الجسيم الممسوك إلى الدلو"
+  },
+  "keyboardHelpContent.cancelMovement": {
+    "value": "إلغاء الحركة"
+  },
+  "preferences.chargeNotationSelectorLabel": {
+    "value": "اختر طريقة كتابة إشارة الشحنة في الرمز الكيميائي."
+  }
+}

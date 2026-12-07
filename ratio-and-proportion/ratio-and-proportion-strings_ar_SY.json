@@ -1,0 +1,86 @@
+{
+  "ratio-and-proportion.title": {
+    "value": "النسبة و التناسب"
+  },
+  "screen.discover": {
+    "value": "إكتشف"
+  },
+  "screen.create": {
+    "value": "إنشاء"
+  },
+  "myChallenge": {
+    "value": "التحدي الخاص بي"
+  },
+  "range": {
+    "value": "مجال:"
+  },
+  "zeroToTen": {
+    "value": "0 إلى 10"
+  },
+  "zeroToTwenty": {
+    "value": "0 إلى 20"
+  },
+  "zeroToThirty": {
+    "value": "0 إلى 30"
+  },
+  "challenge1": {
+    "value": "التحدي 1"
+  },
+  "challenge2": {
+    "value": "التحدي 2"
+  },
+  "challenge3": {
+    "value": "التحدي 3"
+  },
+  "lockRatio": {
+    "value": "قفل النسبة"
+  },
+  "moveBothHandsSimultaneously": {
+    "value": "حرك كلا اليدين في نفس الوقت"
+  },
+  "moveLeftHand": {
+    "value": "حرك اليد اليسرى"
+  },
+  "moveRightHand": {
+    "value": "حرك اليد اليمنى"
+  },
+  "moveHandsInSmallerSteps": {
+    "value": "حرك اليدين بخطوات أصغر ، أضف"
+  },
+  "jumpBothHands": {
+    "value": "اقفز بكلتا يديك إلى نفس علامة التجزئة"
+  },
+  "setMyRatioChallenge": {
+    "value": "قم بتعيين قيم نسبة التحدي الخاصة بي"
+  },
+  "setHandRatioValue": {
+    "value": "تعيين قيمة اليسار أو اليمين"
+  },
+  "jumpToMinimum": {
+    "value": "اقفز إلى الحد الأدنى"
+  },
+  "jumpToMaximum": {
+    "value": "اقفز إلى الحد الأقصى"
+  },
+  "moveHandsIndividually": {
+    "value": "حرك اليدين بشكل فردي"
+  },
+  "move": {
+    "value": "حرك"
+  },
+  "leftOrRightHand": {
+    "value": "اليد اليسرى أو اليمنى"
+  },
+  "top": {
+    "value": "أعلى"
+  },
+  "bottom": {
+    "value": "أسفل"
+  },
+  "challengeRatio": {
+    "value": "نسبة التحدي"
+  },
+  "chooseAChallengeRatio": {
+    "value": "اختر نسبة التحدي"
+  }
+}

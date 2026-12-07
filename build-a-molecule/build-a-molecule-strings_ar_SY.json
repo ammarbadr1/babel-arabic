@@ -1,0 +1,161 @@
+{
+  "acetylene": {
+    "value": "أسيتيلين"
+  },
+  "ammonia": {
+    "value": "أمونيا"
+  },
+  "borane": {
+    "value": "بورين"
+  },
+  "carbonDioxide": {
+    "value": "ثنائي أكسيد الكربون"
+  },
+  "carbonMonoxide": {
+    "value": "أول أكسيد الكربون"
+  },
+  "chloromethane": {
+    "value": "كلورو الميثان"
+  },
+  "ethylene": {
+    "value": "إيثيلين"
+  },
+  "fluoromethane": {
+    "value": "فلورو الميثان"
+  },
+  "formaldehyde": {
+    "value": "فورمالين"
+  },
+  "hydrogenCyanide": {
+    "value": "سيانيد الهيدروجين"
+  },
+  "hydrogenPeroxide": {
+    "value": "بيروكسيد الهيدروجين"
+  },
+  "hydrogenSulfide": {
+    "value": "كبريتيد الهيدروجين"
+  },
+  "methane": {
+    "value": "الميثان"
+  },
+  "molecularChlorine": {
+    "value": "جزيء كلور"
+  },
+  "molecularFluorine": {
+    "value": "جزيء فلور"
+  },
+  "molecularHydrogen": {
+    "value": "جزيء هيدروجين"
+  },
+  "molecularNitrogen": {
+    "value": "جزيء نتروجين"
+  },
+  "molecularOxygen": {
+    "value": "جزيء أكسجين"
+  },
+  "nitricOxide": {
+    "value": "أكسيد النيتريك"
+  },
+  "nitrousOxide": {
+    "value": "أكسيد النيتروز"
+  },
+  "ozone": {
+    "value": "أوزون"
+  },
+  "phosphine": {
+    "value": "فوسفين"
+  },
+  "silane": {
+    "value": "سيلان"
+  },
+  "sulfurDioxide": {
+    "value": "ثنائي أكسيد الكبريت"
+  },
+  "trifluoroborane": {
+    "value": "ثلاثي فلوريد البورون"
+  },
+  "water": {
+    "value": "الماء"
+  },
+  "fluorine": {
+    "value": "فلور"
+  },
+  "iodine": {
+    "value": "يود"
+  },
+  "collectionMultipleGoalPattern": {
+    "value": "‫الهدف ‪{{number}}{{formula}}‬‬"
+  },
+  "chlorine": {
+    "value": "كلور"
+  },
+  "nitrogen": {
+    "value": "نتروجين"
+  },
+  "collectionMultipleQuantityPattern": {
+    "value": "‫لديك ‪{{number}}{{formula}}‬‬"
+  },
+  "nextCollection": {
+    "value": "المجموعة التالية"
+  },
+  "silicon": {
+    "value": "سيليكون"
+  },
+  "bromine": {
+    "value": "بروم"
+  },
+  "moleculeNamePattern": {
+    "value": "{{display}}"
+  },
+  "collectionSinglePattern": {
+    "value": "{{general}} ({{display}})"
+  },
+  "title.playground": {
+    "value": "المساحة الحرة"
+  },
+  "yourMolecules": {
+    "value": "جزيئاتك"
+  },
+  "threeD": {
+    "value": "3D"
+  },
+  "phosphorus": {
+    "value": "فسفور"
+  },
+  "boron": {
+    "value": "بورون"
+  },
+  "oxygen": {
+    "value": "أكسجين"
+  },
+  "collectionPattern": {
+    "value": "المجموعة {{number}}"
+  },
+  "hydrogen": {
+    "value": "هيدروجين"
+  },
+  "title.single": {
+    "value": "جزيء واحد"
+  },
+  "sulphur": {
+    "value": "كبريت"
+  },
+  "collectionMultipleQuantityEmpty": {
+    "value": "لديك: (فارغ)"
+  },
+  "build-a-molecule.title": {
+    "value": "بناء جزيء"
+  },
+  "title.multiple": {
+    "value": "عدة جزيئات"
+  },
+  "youCompletedYourCollection": {
+    "value": "لقد أكملت مجموعتك!"
+  },
+  "warning": {
+    "value": "يتطلب العرض ثلاثي الأبعاد للجزيء WebGL. \\ n WebGL غير ممكّن أو غير متوفر.  اضغط لتتعلم المزيد."
+  },
+  "carbon": {
+    "value": "كربون"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "make-a-ten.title": {
+    "value": "تكوين العَشَرة"
+  },
+  "screen.adding": {
+    "value": "الجمع"
+  },
+  "screen.explore": {
+    "value": "استكشف"
+  },
+  "screen.game": {
+    "value": "لعبة"
+  },
+  "hideTotal": {
+    "value": "إخفاء المجموع الكلي"
+  },
+  "submit": {
+    "value": "ارسال"
+  },
+  "next": {
+    "value": "التالي"
+  },
+  "pattern.level.0levelNumber": {
+    "value": "المستوى {0}"
+  },
+  "level1Description": {
+    "value": "أضف أرقام أحادية لتحصل علي مجموع  يساوي ١٠ و أقل"
+  },
+  "level2Description": {
+    "value": "أضف ٩ إلى رقم أحادي للحصول على مجموعات كلية تتراوح من ١٠ إلى ٢٠."
+  },
+  "level3Description": {
+    "value": "أضف أرقامًا من رقم واحد للحصول على مبالغ تتراوح من ١٠ إلى ٢٠."
+  },
+  "level4Description": {
+    "value": "أضف من مضاعفات ١٠"
+  },
+  "level5Description": {
+    "value": "أضف أرقام مزدوجة وأرقام أحادية"
+  },
+  "level6Description": {
+    "value": "أضف أرقام مزدوجة  مجموعها الكلي أقل من ١٠٠"
+  },
+  "level7Description": {
+    "value": "أضف أرقام مزدوجة مجموعها الكلي أكبر من ١٠٠"
+  },
+  "level8Description": {
+    "value": "أضف أرقامًا أحادية إلى أرقام ثلاثية"
+  },
+  "level9Description": {
+    "value": "أضف مئات ومضاعفات العشرة"
+  },
+  "level10Description": {
+    "value": "أضف  أرقاماً ثلاثية"
+  }
+}

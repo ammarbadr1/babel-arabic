@@ -1,0 +1,131 @@
+{
+  "gene-expression-essentials.title": {
+    "value": "أساسيات التعبير الجيني"
+  },
+  "screen.expression": {
+    "value": "التعبير الجيني"
+  },
+  "screen.mRna": {
+    "value": "RNA الرسول"
+  },
+  "screen.multipleCells": {
+    "value": "خلايا عديدة"
+  },
+  "low": {
+    "value": "منخفض"
+  },
+  "lots": {
+    "value": "الكثير"
+  },
+  "regulatoryRegion": {
+    "value": "موقع<br>التنظيم"
+  },
+  "negativeTranscriptionFactor": {
+    "value": "عامل النسخ السلبي"
+  },
+  "ribosome": {
+    "value": "رايبوسوم"
+  },
+  "affinities": {
+    "value": "التجاذبات"
+  },
+  "biomoleculeToolbox": {
+    "value": "صندوق أدوات الجزيء الحيوي"
+  },
+  "one": {
+    "value": "واحد"
+  },
+  "concentration": {
+    "value": "التركيز"
+  },
+  "protein": {
+    "value": "بروتين"
+  },
+  "slow": {
+    "value": "إظهر"
+  },
+  "cells": {
+    "value": "خلايا"
+  },
+  "yourProteinCollection": {
+    "value": "مجموعة البروتين<br>الخاصة بك"
+  },
+  "previousGene": {
+    "value": "الجين السابق"
+  },
+  "positiveTranscriptionFactor": {
+    "value": "عامل النسخ الايجابي"
+  },
+  "quotedMRna": {
+    "value": "الرسول\"mRNA\""
+  },
+  "mRnaDestroyer": {
+    "value": "مدمر RNA الرسول"
+  },
+  "many": {
+    "value": "عديد"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "averageProteinLevel": {
+    "value": "متوسط ​​مستوى البروتين"
+  },
+  "averageProteinLevelVsTime": {
+    "value": "متوسط ​​مستوى البروتين مقابل الزمن"
+  },
+  "time": {
+    "value": "الوقت (ثا)"
+  },
+  "transcribedRegion": {
+    "value": "موقع<br>النسخ"
+  },
+  "nextGene": {
+    "value": "الجين التالي"
+  },
+  "negativeTranscriptionFactorHtml": {
+    "value": "عامل<br>النسخ السلبي"
+  },
+  "positiveTranscriptionFactorHtml": {
+    "value": "عامل<br>النسخ الإيجابي"
+  },
+  "gene": {
+    "value": "جين{{geneID}}"
+  },
+  "affinity": {
+    "value": "التجاذب"
+  },
+  "imageCaption": {
+    "value": "هذه الصورة توضح خلايا  <i>Escherichia coli</i> تنتج البروتين الاخضر المشع (GFP)."
+  },
+  "imageCaptionNote": {
+    "value": "لاحظ أنه بالرغم من أن الخلايا متطابقة وراثيا إلا أنها تنتج كميات مختلفة من البروتين"
+  },
+  "rnaPolymerase": {
+    "value": "انزيم بلمرة الRNA"
+  },
+  "proteinCountCaptionPart1": {
+    "value": "لديك:"
+  },
+  "proteinCountCaptionPart2": {
+    "value": "من أنوع البروتين الثلاثة"
+  },
+  "showRealCells": {
+    "value": "إظهر الخلايا الحقيقية"
+  },
+  "high": {
+    "value": "عالي"
+  },
+  "degradation": {
+    "value": "التحلل"
+  },
+  "collectionComplete": {
+    "value": "اكتملت المجموعة!"
+  },
+  "fast": {
+    "value": "سريع"
+  },
+  "polymerase": {
+    "value": "انزيم البلمرة"
+  }
+}

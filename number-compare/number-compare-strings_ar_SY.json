@@ -1,0 +1,23 @@
+{
+  "number-compare.title": {
+    "value": "مقارنة الأرقام"
+  },
+  "screen.compare": {
+    "value": "قارن"
+  },
+  "isLessThan": {
+    "value": "{{greaterNumber}}اقل من{{smallerNumber}}"
+  },
+  "isGreaterThan": {
+    "value": "{{smallerNumber}}أكبر من{{greaterNumber}}"
+  },
+  "isEqualTo": {
+    "value": "{{equalNumberRight}}مساوي ل{{equalNumberLeft}}"
+  },
+  "automaticallyHearNumberSentence": {
+    "value": "سماع جملة الأرقام تلقائيًا"
+  },
+  "automaticallyHearNumberSentenceDescription": {
+    "value": "استمع إلى جملة الأرقام المحدثة تلقائيًا أثناء تفاعلك."
+  }
+}

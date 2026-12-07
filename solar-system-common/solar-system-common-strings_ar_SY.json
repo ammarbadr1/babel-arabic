@@ -1,0 +1,50 @@
+{
+  "gravityForce": {
+    "value": "قوة الجاذبية"
+  },
+  "grid": {
+    "value": "شبكة"
+  },
+  "measuringTape": {
+    "value": "شريط قياس"
+  },
+  "velocity": {
+    "value": "سرعة"
+  },
+  "V": {
+    "value": "V"
+  },
+  "clear": {
+    "value": "مسح"
+  },
+  "path": {
+    "value": "طريق"
+  },
+  "zoom": {
+    "value": "التكبير:"
+  },
+  "offscaleMessage": {
+    "value": "بعض أشعة القوة صغيرة جدًا بحيث لا يمكن عرضها."
+  },
+  "speed": {
+    "value": "السرعة كم /ث"
+  },
+  "units.AU": {
+    "value": "و.ف"
+  },
+  "units.years": {
+    "value": "سنوات"
+  },
+  "units.kms": {
+    "value": "كم / ثانية"
+  },
+  "pattern.labelUnits": {
+    "value": "{{value}} {{units}}"
+  },
+  "pattern.velocityValueUnits": {
+    "value": "|v<sub>{{index}}</sub>| = {{value}} {{units}}"
+  },
+  "pattern.unitsPower": {
+    "value": "{{units}}<sup>{{power}}</sup>"
+  }
+}

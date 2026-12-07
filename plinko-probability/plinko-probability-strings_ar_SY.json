@@ -1,0 +1,59 @@
+{
+  "plinko-probability.title": {
+    "value": "الاحتمالية في لعبة البلينكو"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  },
+  "screen.intro": {
+    "value": "المقدمة"
+  },
+  "fraction": {
+    "value": "جزء"
+  },
+  "count": {
+    "value": "عدد الكرات في الحاوية"
+  },
+  "bin": {
+    "value": "الحاوية"
+  },
+  "rows": {
+    "value": "عدد الحاويات"
+  },
+  "binaryProbability": {
+    "value": "الاحتمالية الثنائية"
+  },
+  "n": {
+    "value": "N (العدد الكلي)"
+  },
+  "s": {
+    "value": "s"
+  },
+  "sMean": {
+    "value": "s<sub>المتوسط</sub>"
+  },
+  "ball": {
+    "value": "كرة"
+  },
+  "path": {
+    "value": "مسار"
+  },
+  "none": {
+    "value": "لا شيئ"
+  },
+  "ideal": {
+    "value": "المثالي"
+  },
+  "outOfBalls": {
+    "value": "لا مزيد من الكرات"
+  },
+  "mu": {
+    "value": "μ"
+  },
+  "sigma": {
+    "value": "σ"
+  },
+  "xBar": {
+    "value": "x̅"
+  }
+}

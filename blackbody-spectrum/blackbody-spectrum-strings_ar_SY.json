@@ -1,0 +1,65 @@
+{
+  "blackbody-spectrum.title": {
+    "value": "طيف الجسم الأسود"
+  },
+  "spectralPowerDensityLabel": {
+    "value": "كثافة القدرة الطيفية (ميغا واط/م²/ميكرومتر)"
+  },
+  "wavelengthLabel": {
+    "value": "الطول الموجي (ميكرومتر)"
+  },
+  "subtitleLabel": {
+    "value": "1 ميكرومتر  =  1000 نانومتر"
+  },
+  "b": {
+    "value": "أزرق"
+  },
+  "g": {
+    "value": "أخضر"
+  },
+  "r": {
+    "value": "أحمر"
+  },
+  "siriusA": {
+    "value": "الشِّعرى اليمانية أ"
+  },
+  "sun": {
+    "value": "الشمس"
+  },
+  "lightBulb": {
+    "value": "المصباح الكهربائي"
+  },
+  "earth": {
+    "value": "الأرض"
+  },
+  "blackbodyTemperature": {
+    "value": "درجة حرارة<br>الجسم الأسود"
+  },
+  "kelvinUnits": {
+    "value": "كلفن"
+  },
+  "graphValues": {
+    "value": "قِيَم الرسم البياني"
+  },
+  "intensity": {
+    "value": "الشدّة"
+  },
+  "labels": {
+    "value": "التصنيفات"
+  },
+  "intensityUnitsLabel": {
+    "value": "{{intensity}} واط/م<sup>2</sup>"
+  },
+  "xRay": {
+    "value": "الأشعة السنية"
+  },
+  "ultraviolet": {
+    "value": "فوق البنفسجي"
+  },
+  "visible": {
+    "value": "الطيف المرئي"
+  },
+  "infrared": {
+    "value": "تحت الحمراء"
+  }
+}

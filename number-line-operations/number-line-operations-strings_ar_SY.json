@@ -1,0 +1,110 @@
+{
+  "number-line-operations.title": {
+    "value": "خط الأعداد: العمليات"
+  },
+  "screen.netWorth": {
+    "value": "صافي القيمة"
+  },
+  "screen.operations": {
+    "value": "عمليات"
+  },
+  "screen.generic": {
+    "value": "نوعي"
+  },
+  "screen.chips": {
+    "value": "رقائق"
+  },
+  "operationLabels": {
+    "value": "تسميات العملية"
+  },
+  "operationDescriptions": {
+    "value": "أوصاف العملية"
+  },
+  "tickMarks": {
+    "value": "علامات التجزئة"
+  },
+  "netWorth": {
+    "value": "صافي القيمة"
+  },
+  "netWorthWithCurrencyPattern": {
+    "value": "{{netWorthString}} ({{currencyUnits}})"
+  },
+  "total": {
+    "value": "المجموع"
+  },
+  "totalValuePattern": {
+    "value": "{{totalString}} = {{totalValue}}"
+  },
+  "totalCurrencyPattern": {
+    "value": "{{totalString}} = {{sign}}{{currencyUnits}}{{totalValue}}"
+  },
+  "currencyUnits": {
+    "value": "$"
+  },
+  "assets": {
+    "value": "أصول"
+  },
+  "asset": {
+    "value": "أصل"
+  },
+  "debts": {
+    "value": "الديون"
+  },
+  "debt": {
+    "value": "دَين"
+  },
+  "positives": {
+    "value": "الايجابيات"
+  },
+  "negatives": {
+    "value": "السلبيات"
+  },
+  "currencyValuePattern": {
+    "value": "{{sign}}{{currencyUnits}}{{value}}"
+  },
+  "add": {
+    "value": "أضف"
+  },
+  "remove": {
+    "value": "أزل"
+  },
+  "addRemoveZeroPattern": {
+    "value": "{{addOrRemove}} 0"
+  },
+  "addRemovePositiveNegativePattern": {
+    "value": "{{addOrRemove}} {{positiveOrNegative}} {{value}}"
+  },
+  "positive": {
+    "value": "إيجابي"
+  },
+  "negative": {
+    "value": "سلبي"
+  },
+  "addRemoveZeroCurrencyPattern": {
+    "value": "{{addOrRemove}} {{currencyUnits}}0"
+  },
+  "addRemoveAssetDebtPattern": {
+    "value": "{{currencyUnits}}{{value}}من {{addOrRemove}} {{assetOrDebt}}"
+  },
+  "pointLabels": {
+    "value": "تسميات النقطة"
+  },
+  "simplify": {
+    "value": "بسط"
+  },
+  "initialNetWorth": {
+    "value": "القيمة الأولية الصافية"
+  },
+  "initialNetWorthWithBreak": {
+    "value": "الأولي <br> صافي القيمة"
+  },
+  "operationOffScale": {
+    "value": "العملية خارج النطاق"
+  },
+  "numericalExpression": {
+    "value": "التعبير العددي"
+  },
+  "loan": {
+    "value": "قرض"
+  }
+}

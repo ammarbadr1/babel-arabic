@@ -1,0 +1,212 @@
+{
+  "greenhouse-effect.title": {
+    "value": "الاحتباس الحراري"
+  },
+  "screen.waves": {
+    "value": "موجات"
+  },
+  "screen.photons": {
+    "value": "فوتونات"
+  },
+  "screen.layerModel": {
+    "value": "نموذج الطبقات"
+  },
+  "screen.micro": {
+    "value": "مجهري"
+  },
+  "surfaceThermometer": {
+    "value": "مقياس الحرارة السطحي"
+  },
+  "showSurfaceTemperature": {
+    "value": "إظهار درجة حرارة السطح"
+  },
+  "morePhotons": {
+    "value": "فوتونات أكثر"
+  },
+  "solarIntensity": {
+    "value": "شدة ضوء الشمس"
+  },
+  "ourSun": {
+    "value": "شمسنا"
+  },
+  "surfaceAlbedo": {
+    "value": "انعكاس الضوء عن السطح"
+  },
+  "cloud": {
+    "value": "سحابة"
+  },
+  "startSunlight": {
+    "value": "ابدأ ضوء الشمس"
+  },
+  "energyLegend.title": {
+    "value": "الطاقة"
+  },
+  "sunlight": {
+    "value": "ضوء الشمس"
+  },
+  "infrared": {
+    "value": "أمواج تحت الحمراء"
+  },
+  "infraredAbsorbance": {
+    "value": "امتصاص الأمواج تحت الحمراء"
+  },
+  "valuePercentPattern": {
+    "value": "{{value}}%"
+  },
+  "sliderAndFluxMeterControls": {
+    "value": "لوحة التحكم بالتدفق"
+  },
+  "concentrationPanel.greenhouseGasConcentration": {
+    "value": "تركيز غازات الدفيئة"
+  },
+  "fluxMeter.title": {
+    "value": "مقياس التدفق"
+  },
+  "fluxMeter.energyFlux": {
+    "value": "تدفق الطاقة"
+  },
+  "concentrationPanel.lots": {
+    "value": "تركيز عالي"
+  },
+  "concentrationPanel.none": {
+    "value": "تركيز صفر"
+  },
+  "concentrationPanel.iceAge": {
+    "value": "العصر الجليدي"
+  },
+  "energyBalancePanel.title": {
+    "value": "توازن الطاقة"
+  },
+  "energyBalancePanel.subTitle": {
+    "value": "الغلاف الجوي العلوي"
+  },
+  "energyBalancePanel.in": {
+    "value": "داخل"
+  },
+  "energyBalancePanel.out": {
+    "value": "خارج"
+  },
+  "energyBalancePanel.net": {
+    "value": "المحصلة"
+  },
+  "temperature.units.kelvin": {
+    "value": "كلفن"
+  },
+  "temperature.units.celsius": {
+    "value": "°س"
+  },
+  "temperature.units.fahrenheit": {
+    "value": "°ف"
+  },
+  "temperature.units.valueUnitsPattern": {
+    "value": "{{value}} {{units}}"
+  },
+  "defaultTemperatureUnits": {
+    "value": "وحدات درجة الحرارة الافتراضية"
+  },
+  "concentrationPanel.carbonDioxideConcentrationPattern": {
+    "value": "CO<sub>2</sub>: {{value}} جزء بالمليون"
+  },
+  "concentrationPanel.methaneConcentrationPattern": {
+    "value": "CH<sub>4</sub>: {{value}} جزء بالمليار"
+  },
+  "concentrationPanel.nitrousOxideConcentrationPattern": {
+    "value": "N<sub>2</sub>O: {{value}} جزء بالمليار"
+  },
+  "QuadWavelengthSelector.Microwave": {
+    "value": "الأمواج الميكروية"
+  },
+  "QuadWavelengthSelector.Infrared": {
+    "value": "تحت الحمراء"
+  },
+  "QuadWavelengthSelector.Visible": {
+    "value": "المرئي"
+  },
+  "QuadWavelengthSelector.Ultraviolet": {
+    "value": "فوق البنفسجية"
+  },
+  "QuadWavelengthSelector.HigherEnergy": {
+    "value": "طاقة أعلى"
+  },
+  "molecularNamePattern": {
+    "value": "{0} ({1})"
+  },
+  "ControlPanel.CarbonMonoxide": {
+    "value": "أحادي أكسيد الكربون"
+  },
+  "ControlPanel.Nitrogen": {
+    "value": "النتروجين"
+  },
+  "ControlPanel.Oxygen": {
+    "value": "الأكسجين"
+  },
+  "ControlPanel.CarbonDioxide": {
+    "value": "ثنائي أكسيد الكربون"
+  },
+  "ControlPanel.Methane": {
+    "value": "الميتان"
+  },
+  "ControlPanel.NitrogenDioxide": {
+    "value": "ثنائي أكسيد النتروجين"
+  },
+  "ControlPanel.Ozone": {
+    "value": "الأوزون"
+  },
+  "ControlPanel.Water": {
+    "value": "الماء"
+  },
+  "ButtonNode.ReturnMolecule": {
+    "value": "إعادة ضبط الجزيء"
+  },
+  "SpectrumWindow.buttonCaption": {
+    "value": "مخطط طيف الضوء"
+  },
+  "SpectrumWindow.title": {
+    "value": "طيف الضوء"
+  },
+  "SpectrumWindow.frequencyArrowLabel": {
+    "value": "تزايد التواتر والطاقة"
+  },
+  "SpectrumWindow.wavelengthArrowLabel": {
+    "value": "تزايد طول الموجة"
+  },
+  "SpectrumWindow.radioBandLabel": {
+    "value": "راديو"
+  },
+  "SpectrumWindow.microwaveBandLabel": {
+    "value": "ميكروية"
+  },
+  "SpectrumWindow.infraredBandLabel": {
+    "value": "تحت الحمراء"
+  },
+  "SpectrumWindow.ultravioletBandLabel": {
+    "value": "فوق\nالبنفسجية"
+  },
+  "SpectrumWindow.xrayBandLabel": {
+    "value": "الأشعة السينية"
+  },
+  "SpectrumWindow.gammaRayBandLabel": {
+    "value": "أشعة\nغاما"
+  },
+  "SpectrumWindow.visibleBandLabel": {
+    "value": "المرئي"
+  },
+  "SpectrumWindow.cyclesPerSecondUnits": {
+    "value": "هرتز"
+  },
+  "SpectrumWindow.metersUnits": {
+    "value": "م"
+  },
+  "openSciEd.energySource": {
+    "value": "الطاقة من سطح الأرض"
+  },
+  "energyBalance": {
+    "value": "توازن الطاقة"
+  },
+  "absorbingLayers": {
+    "value": "طبقات امتصاص"
+  },
+  "temperatureUnits": {
+    "value": "وحدة الحرارة"
+  }
+}

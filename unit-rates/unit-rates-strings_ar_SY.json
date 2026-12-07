@@ -1,0 +1,146 @@
+{
+  "apple": {
+    "value": "تفاحة"
+  },
+  "apples": {
+    "value": "تفاح"
+  },
+  "blueCandy": {
+    "value": "الحلوى الزرقاء"
+  },
+  "carrot": {
+    "value": "جزرة"
+  },
+  "carrots": {
+    "value": "جزر"
+  },
+  "cost": {
+    "value": "تكلفة"
+  },
+  "cucumber": {
+    "value": "خيارة"
+  },
+  "cucumbers": {
+    "value": "خيار"
+  },
+  "dollars": {
+    "value": "دولارات"
+  },
+  "dollarSign": {
+    "value": "د.أ"
+  },
+  "doubleNumberLine": {
+    "value": "خط رقم مزدوج"
+  },
+  "doubleNumberLine1": {
+    "value": "خط رقم مزدوج ١"
+  },
+  "doubleNumberLine2": {
+    "value": "خط رقم مزدوج ٢"
+  },
+  "enter": {
+    "value": "أدخل"
+  },
+  "greenCandy": {
+    "value": "الحلوى الخضراء"
+  },
+  "hours": {
+    "value": "ساعات"
+  },
+  "lbs": {
+    "value": "رطل"
+  },
+  "lemon": {
+    "value": "ليمونة"
+  },
+  "lemons": {
+    "value": "ليمون"
+  },
+  "miles": {
+    "value": "أميال"
+  },
+  "orange": {
+    "value": "برتقالة"
+  },
+  "oranges": {
+    "value": "برتقال"
+  },
+  "pattern_0cost": {
+    "value": "{0} د.أ"
+  },
+  "pattern_costOf_0quantity_1units": {
+    "value": "تكلفة {0} {1}؟"
+  },
+  "pattern_0items_1cost": {
+    "value": "{0} ل ${1}؟"
+  },
+  "pattern_0value_1units": {
+    "value": "{0} {1}"
+  },
+  "pear": {
+    "value": "حبة كمثرى"
+  },
+  "pears": {
+    "value": "كمثرى"
+  },
+  "potato": {
+    "value": "حبة بطاطس"
+  },
+  "potatoes": {
+    "value": "بطاطس"
+  },
+  "pound": {
+    "value": "رطل"
+  },
+  "pounds": {
+    "value": "رطل"
+  },
+  "poundsCapitalized": {
+    "value": "رطل"
+  },
+  "purpleCandy": {
+    "value": "الحلوى البنفسجية"
+  },
+  "questions": {
+    "value": "أسئلة"
+  },
+  "rate": {
+    "value": "النسبة"
+  },
+  "rate1": {
+    "value": "النسبة ١"
+  },
+  "rate2": {
+    "value": "النسبة ٢"
+  },
+  "redCandy": {
+    "value": "الحلوى الحمراء"
+  },
+  "screen.racingLab": {
+    "value": "معمل السباق"
+  },
+  "screen.shopping": {
+    "value": "التسوّق"
+  },
+  "screen.shoppingLab": {
+    "value": "معمل التسوّق"
+  },
+  "timer1": {
+    "value": "العدّاد ١"
+  },
+  "timer2": {
+    "value": "العدّاد ٢"
+  },
+  "tomato": {
+    "value": "حبة طماطم"
+  },
+  "tomatoes": {
+    "value": "طماطم"
+  },
+  "unitRateQuestion": {
+    "value": "وحدة النسبة؟"
+  },
+  "unit-rates.title": {
+    "value": "وحدة النسب"
+  }
+}

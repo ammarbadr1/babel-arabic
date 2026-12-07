@@ -1,0 +1,206 @@
+{
+  "fluid-pressure-and-flow.title": {
+    "value": "ضغط الموائع وجريانها"
+  },
+  "waterTowerScreenTitle": {
+    "value": "خزان الماء"
+  },
+  "earth": {
+    "value": "الأرض"
+  },
+  "fluxUnitsMetric": {
+    "value": "ل / (م<sup>2</sup>·ثا)"
+  },
+  "fluidDensity": {
+    "value": "كثافة السوائل"
+  },
+  "pressure": {
+    "value": "ضغط"
+  },
+  "honey": {
+    "value": "عسل"
+  },
+  "dots": {
+    "value": "نقاط"
+  },
+  "mPerSPerS": {
+    "value": "م/ث<sup>2</sup>"
+  },
+  "densityUnitsEnglish": {
+    "value": "رطل/قدم<sup>3</sup>"
+  },
+  "ruler": {
+    "value": "مسطرة"
+  },
+  "mPerS": {
+    "value": "م/ثا"
+  },
+  "hose": {
+    "value": "خرطوم"
+  },
+  "matchLeakage": {
+    "value": "مطابقة التسرب"
+  },
+  "atmospheres": {
+    "value": "أجواء"
+  },
+  "slowMotion": {
+    "value": "حركة بطيئة"
+  },
+  "ftPerSPerS": {
+    "value": "قدم/ثانية<sup>2</sup>"
+  },
+  "measuringTape": {
+    "value": "شريط القياس"
+  },
+  "fill": {
+    "value": "ملء"
+  },
+  "psi": {
+    "value": "رطل لكل بوصة مربعة"
+  },
+  "english": {
+    "value": "إنجليزي"
+  },
+  "friction": {
+    "value": "الاحتكاك"
+  },
+  "rateUnitsMetric": {
+    "value": "ل / ثا"
+  },
+  "flowRate": {
+    "value": "معدل التدفق"
+  },
+  "flowRateWithColon": {
+    "value": "معدل التدفق:"
+  },
+  "kPa": {
+    "value": "كيلو باسكال"
+  },
+  "ft": {
+    "value": "قدم"
+  },
+  "gasoline": {
+    "value": "الغازولين"
+  },
+  "manual": {
+    "value": "يدوي"
+  },
+  "on": {
+    "value": "تشغيل"
+  },
+  "area": {
+    "value": "المساحة:"
+  },
+  "rateUnitsEnglish": {
+    "value": "قدم<sup>3</sup>/ثا"
+  },
+  "water": {
+    "value": "ماء"
+  },
+  "readoutFeet": {
+    "value": "{0} قدم"
+  },
+  "gravity": {
+    "value": "جاذبية"
+  },
+  "metric": {
+    "value": "قياس"
+  },
+  "massLabelPattern": {
+    "value": "{0} كجم"
+  },
+  "atm": {
+    "value": "جو"
+  },
+  "grid": {
+    "value": "شبكة"
+  },
+  "normal": {
+    "value": "عادي"
+  },
+  "readoutMeters": {
+    "value": "{0} م"
+  },
+  "off": {
+    "value": "إيقاف"
+  },
+  "atmosphere": {
+    "value": "أَجواء"
+  },
+  "areaUnitsMetric": {
+    "value": "م<sup>2</sup>"
+  },
+  "densityUnitsMetric": {
+    "value": "كجم/م<sup>3</sup>"
+  },
+  "valueWithUnitsPattern": {
+    "value": "{0} {1}"
+  },
+  "m": {
+    "value": "م"
+  },
+  "fluxUnitsEnglish": {
+    "value": "قدم<sup>3</sup> / (قدم<sup>2</sup>·ثا)"
+  },
+  "units": {
+    "value": "الوحدات"
+  },
+  "flux": {
+    "value": "التدفق النوعي:"
+  },
+  "fluxMeter": {
+    "value": "مقياس التدفق النوعي"
+  },
+  "ftPerS": {
+    "value": "قدم/ثا"
+  },
+  "areaUnitsEnglish": {
+    "value": "قدم<sup>2</sup>"
+  },
+  "mars": {
+    "value": "المريخ"
+  },
+  "jupiter": {
+    "value": "كوكب المشتري"
+  },
+  "mysteryFluid": {
+    "value": "السائل الغامض"
+  },
+  "mysteryPlanet": {
+    "value": "الكوكب الغامض"
+  },
+  "planetA": {
+    "value": "الكوكب أ"
+  },
+  "planetB": {
+    "value": "الكوكب ب"
+  },
+  "planetC": {
+    "value": "الكوكب ج"
+  },
+  "fluidA": {
+    "value": "السائل أ"
+  },
+  "fluidB": {
+    "value": "السائل ب"
+  },
+  "fluidC": {
+    "value": "السائل ج"
+  },
+  "feet": {
+    "value": "قدم"
+  },
+  "meters": {
+    "value": "متر"
+  },
+  "speed": {
+    "value": "السرعة"
+  },
+  "flowScreenTitle": {
+    "value": "الجريان"
+  },
+  "underPressureScreenTitle": {
+    "value": "تحت الضغط"
+  }
+}

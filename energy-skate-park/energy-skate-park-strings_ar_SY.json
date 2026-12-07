@@ -1,0 +1,230 @@
+{
+  "energy-skate-park.title": {
+    "value": "الطاقة في منتزه التزلج"
+  },
+  "screens.intro": {
+    "value": "مقدّمة"
+  },
+  "screens.graphs": {
+    "value": "الرسومات البيانية"
+  },
+  "screens.playground": {
+    "value": "الملعب"
+  },
+  "screens.measure": {
+    "value": "قِسْ"
+  },
+  "physicalControls.gravityControls.gravity": {
+    "value": "مقدار الجاذبية"
+  },
+  "physicalControls.gravityControls.earth": {
+    "value": "الأرض"
+  },
+  "physicalControls.gravityControls.jupiter": {
+    "value": "المشتري"
+  },
+  "physicalControls.gravityControls.moon": {
+    "value": "القمر"
+  },
+  "physicalControls.gravityControls.gravityMetersPerSecondSquaredPattern": {
+    "value": "{{value}} م/ثا<sup>2</sup>"
+  },
+  "physicalControls.gravityControls.gravityNewtonsPerKilogramPattern": {
+    "value": "{{value}} نيوتن/كغ"
+  },
+  "physicalControls.massControls.mass": {
+    "value": "الكتلة"
+  },
+  "physicalControls.massControls.massKilogramsPattern": {
+    "value": "{{value}} كغ"
+  },
+  "physicalControls.friction": {
+    "value": "مقدار الاحتكاك"
+  },
+  "physicalControls.custom": {
+    "value": "إختيارُ المسار"
+  },
+  "physicalControls.small": {
+    "value": "صغير"
+  },
+  "physicalControls.large": {
+    "value": "كبير"
+  },
+  "physicalControls.lots": {
+    "value": "عالٍ"
+  },
+  "physicalControls.none": {
+    "value": "صفر"
+  },
+  "physicalControls.tiny": {
+    "value": "منخفض"
+  },
+  "energies.thermal": {
+    "value": "الحرارية"
+  },
+  "energies.total": {
+    "value": "المجموع"
+  },
+  "energies.kinetic": {
+    "value": "الحركية"
+  },
+  "energies.potential": {
+    "value": "الوضع"
+  },
+  "energies.energy": {
+    "value": "نوع الطاقة"
+  },
+  "plots.energyGraph.label": {
+    "value": "التمثيل البياني لنوع الطاقة"
+  },
+  "plots.pieChart.label": {
+    "value": "الرسم البياني الدائري"
+  },
+  "plots.timeSwitchLabel": {
+    "value": "الزمن"
+  },
+  "plots.positionSwitchLabel": {
+    "value": "الموضع"
+  },
+  "plots.timeLabel": {
+    "value": "الزمن (ثا)"
+  },
+  "plots.positionLabel": {
+    "value": "الموضع (م)"
+  },
+  "plots.energyLabel": {
+    "value": "الطاقة (جول)"
+  },
+  "visibilityControls.grid": {
+    "value": "شُبَيْكَة الإحداثيات"
+  },
+  "visibilityControls.referenceHeight": {
+    "value": "مرجع الارتفاع"
+  },
+  "visibilityControls.path": {
+    "value": "المسار"
+  },
+  "visibilityControls.speed": {
+    "value": "السرعة"
+  },
+  "skaterControls.restartSkater": {
+    "value": "إعادة التزلّج"
+  },
+  "trackControls.stickToTrack": {
+    "value": "ملازمة المسار"
+  },
+  "heightLabels.zeroM": {
+    "value": "0 متر"
+  },
+  "heightLabels.heightEqualsZero": {
+    "value": "الارتفاع = 0"
+  },
+  "pathSensor.energyJoulesPattern": {
+    "value": "{{value}} جول"
+  },
+  "pathSensor.heightMetersPattern": {
+    "value": "الارتفاع = {{value}} م"
+  },
+  "pathSensor.speedMetersPerSecondPattern": {
+    "value": "السرعة = {{value}} م/ثا"
+  },
+  "speedometer.label": {
+    "value": "السرعة"
+  },
+  "speedometer.metersPerSecondPattern": {
+    "value": "{{value}} م/ثا"
+  },
+  "measuringTape.units": {
+    "value": "م"
+  },
+  "preferences.accelerationUnits": {
+    "value": "وحدات التسارع"
+  },
+  "preferences.accelerationUnitsDescription": {
+    "value": "اختر الوحدات المعروضة في أداة التحكم بالجاذبية."
+  },
+  "preferences.metersPerSecondSquared": {
+    "value": "م/ثا<sup>2</sup>"
+  },
+  "preferences.newtonsPerKilogram": {
+    "value": "نيوتن/كغ"
+  },
+  "preferences.patterns": {
+    "value": "الأنماط"
+  },
+  "preferences.patternsDescription": {
+    "value": "يضيف أنماطاً إلى المخطط الشريطي والمخطط الدائري لزيادة التباين بين أنواع الطاقة."
+  },
+  "keyboardCues.toChooseConnection": {
+    "value": "لـ<b>اختيار الوصلة</b>"
+  },
+  "keyboardHelpDialog.skaterControls": {
+    "value": "تحريك المتزلج الممسوك أو جعله يقفز"
+  },
+  "keyboardHelpDialog.fromAnywhereInScreen": {
+    "value": "من أي مكان في الشاشة"
+  },
+  "keyboardHelpDialog.grabOrRelease": {
+    "value": "إمساك أو إفلات"
+  },
+  "keyboardHelpDialog.moveAlongTrack": {
+    "value": "التحرك على المسار"
+  },
+  "keyboardHelpDialog.attachToTrack": {
+    "value": "الوصل بأقرب بداية مسار"
+  },
+  "keyboardHelpDialog.detachFromTrack": {
+    "value": "الفصل عن المسار"
+  },
+  "keyboardHelpDialog.moveToStartOfTrack": {
+    "value": "الانتقال إلى بداية المسار"
+  },
+  "keyboardHelpDialog.moveToEndOfTrack": {
+    "value": "الانتقال إلى نهاية المسار"
+  },
+  "keyboardHelpDialog.jumpToSkater": {
+    "value": "الانتقال إلى المتزلج"
+  },
+  "keyboardHelpDialog.restartSkater": {
+    "value": "إعادة المتزلج إلى البداية"
+  },
+  "keyboardHelpDialog.togglePause": {
+    "value": "إيقاف مؤقت أو تشغيل"
+  },
+  "keyboardHelpDialog.scrubThroughData": {
+    "value": "التنقل عبر البيانات"
+  },
+  "keyboardHelpDialog.stopwatchAndMeasuringTapeControls": {
+    "value": "أدوات التحكم بالميقاتية وشريط القياس"
+  },
+  "keyboardHelpDialog.removeFromToolbox": {
+    "value": "الإخراج من صندوق الأدوات"
+  },
+  "keyboardHelpDialog.returnToToolbox": {
+    "value": "الإعادة إلى صندوق الأدوات"
+  },
+  "keyboardHelpDialog.graphCursorControls": {
+    "value": "أدوات التحكم بمؤشر الخط البياني"
+  },
+  "keyboardHelpDialog.trackControls": {
+    "value": "أدوات التحكم بالمسار"
+  },
+  "keyboardHelpDialog.cutTrackAtControlPoint": {
+    "value": "قطع المسار عند نقطة التحكم"
+  },
+  "keyboardHelpDialog.deleteControlPoint": {
+    "value": "حذف نقطة التحكم"
+  },
+  "keyboardHelpDialog.connectTrackEndpoints.label": {
+    "value": "وصل نهايات المسار"
+  },
+  "keyboardHelpDialog.connectTrackEndpoints.thingSingular": {
+    "value": "خيار"
+  },
+  "keyboardHelpDialog.connectTrackEndpoints.thingPlural": {
+    "value": "خيارات"
+  },
+  "keyboardHelpDialog.connectTrackEndpoints.cancel": {
+    "value": "4. إلغاء"
+  }
+}

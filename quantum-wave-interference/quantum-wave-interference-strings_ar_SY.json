@@ -1,0 +1,242 @@
+{
+  "quantum-wave-interference.title": {
+    "value": "التداخل الموجي الكمومي"
+  },
+  "screen.experiment.name": {
+    "value": "التجربة"
+  },
+  "screen.highIntensity.name": {
+    "value": "شدة عالية"
+  },
+  "screen.singleParticles.name": {
+    "value": "جسيمات مفردة"
+  },
+  "photons": {
+    "value": "الفوتونات"
+  },
+  "electrons": {
+    "value": "الإلكترونات"
+  },
+  "neutrons": {
+    "value": "النترونات"
+  },
+  "heliumAtoms": {
+    "value": "ذرات الهليوم"
+  },
+  "photonSource": {
+    "value": "منبع الفوتونات"
+  },
+  "electronSource": {
+    "value": "منبع الإلكترونات"
+  },
+  "neutronSource": {
+    "value": "منبع النترونات"
+  },
+  "heliumAtomSource": {
+    "value": "منبع ذرات الهليوم"
+  },
+  "doubleSlit": {
+    "value": "حاجز ذو شقوق"
+  },
+  "detectorScreen": {
+    "value": "شاشة الكاشف"
+  },
+  "maximumHitsReached": {
+    "value": "تم بلوغ الحد الأقصى للاصطدامات"
+  },
+  "intensity": {
+    "value": "الشدة"
+  },
+  "sourceIntensity": {
+    "value": "شدة المنبع"
+  },
+  "particleSpeed": {
+    "value": "سرعة الجسيم"
+  },
+  "emissionRate": {
+    "value": "معدل الإصدار"
+  },
+  "snapshotLabelValuePattern": {
+    "value": "{{label}}: {{value}}"
+  },
+  "snapshotHeadingPattern": {
+    "value": "{{snapshot}}: {{detectionMode}}"
+  },
+  "electronMassLabel": {
+    "value": "كتلة الإلكترون = 9.1×10<sup>−31</sup> كغ"
+  },
+  "neutronMassLabel": {
+    "value": "كتلة النترون = 1.7×10<sup>−27</sup> كغ"
+  },
+  "heliumAtomMassLabel": {
+    "value": "كتلة ذرة الهليوم = 6.6×10<sup>−27</sup> كغ"
+  },
+  "max": {
+    "value": "الأقصى"
+  },
+  "slitSeparation": {
+    "value": "البعد بين الشقين"
+  },
+  "screenDistance": {
+    "value": "البعد بين الحاجز والشاشة"
+  },
+  "slitConfiguration": {
+    "value": "تشكيلة الشقوق"
+  },
+  "bothOpen": {
+    "value": "كلاهما مفتوح"
+  },
+  "coverLeft": {
+    "value": "تغطية الأيسر"
+  },
+  "coverRight": {
+    "value": "تغطية الأيمن"
+  },
+  "detectorLeft": {
+    "value": "كاشف على الأيسر"
+  },
+  "detectorRight": {
+    "value": "كاشف على الأيمن"
+  },
+  "detectorBoth": {
+    "value": "كاشف على كليهما"
+  },
+  "noBarrier": {
+    "value": "بلا حاجز"
+  },
+  "hits": {
+    "value": "الاصطدامات"
+  },
+  "detectorHitsCountPattern": {
+    "value": "{{count}} اصطدام"
+  },
+  "screenGraphSwitch.screen": {
+    "value": "الشاشة"
+  },
+  "screenGraphSwitch.graph": {
+    "value": "الخط البياني"
+  },
+  "screenBrightness": {
+    "value": "سطوع الشاشة"
+  },
+  "intensityGraph": {
+    "value": "الخط البياني للشدة"
+  },
+  "hitsGraph": {
+    "value": "الخط البياني للاصطدامات"
+  },
+  "count": {
+    "value": "العدد"
+  },
+  "snapshotNumberPattern": {
+    "value": "اللقطة {{number}}"
+  },
+  "ruler": {
+    "value": "المسطرة"
+  },
+  "stopwatch": {
+    "value": "الميقاتية"
+  },
+  "detector": {
+    "value": "الكاشف"
+  },
+  "detectorProbe": {
+    "value": "مسبار الكاشف"
+  },
+  "measuringTape": {
+    "value": "شريط القياس"
+  },
+  "timePlot": {
+    "value": "الخط البياني الزمني"
+  },
+  "positionPlot": {
+    "value": "الخط البياني للموضع"
+  },
+  "time": {
+    "value": "الزمن"
+  },
+  "position": {
+    "value": "الموضع"
+  },
+  "waveDisplay": {
+    "value": "عرض الموجة"
+  },
+  "waveFunctionDisplay": {
+    "value": "عرض التابع الموجي"
+  },
+  "electricField": {
+    "value": "الحقل الكهربائي"
+  },
+  "amplitude": {
+    "value": "السعة"
+  },
+  "realPart": {
+    "value": "الجزء الحقيقي"
+  },
+  "waveFunctionRealPart": {
+    "value": "التابع الموجي: الجزء الحقيقي"
+  },
+  "coverTop": {
+    "value": "تغطية العلوي"
+  },
+  "coverBottom": {
+    "value": "تغطية السفلي"
+  },
+  "detectorTop": {
+    "value": "كاشف على العلوي"
+  },
+  "detectorBottom": {
+    "value": "كاشف على السفلي"
+  },
+  "autoRepeat": {
+    "value": "وضع الإطلاق التلقائي"
+  },
+  "detectorSize": {
+    "value": "الحجم"
+  },
+  "detect": {
+    "value": "كشف"
+  },
+  "resetDetector": {
+    "value": "إعادة ضبط"
+  },
+  "particleDetected": {
+    "value": "تم كشف<br>جسيم"
+  },
+  "notDetected": {
+    "value": "لم يُكشف<br>أي جسيم"
+  },
+  "snapshotSlitConfiguration.bothOpen": {
+    "value": "الشقان مفتوحان"
+  },
+  "snapshotSlitConfiguration.coverLeft": {
+    "value": "الشق الأيسر مغطى"
+  },
+  "snapshotSlitConfiguration.coverRight": {
+    "value": "الشق الأيمن مغطى"
+  },
+  "snapshotSlitConfiguration.detectorLeft": {
+    "value": "كاشف على الشق الأيسر"
+  },
+  "snapshotSlitConfiguration.detectorRight": {
+    "value": "كاشف على الشق الأيمن"
+  },
+  "snapshotSlitConfiguration.detectorBoth": {
+    "value": "كاشف على الشقين"
+  },
+  "snapshotSlitConfiguration.noBarrier": {
+    "value": "بلا حاجز"
+  },
+  "snapshotSlitConfiguration.coverTop": {
+    "value": "الشق العلوي مغطى"
+  },
+  "snapshotSlitConfiguration.coverBottom": {
+    "value": "الشق السفلي مغطى"
+  },
+  "snapshotSlitConfiguration.detectorTop": {
+    "value": "كاشف على الشق العلوي"
+  },
+  "snapshotSlitConfiguration.detectorBottom": {
+    "value": "كاشف على الشق السفلي"
+  }
+}

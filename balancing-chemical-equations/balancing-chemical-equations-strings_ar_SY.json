@@ -1,0 +1,89 @@
+{
+  "screen.intro": {
+    "value": "مقدمة"
+  },
+  "screen.equations": {
+    "value": "المعادلات"
+  },
+  "screen.game": {
+    "value": "لعبة"
+  },
+  "none": {
+    "value": "لاشيء"
+  },
+  "separateWater": {
+    "value": "تحليل الماء"
+  },
+  "hideWhy": {
+    "value": "إخفاء السبب"
+  },
+  "showAnswer": {
+    "value": "إظهار الإجابة"
+  },
+  "tryAgain": {
+    "value": "محاولة أخرى"
+  },
+  "balanced": {
+    "value": "موزونـة"
+  },
+  "notBalanced": {
+    "value": "غير موزونـة"
+  },
+  "balancing-chemical-equations.title": {
+    "value": "موازنة المعادلات الكيميائية"
+  },
+  "combustMethane": {
+    "value": "احتراق الميثان"
+  },
+  "next": {
+    "value": "التالي"
+  },
+  "check": {
+    "value": "التحقق"
+  },
+  "makeAmmonia": {
+    "value": "تشكيل الأمونيا"
+  },
+  "showWhy": {
+    "value": "إظهار السبب"
+  },
+  "simplified": {
+    "value": "مبسّط"
+  },
+  "notSimplified": {
+    "value": "غير بسيطة"
+  },
+  "view": {
+    "value": "العرض"
+  },
+  "reactants": {
+    "value": "المُتفاعلات"
+  },
+  "products": {
+    "value": "النَّواتج"
+  },
+  "chooseYourLevel": {
+    "value": "اختر مستواك"
+  },
+  "pattern_0level": {
+    "value": "المستوى {0}"
+  },
+  "pattern_0points": {
+    "value": "+{0}"
+  },
+  "synthesis": {
+    "value": "اتحاد"
+  },
+  "decomposition": {
+    "value": "تفكك"
+  },
+  "combustion": {
+    "value": "احتراق"
+  },
+  "initialCoefficient": {
+    "value": "الأمثال الابتدائية"
+  },
+  "initialCoefficientDescription": {
+    "value": "قيمة الأمثال الابتدائية لكل حدّ في كل معادلة."
+  }
+}

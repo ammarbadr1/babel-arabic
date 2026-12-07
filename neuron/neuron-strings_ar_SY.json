@@ -1,0 +1,77 @@
+{
+  "neuron.title": {
+    "value": "الخلايا العصبية"
+  },
+  "stimulateNeuron": {
+    "value": "يحفز/nالخلايا العصبية"
+  },
+  "legend": {
+    "value": "عنوان تفسيري"
+  },
+  "sodiumIon": {
+    "value": "أيون الصوديوم (+Na)"
+  },
+  "potassiumIon": {
+    "value": "أيون البوتاسيوم (+K)"
+  },
+  "sodiumGatedChannel": {
+    "value": "قناة الصوديوم المسورة"
+  },
+  "potassiumGatedChannel": {
+    "value": "قناة البوتاسيوم المسورة"
+  },
+  "sodiumLeakChannel": {
+    "value": "قناة تسرب الصوديوم"
+  },
+  "potassiumLeakChannel": {
+    "value": "قناة تسرب البوتاسيوم"
+  },
+  "allIons": {
+    "value": "كل الأيونات"
+  },
+  "potentialChart": {
+    "value": "جدول القدرة"
+  },
+  "charges": {
+    "value": "الشحنات"
+  },
+  "concentrations": {
+    "value": "التركيزات"
+  },
+  "chartTitle": {
+    "value": "قوة الغشاء ضد الوقت"
+  },
+  "chartYAxisLabel": {
+    "value": "قوة الغشاء (ميلي فولت)"
+  },
+  "chartXAxisLabel": {
+    "value": "الوقت (ميلي ثا)"
+  },
+  "chartClear": {
+    "value": "صافي"
+  },
+  "showLegend": {
+    "value": "عرض"
+  },
+  "units.mM": {
+    "value": "ميلي مول/ل"
+  },
+  "concentrationReadoutPattern.0label.1value.2units": {
+    "value": "{0} [{1} {2}]"
+  },
+  "potassiumChemicalSymbol": {
+    "value": "+K"
+  },
+  "sodiumChemicalSymbol": {
+    "value": "+Na"
+  },
+  "fastForward": {
+    "value": "تقديم سريع"
+  },
+  "normal": {
+    "value": "طبيعي"
+  },
+  "slowMotion": {
+    "value": "حركة بطيئة"
+  }
+}

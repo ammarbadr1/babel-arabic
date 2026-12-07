@@ -1,0 +1,206 @@
+{
+  "keplers-laws.title": {
+    "value": "قوانين كبلر"
+  },
+  "screen.firstLaw": {
+    "value": "القانون الأول"
+  },
+  "screen.secondLaw": {
+    "value": "القانون الثاني"
+  },
+  "screen.thirdLaw": {
+    "value": "القانون الثالث"
+  },
+  "screen.allLaws": {
+    "value": "جميع القوانين"
+  },
+  "undefined": {
+    "value": "غير معرفة"
+  },
+  "alwaysCircular": {
+    "value": "دائماً دائرية"
+  },
+  "targetOrbit": {
+    "value": "المدار المستهدف:"
+  },
+  "stopwatch": {
+    "value": "ساعة الإيقاف"
+  },
+  "axes": {
+    "value": "محاور"
+  },
+  "foci": {
+    "value": "بؤر"
+  },
+  "string": {
+    "value": "خيط"
+  },
+  "semiaxes": {
+    "value": "المزج"
+  },
+  "eccentricity": {
+    "value": "الانحراف"
+  },
+  "apoapsis": {
+    "value": "نهاية المسار"
+  },
+  "periapsis": {
+    "value": "محيط"
+  },
+  "starMass": {
+    "value": "كتلة النجوم"
+  },
+  "ourSun": {
+    "value": "شمسنا"
+  },
+  "period": {
+    "value": "فترة"
+  },
+  "periodDivision": {
+    "value": "أقسام الفترة"
+  },
+  "areaValues": {
+    "value": "قيم المنطقة"
+  },
+  "timeValues": {
+    "value": "قيم الوقت"
+  },
+  "areaUnits": {
+    "value": "المساحة (و.ف<sup>2</sup>)"
+  },
+  "sweptArea": {
+    "value": "المنطقة التي تم مسحها"
+  },
+  "none": {
+    "value": "لا شي"
+  },
+  "graph.title": {
+    "value": "الخط البياني لـ {{period}} بدلالة {{axis}}"
+  },
+  "graph.a": {
+    "value": "المحور شبه الرئيسي (أ)"
+  },
+  "graph.t": {
+    "value": "الفترة (ت)"
+  },
+  "units.AU": {
+    "value": "و.ف"
+  },
+  "units.years": {
+    "value": "سنين"
+  },
+  "units.kms": {
+    "value": "كم /ث"
+  },
+  "symbol.a": {
+    "value": "أ"
+  },
+  "symbol.b": {
+    "value": "ب"
+  },
+  "symbol.c": {
+    "value": "ج"
+  },
+  "symbol.d": {
+    "value": "d"
+  },
+  "symbol.r": {
+    "value": "r"
+  },
+  "symbol.R": {
+    "value": "ر"
+  },
+  "symbol.T": {
+    "value": "T"
+  },
+  "symbol.v": {
+    "value": "v"
+  },
+  "pattern.valueUnits": {
+    "value": "{{value}} {{units}}"
+  },
+  "pattern.warningMessage": {
+    "value": "تحذير: {{message}}"
+  },
+  "warning.theBodyWillCrashIntoTheSun": {
+    "value": "سوف يصطدم الجسم بالشمس."
+  },
+  "warning.theBodyWillEscapeTheSystem": {
+    "value": "سوف يهرب الجسم من النظام."
+  },
+  "orbit.mercury": {
+    "value": "عطارد"
+  },
+  "orbit.venus": {
+    "value": "الزهرة"
+  },
+  "orbit.earth": {
+    "value": "الأرض"
+  },
+  "orbit.mars": {
+    "value": "المريخ"
+  },
+  "orbit.jupiter": {
+    "value": "المشتري"
+  },
+  "orbit.eris": {
+    "value": "إريس"
+  },
+  "orbit.nereid": {
+    "value": "نيريد"
+  },
+  "orbit.halley": {
+    "value": "هالي"
+  },
+  "orbit.targetOrbit1": {
+    "value": "المدار الهدف 1"
+  },
+  "orbit.targetOrbit2": {
+    "value": "المدار الهدف 2"
+  },
+  "orbit.targetOrbit3": {
+    "value": "المدار الهدف 3"
+  },
+  "orbit.targetOrbit4": {
+    "value": "المدار الهدف 4"
+  },
+  "keyboardHelpDialog.chooseATargetOribit": {
+    "value": "اختر المدار المستهدف"
+  },
+  "keyboardHelpDialog.targetOrbits": {
+    "value": "المدرات المستهدفة"
+  },
+  "keyboardHelpDialog.targetOrbit": {
+    "value": "المدار المستهدف"
+  },
+  "infoDialog.orbitalData": {
+    "value": "البيانات المدارية"
+  },
+  "infoDialog.moreOrbitalData": {
+    "value": "المزيد من البيانات المدارية"
+  },
+  "infoDialog.semiMajorAxis": {
+    "value": "<b>نصف المحور الأكبر (a):</b> يمثل نصف القطر الأطول للمدار الإهليلجي."
+  },
+  "infoDialog.semiMinorAxis": {
+    "value": "<b>نصف المحور الأصغر (b):</b> يمثل نصف القطر الأقصر للمدار الإهليلجي."
+  },
+  "infoDialog.focalDistance": {
+    "value": "<b>البعد البؤري (c):</b> يمثل البعد بين مركز القطع الناقص وإحدى البؤرتين."
+  },
+  "infoDialog.planetsPositionVector": {
+    "value": "<b>شعاع موضع الكوكب (|r| و θ<sub>r</sub>):</b> طويلة الشعاع |r| تساوي البعد بين النجم والكوكب. ويُقاس اتجاه الشعاع (θ<sub>r</sub>) بالنسبة إلى الأفق."
+  },
+  "infoDialog.planetsVelocityVector": {
+    "value": "<b>شعاع سرعة الكوكب (|v| و θ<sub>v</sub>):</b> طويلة الشعاع |v| تساوي سرعة الكوكب. ويُقاس اتجاه الشعاع (θ<sub>v</sub>) بالنسبة إلى الأفق."
+  },
+  "infoDialog.angleBetweenVectors": {
+    "value": "<b>الزاوية بين الشعاعين r و v (θ<sub>rv</sub>)."
+  },
+  "preferences.moreOrbitalData.title": {
+    "value": "المزيد من البيانات المدارية"
+  },
+  "preferences.moreOrbitalData.description": {
+    "value": "اعرض معلومات حول موقع الكوكب وأشعة السرعة في شاشتي القانون الأول والثاني."
+  }
+}

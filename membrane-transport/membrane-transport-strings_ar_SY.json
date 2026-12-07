@@ -1,0 +1,146 @@
+{
+  "membrane-transport.title": {
+    "value": "النقل الغشائي"
+  },
+  "screen.simpleDiffusion": {
+    "value": "الانتشار البسيط"
+  },
+  "screen.facilitatedDiffusion": {
+    "value": "الانتشار الميسر"
+  },
+  "screen.activeTransport": {
+    "value": "النقل النشط"
+  },
+  "screen.playground": {
+    "value": "ملعب"
+  },
+  "solutes": {
+    "value": "المواد المذابة"
+  },
+  "soluteNames.oxygen": {
+    "value": "O<sub>2</sub>"
+  },
+  "soluteNames.carbonDioxide": {
+    "value": "CO<sub>2</sub>"
+  },
+  "soluteNames.sodiumIon": {
+    "value": "Na<sup>+</sup>"
+  },
+  "soluteNames.potassiumIon": {
+    "value": "K<sup>+</sup>"
+  },
+  "soluteNames.glucose": {
+    "value": "الجلوكوز"
+  },
+  "soluteNames.atp": {
+    "value": "ادينوسين ثلاثي الفوسفات"
+  },
+  "cellRegions.outside": {
+    "value": "الخارج"
+  },
+  "cellRegions.inside": {
+    "value": "داخل"
+  },
+  "outsideSodiumTooLow": {
+    "value": "الصوديوم في الخارج منخفض جدًا!"
+  },
+  "transportProteinToolbox.voltageGatedChannels": {
+    "value": "القنوات المعتمدة على التوتر"
+  },
+  "transportProteinToolbox.ligandGatedChannels": {
+    "value": "القنوات ذات البوابات الربيطية"
+  },
+  "transportProteinToolbox.activeTransporters": {
+    "value": "الناقلات النشطة"
+  },
+  "transportProteinToolbox.leakageChannels": {
+    "value": "قنوات التسرب"
+  },
+  "transportProteinToolbox.naPlusKPlusPump": {
+    "value": "Na<sup>+</sup>/K<sup>+</sup><br>مضخة"
+  },
+  "transportProteinToolbox.sodiumGlucoseCotransporter": {
+    "value": "Na<sup>+</sup>/الجلوكوز<br>ناقل مساعد"
+  },
+  "transportProteinToolbox.membranePotentialMV": {
+    "value": "كمون الغشاء (ميلي فولت)"
+  },
+  "transportProteinToolbox.charges": {
+    "value": "شحنات"
+  },
+  "transportProteinToolbox.addLigands": {
+    "value": "إضافة الروابط"
+  },
+  "transportProteinToolbox.removeLigands": {
+    "value": "إزالة الروابط"
+  },
+  "preferencesDialog.simulation.animateLipids.label": {
+    "value": "الرسوم المتحركة للدهون"
+  },
+  "preferencesDialog.simulation.animateLipids.description": {
+    "value": "رسوم متحركة لطبقة ثنائية من الفوسفوليبيد تشكل غشاء الخلية."
+  },
+  "preferencesDialog.simulation.glucoseMetabolism.label": {
+    "value": "استقلاب الجلوكوز"
+  },
+  "preferencesDialog.simulation.glucoseMetabolism.description": {
+    "value": "تتلاشى جزيئات الجلوكوز داخل الخلية لمحاكاة التحويل لعملية التمثيل الغذائي الخلوي."
+  },
+  "preferencesDialog.audio.sounds.stereoCrossingSounds.label": {
+    "value": "أصوات عبور ستيريو"
+  },
+  "preferencesDialog.audio.sounds.stereoCrossingSounds.description": {
+    "value": "قم بالتأكيد على اتجاه نقل المواد المذابة عن طريق تعيين الصوت إلى القنوات اليمنى (من الخارج إلى الداخل) واليسرى (من الداخل إلى الخارج)."
+  },
+  "soluteConcentrationsAccordionBox.title": {
+    "value": "تركيزات المواد المذابة"
+  },
+  "settings.crossingHighlights": {
+    "value": "أبرز معالم العبور"
+  },
+  "settings.crossingSounds": {
+    "value": "أصوات العبور"
+  },
+  "keyboardHelp.soluteAdjusters.title": {
+    "value": "منظمات المذاب"
+  },
+  "keyboardHelp.soluteAdjusters.addOrRemoveALot": {
+    "value": "ضبط كمية المذاب المختارة"
+  },
+  "keyboardHelp.soluteAdjusters.addOrRemoveALittle": {
+    "value": "تعديل بكميات أصغر"
+  },
+  "keyboardHelp.transportProteinsAndLigands.title": {
+    "value": "بروتينات النقل أو الربيطة"
+  },
+  "keyboardHelp.transportProteinsAndLigands.navigate": {
+    "value": "التنقل بين البروتينات في صندوق الأدوات أو الربيطة المضافة"
+  },
+  "keyboardHelp.transportProteinsAndLigands.grabOrRelease": {
+    "value": "الاستيلاء أو الإفراج"
+  },
+  "keyboardHelp.transportProteinsAndLigands.moveGrabbedItem": {
+    "value": "نقل البروتين أو الربيطة الملتقطة بين مواقع الإسقاط المتاحة"
+  },
+  "keyboardHelp.transportProteinsAndLigands.cancelGrab": {
+    "value": "إلغاء التفاعل بين الإمساك أو النقل"
+  },
+  "keyboardHelp.sortOrDeleteProteins.title": {
+    "value": "فرز أو حذف البروتينات الموجودة في الغشاء"
+  },
+  "keyboardHelp.sortOrDeleteProteins.navigateProteins": {
+    "value": "التنقل بين البروتينات في الغشاء"
+  },
+  "keyboardHelp.sortOrDeleteProteins.grabProtein": {
+    "value": "انتزاع البروتين في الغشاء"
+  },
+  "keyboardHelp.sortOrDeleteProteins.moveGrabbedProtein": {
+    "value": "نقل البروتين الملتقط بين الفتحات"
+  },
+  "keyboardHelp.sortOrDeleteProteins.releaseProtein": {
+    "value": "قم بإطلاق البروتين الذي تم الاستيلاء عليه في الفتحة الفارغة أو قم بتبديل الفتحات"
+  },
+  "keyboardHelp.sortOrDeleteProteins.deleteProtein": {
+    "value": "حذف البروتين الملتقط"
+  }
+}

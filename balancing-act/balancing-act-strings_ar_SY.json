@@ -1,0 +1,98 @@
+{
+  "balanceLab": {
+    "value": "معمل قياس التوازن"
+  },
+  "level": {
+    "value": "مستوى الاتزان"
+  },
+  "people": {
+    "value": "الناس"
+  },
+  "forcesFromObjects": {
+    "value": "اتجاه القوة"
+  },
+  "meters": {
+    "value": "الأمتار"
+  },
+  "kg": {
+    "value": "كغ"
+  },
+  "mysteryObjects": {
+    "value": "اجسام مجهولة الوزن"
+  },
+  "whatWillHappen": {
+    "value": "اختر الاجابة المناسبة ؟"
+  },
+  "massLabelH": {
+    "value": "الكتلة ح"
+  },
+  "massLabelG": {
+    "value": "الكتلة ز"
+  },
+  "massLabelF": {
+    "value": "الكتلة و"
+  },
+  "rulers": {
+    "value": "مسطرة القياس"
+  },
+  "massLabelE": {
+    "value": "الكتلة هـ"
+  },
+  "massLabelD": {
+    "value": "الكتلة د"
+  },
+  "massLabels": {
+    "value": "قيم الكتل"
+  },
+  "unknownMassLabel": {
+    "value": "كتلة غير معلومة"
+  },
+  "massLabelC": {
+    "value": "الكتلة ج"
+  },
+  "massLabelB": {
+    "value": "الكتلة ب"
+  },
+  "massLabelA": {
+    "value": "الكتلة أ"
+  },
+  "whatIsTheMass": {
+    "value": "كم قيمة الكتلة المجهولة ؟"
+  },
+  "bricks": {
+    "value": "الطوب"
+  },
+  "pattern0Label1Value": {
+    "value": "{1}{0}"
+  },
+  "pattern0Value1Units": {
+    "value": "{0}{1}"
+  },
+  "intro": {
+    "value": "المقدمة"
+  },
+  "balancing-act.title": {
+    "value": "قانون تحقيق التوازن"
+  },
+  "show": {
+    "value": "إظهار"
+  },
+  "game": {
+    "value": "العاب توازن"
+  },
+  "balanceMe": {
+    "value": "توازني!"
+  },
+  "position": {
+    "value": "الوضعية"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "marks": {
+    "value": "العلامات"
+  },
+  "startOver": {
+    "value": "البدء من جديد"
+  }
+}

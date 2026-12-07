@@ -1,0 +1,158 @@
+{
+  "models-of-the-hydrogen-atom.title": {
+    "value": "نماذج ذرة الهيدروجين"
+  },
+  "screen.spectra": {
+    "value": "الأطياف"
+  },
+  "screen.energyLevels": {
+    "value": "مستويات الطاقة"
+  },
+  "3DHeight": {
+    "value": "ارتفاع ثلاثي الأبعاد"
+  },
+  "billiardBall": {
+    "value": "كرة البلياردو"
+  },
+  "bohr": {
+    "value": "بور"
+  },
+  "brightness": {
+    "value": "سطوع"
+  },
+  "classical": {
+    "value": "كلاسيكي"
+  },
+  "classicalSolarSystem": {
+    "value": "النظام الشمسي الكلاسيكي"
+  },
+  "deBroglie": {
+    "value": "دي بروجلي"
+  },
+  "electron": {
+    "value": "إلكترون"
+  },
+  "electronEnergyLevel": {
+    "value": "مستوى طاقة الإلكترون"
+  },
+  "experiment": {
+    "value": "تجربة"
+  },
+  "model": {
+    "value": "نموذج"
+  },
+  "hydrogenSymbol": {
+    "value": "H"
+  },
+  "symbolEquals": {
+    "value": "{{symbol}} ="
+  },
+  "symbolEqualsValue": {
+    "value": "{{symbol}} = {{value}}"
+  },
+  "nlmEquals": {
+    "value": "({{nSymbol}},{{lSymbol}},{{mSymbol}}) = ({{nValue}},{{lValue}},{{mValue}}) = {{nValue}}{{orbitalShape}}"
+  },
+  "photon": {
+    "value": "فوتون"
+  },
+  "plumPudding": {
+    "value": "بودنغ البرقوق"
+  },
+  "proton": {
+    "value": "بروتون"
+  },
+  "quantum": {
+    "value": "الكم"
+  },
+  "radialDistance": {
+    "value": "المسافة الشعاعية"
+  },
+  "schrodinger": {
+    "value": "شرودنجر"
+  },
+  "spectrometerPhotonsEmittedPerNanometer": {
+    "value": "مطياف (الفوتونات المنبعثة / نانومتر)"
+  },
+  "n": {
+    "value": "n"
+  },
+  "l": {
+    "value": "l"
+  },
+  "m": {
+    "value": "m"
+  },
+  "x": {
+    "value": "x"
+  },
+  "z": {
+    "value": "z"
+  },
+  "exciteElectron": {
+    "value": "إثارة الإلكترون"
+  },
+  "white": {
+    "value": "أبيض"
+  },
+  "monochromatic": {
+    "value": "أحادي اللون"
+  },
+  "uv": {
+    "value": "الأشعة فوق البنفسجية"
+  },
+  "ir": {
+    "value": "الأشعة تحت الحمراء"
+  },
+  "visible": {
+    "value": "مرئي"
+  },
+  "nTransition": {
+    "value": "n انتقال"
+  },
+  "wavelengthNanometers": {
+    "value": "الطول الموجي (نانومتر)"
+  },
+  "questionMark": {
+    "value": "?"
+  },
+  "transitions": {
+    "value": "انتقالات"
+  },
+  "s": {
+    "value": "s"
+  },
+  "p": {
+    "value": "p"
+  },
+  "d": {
+    "value": "d"
+  },
+  "quantumNumbers": {
+    "value": "الأعداد الكمومية"
+  },
+  "nlmInfo": {
+    "value": "يستخدم نموذج شرودنغر 3 أعداد كمومية ({{n}},{{l}},{{m}}) لوصف الموقع الأكثر احتمالاً لوجود الإلكترون، ويُعرف أيضاً باسم <b>المدار</b>."
+  },
+  "nInfo": {
+    "value": "{{n}}، وهو <b>الرقم الكمي الرئيسي</b>، يصف طاقة الإلكترون والمسافة المحتملة بينه وبين النواة."
+  },
+  "lInfo": {
+    "value": "{{l}}، <b>العدد الكمومي الزاوي</b>، يصف شكل المدار. تكون أشكال المدارات كروية ({{l}} = 0 أو {{s}})، وعلى شكل حبة فول سوداني ({{l}} = 1 أو {{p}})، وتزداد تعقيداً كلما ازداد {{l}}."
+  },
+  "mInfo": {
+    "value": "{{m}}، وهو <b>الرقم الكمي المغناطيسي</b>، يصف اتجاه المدار في الفضاء."
+  },
+  "snapshotNumberName": {
+    "value": "لقطة {{number}}: {{name}}"
+  },
+  "energy": {
+    "value": "طاقة"
+  },
+  "experimentOopsDialogTitle": {
+    "value": "يا للأسف!"
+  },
+  "experimentOopsDialogMessage": {
+    "value": "الإلكترون عالق في حالة مثارة. إعادة ضبط الإلكترون."
+  }
+}

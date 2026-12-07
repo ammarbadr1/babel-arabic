@@ -1,0 +1,89 @@
+{
+  "appliedForce": {
+    "value": "القوة المضافة"
+  },
+  "appliedForceColon": {
+    "value": "القوة المضافة"
+  },
+  "appliedForceNumber": {
+    "value": "القوة المضافة {0}:"
+  },
+  "barGraph": {
+    "value": "شريط رسم البياني"
+  },
+  "bottomSpring": {
+    "value": "الزنبرك السفلي:"
+  },
+  "components": {
+    "value": "مكونات"
+  },
+  "displacement": {
+    "value": "تغيير موضع"
+  },
+  "displacementColon": {
+    "value": "تغيير موضع"
+  },
+  "energy": {
+    "value": "الطاقة"
+  },
+  "energyPlot": {
+    "value": "رسم بياني للطاقة"
+  },
+  "equilibriumPosition": {
+    "value": "موقع التوازن"
+  },
+  "forcePlot": {
+    "value": "رسم بياني للقوة"
+  },
+  "hookes-law.title": {
+    "value": "قانون هوك"
+  },
+  "intro": {
+    "value": "مقدمة"
+  },
+  "joules": {
+    "value": "جول"
+  },
+  "leftSpring": {
+    "value": "الزنبرك الأيسر:"
+  },
+  "meters": {
+    "value": "م"
+  },
+  "newtons": {
+    "value": "نيوتن"
+  },
+  "newtonsPerMeter": {
+    "value": "نيوتن/م"
+  },
+  "pattern.0value.1units": {
+    "value": "{0} {1}"
+  },
+  "potentialEnergy": {
+    "value": "الطاقة الكامنة"
+  },
+  "rightSpring": {
+    "value": "الزنبرك الأيمن:"
+  },
+  "springConstant": {
+    "value": "ثابت قوة الزنبرك"
+  },
+  "springConstantNumber": {
+    "value": "ثابت قوة الزنبرك {0}:"
+  },
+  "springForce": {
+    "value": "قوة الزنبرك"
+  },
+  "systems": {
+    "value": "أنظمة"
+  },
+  "topSpring": {
+    "value": "الزنبرك العلوي:"
+  },
+  "total": {
+    "value": "الإجمالي"
+  },
+  "values": {
+    "value": "القيم"
+  }
+}

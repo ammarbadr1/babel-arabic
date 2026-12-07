@@ -1,0 +1,71 @@
+{
+  "chains.title": {
+    "value": "السلاسل"
+  },
+  "screen.chains": {
+    "value": "السلاسل"
+  },
+  "screen.directional": {
+    "value": "الاتجاهية"
+  },
+  "plainString": {
+    "value": "ليس من السهل أن تكون أخضر."
+  },
+  "multilineString": {
+    "value": "امنحني<br>استراحة."
+  },
+  "htmlString": {
+    "value": "الانعطاف يساراً عند الإشارة <i>الحمراء</i> خطوة <b>جريئة</b>."
+  },
+  "patternString": {
+    "value": "{0}: {1} {2}"
+  },
+  "namedPlaceholdersString": {
+    "value": "{{name}} يسير بسرعة {{speed}} كم/س"
+  },
+  "size": {
+    "value": "حجم"
+  },
+  "nestedLevel1.nestedLevel2.message": {
+    "value": "هذه رسالة متداخلة."
+  },
+  "directional.valuePattern": {
+    "value": "{{value}}"
+  },
+  "directional.valueSignPattern": {
+    "value": "{{sign}}{{value}}"
+  },
+  "directional.valueUnitsPattern": {
+    "value": "{{value}} {{units}}"
+  },
+  "directional.valueSignUnitsPattern": {
+    "value": "{{sign}}{{value}} {{units}}"
+  },
+  "directional.signValueCurrencyPattern": {
+    "value": "{{sign}}{{value}}{{currency}}"
+  },
+  "directional.signCurrencyValuePattern": {
+    "value": "{{sign}}{{currency}}{{value}}"
+  },
+  "directional.wordParenthesesColonValuePattern": {
+    "value": "{{word}} ({{units}}): {{value}}"
+  },
+  "directional.subscriptsAndSuperscriptsPattern": {
+    "value": "{{units}}<sup>{{value}}</sup> + {{units}}<sub>{{value}}</sub>"
+  },
+  "directional.wordEqualsSignCurrencyValuePattern": {
+    "value": "{{word}} = {{sign}}{{currency}}{{value}}"
+  },
+  "directional.units": {
+    "value": "كم"
+  },
+  "directional.celcius": {
+    "value": "°س"
+  },
+  "directional.currency": {
+    "value": "ل.س"
+  },
+  "directional.word": {
+    "value": "هولا يون بلانكو"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "acceleration": {
+    "value": "تسارع"
+  },
+  "body.custom": {
+    "value": "اختياري"
+  },
+  "body.earth": {
+    "value": "الأرض"
+  },
+  "body.jupiter": {
+    "value": "المشتري"
+  },
+  "body.moon": {
+    "value": "القمر"
+  },
+  "body.planetX": {
+    "value": "الكوكب س"
+  },
+  "cm": {
+    "value": "سم"
+  },
+  "constantParameter": {
+    "value": "معامل ثابت"
+  },
+  "damping": {
+    "value": "التخميد"
+  },
+  "dampingEqualsZero": {
+    "value": "التخميد {{equalsZero}}"
+  },
+  "displacement": {
+    "value": "إزاحة"
+  },
+  "elasticPotentialEnergy": {
+    "value": "طاقة الوضع المرنة"
+  },
+  "energyGraph": {
+    "value": "الرسم البياني للطاقة"
+  },
+  "energyLegend": {
+    "value": "دليل الطاقة"
+  },
+  "equilibriumPosition": {
+    "value": "وضع التوازن"
+  },
+  "eTherm": {
+    "value": "E<sub>حرارية</sub>"
+  },
+  "eTot": {
+    "value": "E<sub>كلية</sub>"
+  },
+  "forces": {
+    "value": "القوى"
+  },
+  "gravitationalPotentialEnergy": {
+    "value": "طاقة الوضع الجاذبية"
+  },
+  "gravityValue": {
+    "value": "{{gravity}} م/ثا<sup>2</sup>"
+  },
+  "gravity": {
+    "value": "الجاذبية"
+  },
+  "heightEqualsZero": {
+    "value": "ارتفاع = 0"
+  },
+  "ke": {
+    "value": "ط.ح"
+  },
+  "kineticEnergy": {
+    "value": "الطاقة الحركية"
+  },
+  "large": {
+    "value": "كبير"
+  },
+  "long": {
+    "value": "طويل"
+  },
+  "lots": {
+    "value": "قوية"
+  },
+  "mass": {
+    "value": "الكتلة"
+  },
+  "massEquilibrium": {
+    "value": "توازن الكتلة"
+  },
+  "massValue": {
+    "value": "{{mass}} غ"
+  },
+  "masses-and-springs.title": {
+    "value": "الكتل و النوابض"
+  },
+  "naturalLength": {
+    "value": "الطول الطبيعي"
+  },
+  "movableLine": {
+    "value": "خط قابل للتحريك"
+  },
+  "netForce": {
+    "value": "محصلة القوى"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "peElas": {
+    "value": "E<sub>p مرونية</sub>"
+  },
+  "peGrav": {
+    "value": "E<sub>p ثقالية</sub>"
+  },
+  "questionMark": {
+    "value": "؟"
+  },
+  "screen.energy": {
+    "value": "الطاقة"
+  },
+  "screen.intro": {
+    "value": "مقدمة"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  },
+  "screen.vectors": {
+    "value": "متَّجهات"
+  },
+  "short": {
+    "value": "قصير"
+  },
+  "spring": {
+    "value": "زنبرك"
+  },
+  "springStrength": {
+    "value": "قوة النابض {{spring}}"
+  },
+  "springConstant": {
+    "value": "ثابت صلابة النابض"
+  },
+  "springConstantPattern": {
+    "value": "ثابت الزنبرك{{spring}}"
+  },
+  "length": {
+    "value": "طول الزنبرك {{spring}}"
+  },
+  "periodTrace": {
+    "value": "متتبع الدورة"
+  },
+  "small": {
+    "value": "صغير"
+  },
+  "thermalEnergy": {
+    "value": "الطاقة الحرارية"
+  },
+  "thickness": {
+    "value": "السَّماكه"
+  },
+  "totalEnergy": {
+    "value": "مجموع الكلي للطاقة"
+  },
+  "velocity": {
+    "value": "سرعة"
+  },
+  "whatIsTheValueOfGravity": {
+    "value": "ما هي قيمة الجاذبية ؟"
+  }
+}

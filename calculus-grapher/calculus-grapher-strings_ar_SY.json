@@ -1,0 +1,98 @@
+{
+  "calculus-grapher.title": {
+    "value": "حساب التفاضل والتكامل"
+  },
+  "screen.derivative": {
+    "value": "المشتق"
+  },
+  "screen.integral": {
+    "value": "أساسي"
+  },
+  "screen.advanced": {
+    "value": "متقدم"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  },
+  "smooth": {
+    "value": "سلس"
+  },
+  "symbol.d": {
+    "value": "د"
+  },
+  "symbol.f": {
+    "value": "f"
+  },
+  "symbol.x": {
+    "value": "x"
+  },
+  "symbol.t": {
+    "value": "ر"
+  },
+  "discontinuities": {
+    "value": "الانقطاعات"
+  },
+  "values": {
+    "value": "قيم"
+  },
+  "notation": {
+    "value": "الرموز"
+  },
+  "lagrange": {
+    "value": "لاغرانج:"
+  },
+  "leibniz": {
+    "value": "لايبنتز:"
+  },
+  "variable": {
+    "value": "عامل"
+  },
+  "checkbox.areaUnderCurve": {
+    "value": "منطقة تحت <br> منحنى"
+  },
+  "checkbox.tangent": {
+    "value": "الظل"
+  },
+  "barometer.netSignedArea": {
+    "value": "صافي منطقة <br> الموقع"
+  },
+  "barometer.slopeOfTangent": {
+    "value": "منحدر <br> الظل"
+  },
+  "predict": {
+    "value": "يتنبأ"
+  },
+  "show": {
+    "value": "يعرض"
+  },
+  "predictPreference": {
+    "value": "يتنبأ"
+  },
+  "valuesPreferenceDescription": {
+    "value": "إظهار القيم على محاور الرسم البياني ، والخط المرجعي ، و \"منحدر الظل\" ، و \"صافي المساحة الموقعة\"."
+  },
+  "predictPreferenceDescription": {
+    "value": "يضيف وضعا يتيح لك توقع  f({{variable}})."
+  },
+  "referenceLine": {
+    "value": "مرجع <br> الخط"
+  },
+  "curveManipulatorKeyboardCue": {
+    "value": "لـ<b>إمساك</b> المنحني أو <b>إفلاته</b>"
+  },
+  "keyboardHelp.curveManipulator": {
+    "value": "أداة تعديل المنحني"
+  },
+  "keyboardHelp.grabOrReleaseCurve": {
+    "value": "إمساك المنحني أو إفلاته"
+  },
+  "keyboardHelp.tangentToolOrReferenceLine": {
+    "value": "أداة المماس أو الخط المرجعي"
+  },
+  "keyboardHelp.areaUnderCurveToolOrReferenceLine": {
+    "value": "أداة المساحة تحت المنحني أو الخط المرجعي"
+  },
+  "keyboardHelp.referenceLine": {
+    "value": "الخط المرجعي"
+  }
+}

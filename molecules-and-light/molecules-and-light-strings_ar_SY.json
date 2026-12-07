@@ -1,0 +1,104 @@
+{
+  "molecules-and-light.title": {
+    "value": "الجزيئات والضوء"
+  },
+  "QuadWavelengthSelector.Microwave": {
+    "value": "ميكروويف"
+  },
+  "QuadWavelengthSelector.Infrared": {
+    "value": "أشعة تحت الحمراء"
+  },
+  "QuadWavelengthSelector.Visible": {
+    "value": "الضوء المرئي"
+  },
+  "QuadWavelengthSelector.Ultraviolet": {
+    "value": "أشعة فوق البنفسجية"
+  },
+  "QuadWavelengthSelector.HigherEnergy": {
+    "value": "طاقة أعلى"
+  },
+  "molecularNamePattern": {
+    "value": "{0} ({1})"
+  },
+  "ControlPanel.CarbonMonoxide": {
+    "value": "أحادي أكسيد الكربون"
+  },
+  "ControlPanel.Nitrogen": {
+    "value": "النتروجين"
+  },
+  "ControlPanel.Oxygen": {
+    "value": "الأكسجين"
+  },
+  "ControlPanel.CarbonDioxide": {
+    "value": "ثنائي أكسيد الكربون"
+  },
+  "ControlPanel.Methane": {
+    "value": "الميثان"
+  },
+  "ControlPanel.NitrogenDioxide": {
+    "value": "ثنائي أكسيد النتروجين"
+  },
+  "ControlPanel.Ozone": {
+    "value": "الأوزون"
+  },
+  "ControlPanel.Water": {
+    "value": "الماء"
+  },
+  "ButtonNode.ReturnMolecule": {
+    "value": "إعادة الجزيء"
+  },
+  "SpectrumWindow.buttonCaption": {
+    "value": "إظهار طيف الضوء"
+  },
+  "SpectrumWindow.title": {
+    "value": "طيف الضوء"
+  },
+  "SpectrumWindow.frequencyArrowLabel": {
+    "value": "زيادة التواتر والطاقة"
+  },
+  "SpectrumWindow.wavelengthArrowLabel": {
+    "value": "زيادة الطول الموجي"
+  },
+  "SpectrumWindow.radioBandLabel": {
+    "value": "راديو"
+  },
+  "SpectrumWindow.microwaveBandLabel": {
+    "value": "موجة صغيرة"
+  },
+  "SpectrumWindow.infraredBandLabel": {
+    "value": "تحت الحمراء"
+  },
+  "SpectrumWindow.ultravioletBandLabel": {
+    "value": "فوق-\nالبنفسجي"
+  },
+  "SpectrumWindow.xrayBandLabel": {
+    "value": "الأشعة السينية"
+  },
+  "SpectrumWindow.gammaRayBandLabel": {
+    "value": "أشعة\nقاما"
+  },
+  "SpectrumWindow.visibleBandLabel": {
+    "value": "مرئي"
+  },
+  "SpectrumWindow.cyclesPerSecondUnits": {
+    "value": "هرتز"
+  },
+  "SpectrumWindow.metersUnits": {
+    "value": "م"
+  },
+  "keyboardHelpDialog.observationWindow": {
+    "value": "نافذة المشاهدة"
+  },
+  "keyboardHelpDialog.turnLightSourceOnOrOff": {
+    "value": "تشغيل أو الغاء مصدر الضوء"
+  },
+  "keyboardHelpDialog.pauseOrPlayShortcut": {
+    "value": "إيقاف أو تشغيل  ملاحظة التجربة في نافذة المشاهدة"
+  },
+  "keyboardHelpDialog.stepForwardShortcut": {
+    "value": "عند إيقاف التجربة مؤقتًا ، تقدم خطوة للأمام بخطوات أكبر"
+  },
+  "openSciEd.energySource": {
+    "value": "الطاقة من سطح الأرض"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "mean-share-and-balance.title": {
+    "value": "متوسط: ​​المشاركة والتوازن"
+  },
+  "screen.levelOut": {
+    "value": "تسوية"
+  },
+  "screen.distribute": {
+    "value": "توزيع"
+  },
+  "screen.fairShare": {
+    "value": "التقسيم العادل"
+  },
+  "screen.balancePoint": {
+    "value": "نقطة التوازن"
+  },
+  "predictMean": {
+    "value": "توقَّع المتوسط"
+  },
+  "mean": {
+    "value": "المتوسط الحسابي"
+  },
+  "tickMarks": {
+    "value": "علامات التجزئة"
+  },
+  "sync": {
+    "value": "المزامنة"
+  },
+  "collect": {
+    "value": "يجمع"
+  },
+  "share": {
+    "value": "يشارك"
+  },
+  "numberOfCups": {
+    "value": "عدد الكؤوس"
+  },
+  "introQuestion": {
+    "value": "ما هو متوسط ​​كمية المياه لكل حاوية؟"
+  },
+  "distributeQuestion": {
+    "value": "ما هو متوسط ​​عدد ألواح الحلوى للشخص الواحد؟"
+  },
+  "fairShareQuestion": {
+    "value": "ما هو متوسط ​​عدد التفاح للشخص الواحد؟"
+  },
+  "numberOfPeople": {
+    "value": "عدد الأشخاص"
+  },
+  "meanEqualSignPattern": {
+    "value": "المتوسط {{equals}} "
+  },
+  "totalCandyBarsPattern": {
+    "value": "المجموع = {{total}} لوح حلوى {{measurement}}"
+  },
+  "bar": {
+    "value": "لوح"
+  },
+  "bars": {
+    "value": "ألواح"
+  },
+  "totalApplesPattern": {
+    "value": "المجموع = {{total}} {{measurement}}"
+  },
+  "apple": {
+    "value": "تفاحة"
+  },
+  "apples": {
+    "value": "التفاح"
+  },
+  "totalDistancePattern": {
+    "value": "المسافة الكلية = {{total}} م"
+  },
+  "balancePointQuestion": {
+    "value": "ما هي مسافة الركلة المتوسطة؟"
+  },
+  "numberOfBalls": {
+    "value": "عدد الكرات"
+  },
+  "check": {
+    "value": "يفحص"
+  },
+  "reset": {
+    "value": "إعادة ضبط"
+  },
+  "remainderPattern": {
+    "value": "{{wholeNumber}}، والباقي {{remainder}}"
+  },
+  "total": {
+    "value": "المجموع"
+  },
+  "keyboardHelpDialog.balancePointScreen.sliderControlHeading": {
+    "value": "نقطة التوازن المحورية"
+  },
+  "keyboardHelpDialog.balancePointScreen.sliderVerb": {
+    "value": "يتحرك"
+  },
+  "keyboardHelpDialog.balancePointScreen.sliderNoun": {
+    "value": "مثلث الارتكاز"
+  },
+  "keyboardHelpDialog.balancePointScreen.numberSpinnerHeading": {
+    "value": "عدد الأشخاص"
+  },
+  "keyboardHelpDialog.numberSpinnerVerb": {
+    "value": "يتغير"
+  },
+  "keyboardHelpDialog.numberSpinnerNoun": {
+    "value": "رقم"
+  },
+  "keyboardHelpDialog.fairShareScreen.numberSpinnerHeading": {
+    "value": "عدد التفاحات أو الأشخاص"
+  },
+  "keyboardHelpDialog.distributeScreen.numberSpinnerHeading": {
+    "value": "عدد ألواح الحلوى أو الأشخاص"
+  },
+  "keyboardHelpDialog.distributeScreen.sliderControlHeading": {
+    "value": "تنبأ بالمتوسط"
+  },
+  "keyboardHelpDialog.distributeScreen.sliderControlNoun": {
+    "value": "علامة التنبؤ"
+  },
+  "keyboardHelpDialog.distributeScreen.grabOrReleaseItemHeading": {
+    "value": "لوح الحلوى الخاص بالمفكرة"
+  },
+  "keyboardHelpDialog.distributeScreen.grabOrReleaseItem": {
+    "value": "لوح حلوى"
+  },
+  "keyboardHelpDialog.distributeScreen.moveHeading": {
+    "value": "انقل لوح الحلوى المخصّص للمفكرة"
+  },
+  "keyboardHelpDialog.distributeScreen.moveDescription": {
+    "value": "حرك لوح الحلوى الممسوك"
+  },
+  "keyboardHelpDialog.levelOutScreen.numberSpinnerHeading": {
+    "value": "عدد الكؤوس"
+  },
+  "keyboardHelpDialog.levelOutScreen.sliderControlHeading": {
+    "value": "التنبؤ بمستوى المياه أو المتوسط"
+  },
+  "keyboardHelpDialog.levelOutScreen.sliderControlNoun": {
+    "value": "علامة مائية أو علامة تنبؤ"
+  }
+}

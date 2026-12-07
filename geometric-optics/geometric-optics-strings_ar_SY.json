@@ -1,0 +1,161 @@
+{
+  "geometric-optics.title": {
+    "value": "هندسة البصريات"
+  },
+  "screen.lens": {
+    "value": "عدسة"
+  },
+  "screen.mirror": {
+    "value": "مرآة"
+  },
+  "radiusOfCurvaturePositive": {
+    "value": "نصف قطر التقعر"
+  },
+  "radiusOfCurvatureNegative": {
+    "value": "(-) نصف قطر التقعر"
+  },
+  "indexOfRefraction": {
+    "value": "قرينة الانكسار"
+  },
+  "focalLengthPositive": {
+    "value": "البعد المحرقي"
+  },
+  "focalLengthNegative": {
+    "value": "(-) البعد المحرقي"
+  },
+  "diameter": {
+    "value": "قطر العدسة"
+  },
+  "valueCentimetersPattern": {
+    "value": "{{value}} سم"
+  },
+  "arrow": {
+    "value": "سهم"
+  },
+  "pencil": {
+    "value": "قلم"
+  },
+  "penguin": {
+    "value": "بطريق"
+  },
+  "star": {
+    "value": "نجمة"
+  },
+  "light": {
+    "value": "ضوء"
+  },
+  "centimeters": {
+    "value": "سم"
+  },
+  "rays": {
+    "value": "أشعة"
+  },
+  "focalLengthControl": {
+    "value": "التحكم بطول المحرق"
+  },
+  "radioButton.direct": {
+    "value": "مباشر (باستخدام منزلق الطول البؤري"
+  },
+  "radioButton.indirect": {
+    "value": "غير مباشر (محسوب من معلمات بصرية أخرى"
+  },
+  "radioButton.none": {
+    "value": "بدون أشعة"
+  },
+  "radioButton.marginal": {
+    "value": "جانبية"
+  },
+  "radioButton.principal": {
+    "value": "رئيسية"
+  },
+  "radioButton.many": {
+    "value": "متعددة"
+  },
+  "checkbox.focalPoints": {
+    "value": "المحرق F"
+  },
+  "checkbox.twoFPoints": {
+    "value": "نقاط"
+  },
+  "checkbox.labels": {
+    "value": "تسميات"
+  },
+  "checkbox.virtualImage": {
+    "value": "صورة افتراضية (خيال)"
+  },
+  "checkbox.secondPoint": {
+    "value": "النقطة الثانية"
+  },
+  "checkbox.guides": {
+    "value": "دليل"
+  },
+  "checkbox.add2FPointsCheckbox": {
+    "value": "إضافة خانة اختيار «النقاط 2F» إلى لوحات التحكم"
+  },
+  "label.convexLens": {
+    "value": "عدسة<br>محدبة"
+  },
+  "label.concaveLens": {
+    "value": "عدسة<br>مقعرة"
+  },
+  "label.convexMirror": {
+    "value": "مرآة<br>محدبة"
+  },
+  "label.concaveMirror": {
+    "value": "مرآة<br>مقعرة"
+  },
+  "label.flatMirror": {
+    "value": "مرآة<br>مستوية"
+  },
+  "label.F": {
+    "value": "F"
+  },
+  "label.twoF": {
+    "value": "2F"
+  },
+  "label.object": {
+    "value": "جسم"
+  },
+  "label.objectN": {
+    "value": "جسم{{objectNumber}}"
+  },
+  "label.realImage": {
+    "value": "خيال<br>حقيقي"
+  },
+  "label.realImageN": {
+    "value": "خيال<br>حقيقي {{imageNumber}}"
+  },
+  "label.virtualImage": {
+    "value": "صورة <br> افتراضية"
+  },
+  "label.virtualImageN": {
+    "value": "خيال<br>وهمي {{imageNumber}}"
+  },
+  "label.projectionScreen": {
+    "value": "شاشة"
+  },
+  "label.opticalAxis": {
+    "value": "محاور بصرية"
+  },
+  "keyboardHelpDialog.rulerAndMarkerControls": {
+    "value": "مسطرة وعلامة"
+  },
+  "keyboardHelpDialog.removeFromToolbox": {
+    "value": "حذف من الأدوات"
+  },
+  "keyboardHelpDialog.returnToToolbox": {
+    "value": "إعادة للأدوات"
+  },
+  "keyboardHelpDialog.jumpToPoint": {
+    "value": "الانتقال إلى نقطة،<br>يتنقل من اليسار إلى اليمين<br>بين النقاط المهمة"
+  },
+  "keyboardHelpDialog.chooseAnObject": {
+    "value": "أختر جسماً"
+  },
+  "keyboardHelpDialog.objects": {
+    "value": "أجسام"
+  },
+  "keyboardHelpDialog.object": {
+    "value": "جسم"
+  }
+}

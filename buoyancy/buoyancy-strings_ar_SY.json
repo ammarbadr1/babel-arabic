@@ -1,0 +1,20 @@
+{
+  "buoyancy.title": {
+    "value": "الطفو"
+  },
+  "screen.compare": {
+    "value": "قارن"
+  },
+  "screen.explore": {
+    "value": "استكشاف"
+  },
+  "screen.lab": {
+    "value": "مختبر"
+  },
+  "screen.shapes": {
+    "value": "الأشكال"
+  },
+  "screen.applications": {
+    "value": "التطبيقات"
+  }
+}

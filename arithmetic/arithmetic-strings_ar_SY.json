@@ -1,0 +1,29 @@
+{
+  "arithmetic.title": {
+    "value": "علم الحساب"
+  },
+  "check": {
+    "value": "تحقق"
+  },
+  "chooseYourLevel": {
+    "value": "اختر المستوى المناسب لك"
+  },
+  "divide": {
+    "value": "اقسم"
+  },
+  "factor": {
+    "value": "عامل"
+  },
+  "multiply": {
+    "value": "اضرب"
+  },
+  "pattern.level.0levelNumber": {
+    "value": "المستوي {0}"
+  },
+  "tryAgain": {
+    "value": "حاول مرة أخرى"
+  },
+  "unknownValueIndicator": {
+    "value": "؟"
+  }
+}

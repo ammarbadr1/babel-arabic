@@ -1,0 +1,56 @@
+{
+  "charges-and-fields.title": {
+    "value": "الشحنات و الحقول"
+  },
+  "plusOneNanoC": {
+    "value": "1nC  +"
+  },
+  "minusOneNanoC": {
+    "value": "1nC  -"
+  },
+  "electricField": {
+    "value": "الحقل الكهربائي"
+  },
+  "directionOnly": {
+    "value": "الاتجاه فقط"
+  },
+  "voltage": {
+    "value": "التوتر"
+  },
+  "values": {
+    "value": "القيم"
+  },
+  "grid": {
+    "value": "شبكة كهربائية"
+  },
+  "sensors": {
+    "value": "أجهزة الاستشعار"
+  },
+  "eFieldUnit": {
+    "value": "فولت/م"
+  },
+  "centimeterUnit": {
+    "value": "سم"
+  },
+  "angleUnit": {
+    "value": "درجة"
+  },
+  "snapToGrid": {
+    "value": "المحاذاة إلى الشبكة"
+  },
+  "voltageUnit": {
+    "value": "ف"
+  },
+  "oneMeter": {
+    "value": "١ متر"
+  },
+  "equipotential": {
+    "value": "تساوي الكمون"
+  },
+  "pattern.0value.1units": {
+    "value": "{0} {1}"
+  },
+  "options.projectorColors": {
+    "value": "وضع جهاز الإسقاط الضوئي"
+  }
+}

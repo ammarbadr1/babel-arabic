@@ -1,0 +1,437 @@
+{
+  "gravity.custom": {
+    "value": "مخصص"
+  },
+  "gravity.earth": {
+    "value": "الأرض"
+  },
+  "gravity.jupiter": {
+    "value": "المريخ"
+  },
+  "gravity.moon": {
+    "value": "القمر"
+  },
+  "gravity.planetX": {
+    "value": "كوكب x"
+  },
+  "material.air": {
+    "value": "الهواء"
+  },
+  "material.aluminum": {
+    "value": "الألومنيوم"
+  },
+  "material.apple": {
+    "value": "التفاح"
+  },
+  "material.boatHull": {
+    "value": "هيكل القارب"
+  },
+  "material.brick": {
+    "value": "الطوب"
+  },
+  "material.concrete": {
+    "value": "أسمنت"
+  },
+  "material.cement": {
+    "value": "الإسمنت"
+  },
+  "material.copper": {
+    "value": "النحاس"
+  },
+  "material.custom": {
+    "value": "مخصص"
+  },
+  "material.fluidA": {
+    "value": "المائع أ"
+  },
+  "material.fluidB": {
+    "value": "المائع ب"
+  },
+  "material.fluidC": {
+    "value": "المائع ج"
+  },
+  "material.fluidD": {
+    "value": "المائع د"
+  },
+  "material.fluidE": {
+    "value": "المائع هـ"
+  },
+  "material.fluidF": {
+    "value": "المائع و"
+  },
+  "material.diamond": {
+    "value": "ألماس"
+  },
+  "material.gasoline": {
+    "value": "الجازولين"
+  },
+  "material.glass": {
+    "value": "الزجاج"
+  },
+  "material.gold": {
+    "value": "الذهب"
+  },
+  "material.honey": {
+    "value": "العسل"
+  },
+  "material.human": {
+    "value": "الإنسان"
+  },
+  "material.ice": {
+    "value": "الثلج"
+  },
+  "material.materialR": {
+    "value": "المادة ر"
+  },
+  "material.materialS": {
+    "value": "المادة س"
+  },
+  "material.materialT": {
+    "value": "المادة ت"
+  },
+  "material.materialU": {
+    "value": "المادة ع"
+  },
+  "material.materialV": {
+    "value": "المادة ف"
+  },
+  "material.materialW": {
+    "value": "المادة و"
+  },
+  "material.materialX": {
+    "value": "المادة خ"
+  },
+  "material.materialY": {
+    "value": "المادة ي"
+  },
+  "material.lead": {
+    "value": "الرصاص"
+  },
+  "material.mercury": {
+    "value": "الزئبق"
+  },
+  "material.oil": {
+    "value": "الزيت"
+  },
+  "material.platinum": {
+    "value": "البلاتينيوم"
+  },
+  "material.pvc": {
+    "value": "بولي كلوريد الفينيل"
+  },
+  "material.pyrite": {
+    "value": "البيريت"
+  },
+  "material.sand": {
+    "value": "إرسال"
+  },
+  "material.seawater": {
+    "value": "ماء البحر"
+  },
+  "material.silver": {
+    "value": "الفضّة"
+  },
+  "material.steel": {
+    "value": "الصلب"
+  },
+  "material.styrofoam": {
+    "value": "الستايروفوم"
+  },
+  "material.tantalum": {
+    "value": "التنتالوم"
+  },
+  "material.titanium": {
+    "value": "التيتانيوم"
+  },
+  "material.water": {
+    "value": "الماء"
+  },
+  "material.wood": {
+    "value": "الخشب"
+  },
+  "shapeTagPattern": {
+    "value": "الشكل {{tag}}"
+  },
+  "shape.block": {
+    "value": "حاجز"
+  },
+  "shape.cone": {
+    "value": "مخروط"
+  },
+  "shape.ellipsoid": {
+    "value": "القطع الناقص"
+  },
+  "shape.horizontalCylinder": {
+    "value": "الأسطوانة الأفقية"
+  },
+  "shape.invertedCone": {
+    "value": "المخروط المقلوب"
+  },
+  "shape.verticalCylinder": {
+    "value": "أسطوانة عمودية"
+  },
+  "shape.duck": {
+    "value": "بطة"
+  },
+  "materialInside": {
+    "value": "المواد بالداخل"
+  },
+  "airVolume": {
+    "value": "حجم الهواء"
+  },
+  "boatVolume": {
+    "value": "حجم القارب"
+  },
+  "bottle": {
+    "value": "زجاجة"
+  },
+  "boat": {
+    "value": "قارب"
+  },
+  "kilogramsPattern": {
+    "value": "{{kilograms}} كلغ"
+  },
+  "litersPattern": {
+    "value": "{{liters}} ل"
+  },
+  "decimetersCubedPattern": {
+    "value": "{{decimetersCubed}} دسم<sup>3</sup>"
+  },
+  "N": {
+    "value": "ن"
+  },
+  "newtonsPattern": {
+    "value": "{{newtons}} نيوتن"
+  },
+  "forces": {
+    "value": "قوى"
+  },
+  "gravity.name": {
+    "value": "جاذبية"
+  },
+  "buoyancy": {
+    "value": "الطفو"
+  },
+  "contact": {
+    "value": "اتصال"
+  },
+  "mass": {
+    "value": "الكتلة"
+  },
+  "volume": {
+    "value": "الحجم"
+  },
+  "massValues": {
+    "value": "قيم الكتلة"
+  },
+  "forceValues": {
+    "value": "قيم القوة"
+  },
+  "kilogramsPerLiterPattern": {
+    "value": "{{value}} كج/ل"
+  },
+  "kilogramsPerDecimeterCubedPattern": {
+    "value": "{{value}} كغ/دسم<sup>3</sup>"
+  },
+  "metersPerSecondSquaredPattern": {
+    "value": "{{value}} م/ثا<sup>2</sup>"
+  },
+  "fluid": {
+    "value": "مائع"
+  },
+  "fluidDensity": {
+    "value": "كثافة المائع"
+  },
+  "density": {
+    "value": "الكثافة"
+  },
+  "densityReadout": {
+    "value": "الكثافة (كج/ل)"
+  },
+  "densityReadoutDecimetersCubed": {
+    "value": "الكثافة  (كغ/دسم<sup>3</sup>)"
+  },
+  "densityComparison": {
+    "value": "مقارنة الكثافة"
+  },
+  "objectDensity": {
+    "value": "كثافة الجسم"
+  },
+  "massLabel.primary": {
+    "value": "أ"
+  },
+  "massLabel.secondary": {
+    "value": "ب"
+  },
+  "massLabel.1a": {
+    "value": "١أ"
+  },
+  "massLabel.1b": {
+    "value": "١ب"
+  },
+  "massLabel.1c": {
+    "value": "١ج"
+  },
+  "massLabel.1d": {
+    "value": "١د"
+  },
+  "massLabel.1e": {
+    "value": "١هـ"
+  },
+  "massLabel.2a": {
+    "value": "٢أ"
+  },
+  "massLabel.2b": {
+    "value": "٢ب"
+  },
+  "massLabel.2c": {
+    "value": "٢ج"
+  },
+  "massLabel.2d": {
+    "value": "٢د"
+  },
+  "massLabel.2e": {
+    "value": "٢هـ"
+  },
+  "massLabel.3a": {
+    "value": "٣أ"
+  },
+  "massLabel.3b": {
+    "value": "٣ب"
+  },
+  "massLabel.3c": {
+    "value": "٣ج"
+  },
+  "massLabel.3d": {
+    "value": "٣د"
+  },
+  "massLabel.3e": {
+    "value": "٣هـ"
+  },
+  "massLabel.a": {
+    "value": "أ"
+  },
+  "massLabel.b": {
+    "value": "ب"
+  },
+  "massLabel.c": {
+    "value": "ج"
+  },
+  "massLabel.d": {
+    "value": "د"
+  },
+  "massLabel.e": {
+    "value": "هـ"
+  },
+  "blockPattern": {
+    "value": "كتلة {{tag}}"
+  },
+  "blocks": {
+    "value": "المكعّبات"
+  },
+  "blockSet.sameMass": {
+    "value": "نفس الكتلة"
+  },
+  "blockSet.sameVolume": {
+    "value": "نفس الحجم"
+  },
+  "blockSet.sameDensity": {
+    "value": "نفس الكثافة"
+  },
+  "blockSet.set1": {
+    "value": "الفئة ١"
+  },
+  "blockSet.set2": {
+    "value": "الفئة ٢"
+  },
+  "blockSet.set3": {
+    "value": "الفئة ٣"
+  },
+  "blockSet.random": {
+    "value": "عشوائيّة"
+  },
+  "densityTable": {
+    "value": "جدول الكثافة"
+  },
+  "material.name": {
+    "value": "المادة"
+  },
+  "densityKgL": {
+    "value": "الكثافة (كج/ل)"
+  },
+  "densityKgdm3": {
+    "value": "الكثافة (كج / دسم <sup> 3 </sup>)"
+  },
+  "width": {
+    "value": "عرض"
+  },
+  "height": {
+    "value": "ارتفاع"
+  },
+  "radius": {
+    "value": "نصف القطر"
+  },
+  "widthAndDepth": {
+    "value": "العرض والعمق"
+  },
+  "systemA": {
+    "value": "النظام أ"
+  },
+  "nameColonPattern": {
+    "value": "{{name}}:"
+  },
+  "nameColonValueUnitsPattern": {
+    "value": "{{name}}: {{valueWithUnits}}"
+  },
+  "whatIsTheFluidDensity": {
+    "value": "ما هي كثافة السائل؟"
+  },
+  "whatIsTheValueOfGravity": {
+    "value": "ما هي قيمة الجاذبية؟"
+  },
+  "whatIsTheMaterial": {
+    "value": "ما هي هذه المادة؟"
+  },
+  "vectorZoom": {
+    "value": "تكبير الأشعة"
+  },
+  "volumeUnits": {
+    "value": "وحدات الحجم:"
+  },
+  "preferences.percentSubmerged.title": {
+    "value": "نسبة المغمورة"
+  },
+  "preferences.percentSubmerged.description": {
+    "value": "إظهار النسبة المئوية للجسم المغمور في السائل."
+  },
+  "liters": {
+    "value": "ل"
+  },
+  "decimetersCubed": {
+    "value": "دسم <sup> 3 </sup>"
+  },
+  "questionMark": {
+    "value": "?"
+  },
+  "shapesInfoDialog": {
+    "value": "تقتصر هذه المحاكاة على القوى الرأسية، دون مراعاة عزم الدوران. لا يُؤخذ دوران الأجسام والحركات الأخرى الأكثر تعقيدًا في الاعتبار في النموذج."
+  },
+  "percentSubmerged": {
+    "value": "% مغمورة"
+  },
+  "valuePercent": {
+    "value": "{{value}}%"
+  },
+  "fluidDisplaced": {
+    "value": "المائع النازح"
+  },
+  "depthLines": {
+    "value": "خطوط العمق"
+  },
+  "itemLowercase": {
+    "value": "العنصر باحرف صغيرة"
+  },
+  "itemTitlecase": {
+    "value": "العنصر بأحرف كبيرة"
+  }
+}

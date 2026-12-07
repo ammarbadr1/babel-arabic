@@ -1,0 +1,158 @@
+{
+  "states-of-matter.title": {
+    "value": "حالات المادة"
+  },
+  "pressureOverload": {
+    "value": "الضغط الزائد"
+  },
+  "states": {
+    "value": "الحالات"
+  },
+  "Solid": {
+    "value": "صلب"
+  },
+  "Liquid": {
+    "value": "سائل"
+  },
+  "Gas": {
+    "value": "غاز"
+  },
+  "solid": {
+    "value": "صلب"
+  },
+  "liquid": {
+    "value": "سائل"
+  },
+  "gas": {
+    "value": "غاز"
+  },
+  "AtomsAndMolecules": {
+    "value": "الذرات والجزيئات"
+  },
+  "Atoms": {
+    "value": "ذرات"
+  },
+  "neon": {
+    "value": "نيون"
+  },
+  "argon": {
+    "value": "الأرجون"
+  },
+  "weak": {
+    "value": "ضعيف"
+  },
+  "strong": {
+    "value": "قوي"
+  },
+  "water": {
+    "value": "الماء"
+  },
+  "oxygen": {
+    "value": "أكسجين"
+  },
+  "diatomicOxygen": {
+    "value": "الأكسجين"
+  },
+  "phaseChanges": {
+    "value": "تغيرات الحالة"
+  },
+  "interaction": {
+    "value": "التفاعل"
+  },
+  "distanceBetweenAtoms": {
+    "value": "المسافة بين الذرات"
+  },
+  "distanceBetweenMolecules": {
+    "value": "المسافة بين الجزيئات"
+  },
+  "potentialEnergy": {
+    "value": "طاقة الوضع"
+  },
+  "pressure": {
+    "value": "الضغط"
+  },
+  "adjustableAttraction": {
+    "value": "الجذب المتغير"
+  },
+  "phaseDiagram": {
+    "value": "منحنى الحالة"
+  },
+  "temperature": {
+    "value": "درجة الحرارة"
+  },
+  "triplePoint": {
+    "value": "النقطة<br>الثلاثية"
+  },
+  "criticalPoint": {
+    "value": "النقطة<br>الحرجة"
+  },
+  "interactionStrengthWithSymbol": {
+    "value": "قوة التفاعل بالرمز (ε)"
+  },
+  "sigma": {
+    "value": "سيجما σ"
+  },
+  "epsilon": {
+    "value": "إبسيلون ε"
+  },
+  "kelvinUnits": {
+    "value": "كلفن"
+  },
+  "celsiusUnits": {
+    "value": "℃"
+  },
+  "interactionPotential": {
+    "value": "القدرة على التفاعل"
+  },
+  "returnLid": {
+    "value": "أرجع الغطاء"
+  },
+  "pressureUnitsInAtm": {
+    "value": "ضغط جوي"
+  },
+  "forces": {
+    "value": "قوى"
+  },
+  "hideForces": {
+    "value": "القوى الخفية"
+  },
+  "totalForce": {
+    "value": "القوة الكلية"
+  },
+  "attractive": {
+    "value": "جاذب"
+  },
+  "repulsive": {
+    "value": "طارد"
+  },
+  "vanderwaals": {
+    "value": "فان دير فالز"
+  },
+  "electronOverlap": {
+    "value": "التداخل الالكتروني"
+  },
+  "pinned": {
+    "value": "معلق"
+  },
+  "moving": {
+    "value": "متحرك"
+  },
+  "atomDiameter": {
+    "value": "قطر الذرة (σ)"
+  },
+  "interactionStrength": {
+    "value": "قوة التفاعل (ε)"
+  },
+  "small": {
+    "value": "صغير"
+  },
+  "large": {
+    "value": "كبير"
+  },
+  "returnAtom": {
+    "value": "رجوع الذرة"
+  },
+  "customAttraction": {
+    "value": "الجاذبية الخاصة"
+  }
+}

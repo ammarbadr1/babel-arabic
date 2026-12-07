@@ -1,0 +1,68 @@
+{
+  "area-builder.title": {
+    "value": "بناء المساحة"
+  },
+  "aSolutionColon": {
+    "value": "الحل:"
+  },
+  "aSolution": {
+    "value": "حل"
+  },
+  "explore": {
+    "value": "استكشف"
+  },
+  "game": {
+    "value": "لعبة"
+  },
+  "area": {
+    "value": "المساحة"
+  },
+  "areaQuestion": {
+    "value": "المساحة؟"
+  },
+  "perimeter": {
+    "value": "المحيط"
+  },
+  "values": {
+    "value": "القيم"
+  },
+  "level": {
+    "value": "المستوى {0}"
+  },
+  "pattern.0challenge.1max": {
+    "value": "{0} من {1}"
+  },
+  "buildIt": {
+    "value": "أنشأ هذا!"
+  },
+  "findTheArea": {
+    "value": "أوجد المساحة"
+  },
+  "yourGoal": {
+    "value": "هدفك:"
+  },
+  "youBuilt": {
+    "value": "لقد أنشأت"
+  },
+  "youEntered": {
+    "value": "لقد أدخلت"
+  },
+  "areaEquals": {
+    "value": "المساحة = {0}"
+  },
+  "perimeterEquals": {
+    "value": "المحيط = {0}"
+  },
+  "solutionColon": {
+    "value": "الحل:"
+  },
+  "solution": {
+    "value": "حل"
+  },
+  "startOver": {
+    "value": "ابدأ من جديد"
+  },
+  "invalidValue": {
+    "value": "--"
+  }
+}

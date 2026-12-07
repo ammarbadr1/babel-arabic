@@ -1,0 +1,98 @@
+{
+  "acid": {
+    "value": "حمض"
+  },
+  "acid-base-solutions.title": {
+    "value": "محاليل حمض-قلوي"
+  },
+  "base": {
+    "value": "قلوي"
+  },
+  "concentrationGraph.yAxis": {
+    "value": "التركيز عند التوازن (مول/ل)"
+  },
+  "screen.mySolution": {
+    "value": "محلولي"
+  },
+  "graph": {
+    "value": "رسم بياني"
+  },
+  "hideViews": {
+    "value": "إخفاء"
+  },
+  "initialConcentration": {
+    "value": "التركيز في البداية (مول/ل):"
+  },
+  "screen.introduction": {
+    "value": "المقدمة"
+  },
+  "liters": {
+    "value": "ل"
+  },
+  "particles": {
+    "value": "الجسيمات"
+  },
+  "negligible": {
+    "value": "مهمل"
+  },
+  "pattern.0value.1units": {
+    "value": "{0}{1}"
+  },
+  "pattern.0label.1value": {
+    "value": "{0}: {1}"
+  },
+  "patternSolutionNameFormula": {
+    "value": "{{solutionName}} ({{formula}})"
+  },
+  "pH": {
+    "value": "pH"
+  },
+  "pHColorKey": {
+    "value": "pH مفتاح لون"
+  },
+  "solution": {
+    "value": "المحلول"
+  },
+  "solvent": {
+    "value": "المذيب"
+  },
+  "strength": {
+    "value": "القوة:"
+  },
+  "strong": {
+    "value": "قوي"
+  },
+  "strongAcid": {
+    "value": "حمض قوي"
+  },
+  "strongBase": {
+    "value": "قلوي قوي"
+  },
+  "stronger": {
+    "value": "أقوى"
+  },
+  "views": {
+    "value": "مشاهد"
+  },
+  "water": {
+    "value": "ماء"
+  },
+  "weak": {
+    "value": "ضعيف"
+  },
+  "weakAcid": {
+    "value": "حمض ضعيف"
+  },
+  "weakBase": {
+    "value": "قلوي ضعيف"
+  },
+  "weaker": {
+    "value": "أضعف"
+  },
+  "showSolvent": {
+    "value": "عرض المذيب"
+  },
+  "showTheSolventMoleculesInParticlesView": {
+    "value": "إظهار جزيئات المذيب في عرض الجسيمات."
+  }
+}

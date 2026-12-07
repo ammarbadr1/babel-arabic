@@ -1,0 +1,53 @@
+{
+  "balloons-and-static-electricity.title": {
+    "value": "البالونات والكهرباء الساكنة"
+  },
+  "BalloonApplet.ShowChargeDifferences": {
+    "value": "إظهار الفرق في الشحنات"
+  },
+  "BalloonApplet.ShowAllCharges": {
+    "value": "إظهار جميع الشحنات"
+  },
+  "BalloonApplet.ShowNoCharges": {
+    "value": "إخفاء الشحنات"
+  },
+  "removeWall": {
+    "value": "إزالة الجدار"
+  },
+  "addWall": {
+    "value": "إضافة الجدار"
+  },
+  "resetBalloon": {
+    "value": "إعادة ضبط البالونات"
+  },
+  "resetBalloons": {
+    "value": "إعادة ضبط البالونات"
+  },
+  "grabOrReleaseBalloonHeading": {
+    "value": "امساك أو اطلاق البالون"
+  },
+  "grabOrReleaseBalloonLabel": {
+    "value": "امساك أو اطلاق البالون"
+  },
+  "moveOrJumpGrabbedBalloonHeading": {
+    "value": "تحريك أو نقل البالون الممسوك"
+  },
+  "moveGrabbedBalloonLabel": {
+    "value": "تحريك البالون الممسوك"
+  },
+  "moveSlowerLabel": {
+    "value": "التحرك ببطء"
+  },
+  "jumpCloseToSweaterLabel": {
+    "value": "التقريب من كنزة الصوف"
+  },
+  "jumpCloseToWallLabel": {
+    "value": "النقل إلى الجدار"
+  },
+  "jumpNearWallLabel": {
+    "value": "النقل بالقرب من الجدار"
+  },
+  "jumpToCenterLabel": {
+    "value": "النقل إلى المركز"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "energy-forms-and-changes.title": {
+    "value": "أشكال الطاقة وتحولاتها"
+  },
+  "intro": {
+    "value": "مقدمة"
+  },
+  "systems": {
+    "value": "النظام"
+  },
+  "brick": {
+    "value": "طُوب"
+  },
+  "iron": {
+    "value": "الحديد"
+  },
+  "energySymbols": {
+    "value": "رموز الطاقة"
+  },
+  "water": {
+    "value": "الماء"
+  },
+  "oliveOil": {
+    "value": "زيت الزيتون"
+  },
+  "generator": {
+    "value": "التوربين"
+  },
+  "clouds": {
+    "value": "غيوم"
+  },
+  "lots": {
+    "value": "كثيفة"
+  },
+  "none": {
+    "value": "لا يوجد"
+  },
+  "feedMe": {
+    "value": "اطعمني"
+  },
+  "normal": {
+    "value": "عرض عادي"
+  },
+  "fastForward": {
+    "value": "عرض سريع"
+  },
+  "formsOfEnergy": {
+    "value": "أشكال الطاقة"
+  },
+  "mechanical": {
+    "value": "ميكانيكية"
+  },
+  "electrical": {
+    "value": "كهربائية"
+  },
+  "thermal": {
+    "value": "حرارية"
+  },
+  "light": {
+    "value": "ضوئية"
+  },
+  "linkHeaters": {
+    "value": "السخانات"
+  },
+  "chemical": {
+    "value": "كيميائية"
+  },
+  "energyChunkLabel": {
+    "value": "E"
+  }
+}

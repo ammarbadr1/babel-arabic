@@ -1,0 +1,41 @@
+{
+  "ohms-law.title": {
+    "value": "قانون أوم"
+  },
+  "current": {
+    "value": "التيار"
+  },
+  "resistance": {
+    "value": "المقاومة"
+  },
+  "voltage": {
+    "value": "التوتر"
+  },
+  "voltageSymbol": {
+    "value": "V"
+  },
+  "resistanceSymbol": {
+    "value": "R"
+  },
+  "currentSymbol": {
+    "value": "I"
+  },
+  "voltageUnits": {
+    "value": "فولت"
+  },
+  "currentUnits": {
+    "value": "ميلي أمبير"
+  },
+  "currentAmpUnits": {
+    "value": "أمبير"
+  },
+  "units": {
+    "value": "الوحدات"
+  },
+  "milliampsMA": {
+    "value": "ميلي أمبير"
+  },
+  "ampsA": {
+    "value": "أمبير"
+  }
+}

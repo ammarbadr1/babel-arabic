@@ -1,0 +1,218 @@
+{
+  "molecule-polarity.title": {
+    "value": "قطبية الجزيئة"
+  },
+  "screen.twoAtoms": {
+    "value": "ذرتان"
+  },
+  "screen.threeAtoms": {
+    "value": "ثلاث ذرات"
+  },
+  "screen.realMolecules": {
+    "value": "جزيئات حقيقية"
+  },
+  "electricField": {
+    "value": "حقل كهربائي"
+  },
+  "bondCharacter": {
+    "value": "طبيعة الرابطة"
+  },
+  "partialCharges": {
+    "value": "شحنة جزئية"
+  },
+  "bondDipole": {
+    "value": "قطبية الرابطة"
+  },
+  "bondDipoles": {
+    "value": "قطبية الروابط"
+  },
+  "molecularDipole": {
+    "value": "جزيئة قطبية"
+  },
+  "electronegativity": {
+    "value": "كهرسلبية"
+  },
+  "less": {
+    "value": "أقل"
+  },
+  "more": {
+    "value": "أكثر"
+  },
+  "A": {
+    "value": "أ"
+  },
+  "B": {
+    "value": "ب"
+  },
+  "C": {
+    "value": "ج"
+  },
+  "moreCovalent": {
+    "value": "أكثر تساهمية"
+  },
+  "moreIonic": {
+    "value": "أكثر أيونية"
+  },
+  "pattern.atomName": {
+    "value": "ذرة  {{name}}"
+  },
+  "pattern.symbolName": {
+    "value": "{{symbol}} ({{name}})"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "electrostaticPotential": {
+    "value": "الكمون الكهرساكن"
+  },
+  "electronDensity": {
+    "value": "كثافة إلكترونية"
+  },
+  "basic": {
+    "value": "أساسي"
+  },
+  "advanced": {
+    "value": "متقدم"
+  },
+  "surface": {
+    "value": "سطح"
+  },
+  "model": {
+    "value": "النموذج"
+  },
+  "view": {
+    "value": "مشهد"
+  },
+  "atomLabels": {
+    "value": "رموز الذرات"
+  },
+  "molecule": {
+    "value": "جزيئة"
+  },
+  "atomElectronegativities": {
+    "value": "كهرسلبية الذرات"
+  },
+  "positive": {
+    "value": "موجبة"
+  },
+  "negative": {
+    "value": "سلبية"
+  },
+  "ammonia": {
+    "value": "أمونياك"
+  },
+  "borane": {
+    "value": "البور"
+  },
+  "boronTrifluoride": {
+    "value": "ثلاثي فلورور البور"
+  },
+  "carbonDioxide": {
+    "value": "ثنائي أوكسيد الكربون"
+  },
+  "chloroform": {
+    "value": "كلوروفورم"
+  },
+  "difluoromethane": {
+    "value": "ثنائي فلوروميثان"
+  },
+  "fluorine": {
+    "value": "الفلور"
+  },
+  "fluoromethane": {
+    "value": "فلوروميثان"
+  },
+  "formaldehyde": {
+    "value": "ميثانال"
+  },
+  "hydrogen": {
+    "value": "هيدروجين"
+  },
+  "hydrogenCyanide": {
+    "value": "سيانور الهيدروجين"
+  },
+  "hydrogenFluoride": {
+    "value": "فلورور الهيدروجين"
+  },
+  "methane": {
+    "value": "ميثان"
+  },
+  "nitrogen": {
+    "value": "أزوت"
+  },
+  "oxygen": {
+    "value": "أوكسجين"
+  },
+  "ozone": {
+    "value": "أزون"
+  },
+  "tetrafluoromethane": {
+    "value": "رباعي فلوروميثان"
+  },
+  "trifluoromethane": {
+    "value": "ثلاثي فلوروميثان"
+  },
+  "water": {
+    "value": "ماء"
+  },
+  "dipoleDirection": {
+    "value": "اتجاه ثنائي القطب:"
+  },
+  "dipoleDirectionDescription": {
+    "value": "الاصطلاح المستخدم لإظهار اتجاه ثنائيات القطب."
+  },
+  "deltaPlus": {
+    "value": "δ+"
+  },
+  "deltaMinus": {
+    "value": "δ−"
+  },
+  "deltaNonNegativeValue": {
+    "value": "δ={{partialCharge}}"
+  },
+  "deltaNegativeValue": {
+    "value": "δ=−{{partialCharge}}"
+  },
+  "pattern.dipoleDirection": {
+    "value": "{{from}} → {{to}}"
+  },
+  "surfaceColorRealMolecules": {
+    "value": "لون السطح (جزيئات حقيقية):"
+  },
+  "surfaceColorDescription": {
+    "value": "تدرج الألوان المستخدم لتمثيل الكمون الكهربائي الساكن الموجب والسالب."
+  },
+  "keyboardHelpContent.moveMolecule": {
+    "value": "تحريك الجزيء"
+  },
+  "keyboardHelpContent.rotateMolecule": {
+    "value": "تدوير الجزيء"
+  },
+  "keyboardHelpContent.rotateInSmallerSteps": {
+    "value": "التدوير بخطوات أصغر"
+  },
+  "keyboardHelpContent.moveAtomsOrMolecule": {
+    "value": "تحريك الذرات أو الجزيء"
+  },
+  "keyboardHelpContent.moveAtomAAndC": {
+    "value": "تحريك الذرتين أ وج"
+  },
+  "keyboardHelpContent.rotateOrMoveInSmallerSteps": {
+    "value": "التدوير أو التحريك بخطوات أصغر"
+  },
+  "keyboardHelpContent.chooseRealMolecule": {
+    "value": "اختيار جزيء حقيقي"
+  },
+  "keyboardHelpContent.molecule": {
+    "value": "جزيء"
+  },
+  "keyboardHelpContent.molecules": {
+    "value": "جزيئات"
+  },
+  "keyboardHelpContent.rotateMoleculeWASD": {
+    "value": "تدوير الجزيء"
+  },
+  "keyboardHelpContent.rotateInSmallerStepsWASD": {
+    "value": "التدوير بخطوات أصغر"
+  }
+}

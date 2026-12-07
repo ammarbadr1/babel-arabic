@@ -1,0 +1,14 @@
+{
+  "twixt.title": {
+    "value": "عرض Twixt التجريبي"
+  },
+  "screen.animation": {
+    "value": "الحركة"
+  },
+  "screen.dampedMotion": {
+    "value": "الحركة المتخامدة"
+  },
+  "screen.transitions": {
+    "value": "الانتقالات"
+  }
+}

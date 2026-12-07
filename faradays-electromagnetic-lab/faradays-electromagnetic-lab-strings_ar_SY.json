@@ -1,0 +1,152 @@
+{
+  "faradays-electromagnetic-lab.title": {
+    "value": "مختبر فاراداي الكهرومغناطيسي"
+  },
+  "screen.barMagnet": {
+    "value": "مغناطيس قضيب"
+  },
+  "screen.pickupCoil": {
+    "value": "ملف الالتقاط"
+  },
+  "screen.electromagnet": {
+    "value": "المغناطيس الكهربائي"
+  },
+  "screen.transformer": {
+    "value": "محوِّل كهربائي"
+  },
+  "screen.generator": {
+    "value": "مولد كهربائي"
+  },
+  "barMagnet": {
+    "value": "مغناطيس قضيب"
+  },
+  "strength": {
+    "value": "قوة:"
+  },
+  "seeInside": {
+    "value": "انظر بالداخل"
+  },
+  "flipPolarity": {
+    "value": "عكس القطبية"
+  },
+  "flipEarth": {
+    "value": "اقلب الأرض"
+  },
+  "earth": {
+    "value": "أرض"
+  },
+  "magneticField": {
+    "value": "الحقل المغناطيسي (ب)"
+  },
+  "compass": {
+    "value": "بوصلة"
+  },
+  "fieldMeter": {
+    "value": "مقياس الحقل"
+  },
+  "lockToAxis": {
+    "value": "قفل على المحور"
+  },
+  "electrons": {
+    "value": "الإلكترونات"
+  },
+  "conventionalCurrent": {
+    "value": "التيار التقليدي"
+  },
+  "pickupCoil": {
+    "value": "ملف التقاط"
+  },
+  "indicator": {
+    "value": "مؤشر"
+  },
+  "voltage": {
+    "value": "التوتر"
+  },
+  "loops": {
+    "value": "الحلقات:"
+  },
+  "loopArea": {
+    "value": "منطقة الحلقة:"
+  },
+  "electromagnet": {
+    "value": "المغناطيس الكهربائي"
+  },
+  "currentSource": {
+    "value": "منبع<br>التيار"
+  },
+  "acPowerSupply": {
+    "value": "مصدر طاقة التيار المتناوب"
+  },
+  "dcPowerSupply": {
+    "value": "مصدر طاقة التيار المستمر"
+  },
+  "batteryVoltage": {
+    "value": "توتر البطارية:"
+  },
+  "pattern.valuePercent": {
+    "value": "{{value}}%"
+  },
+  "pattern.valueUnits": {
+    "value": "{{value}} {{units}}"
+  },
+  "pattern.almostValueUnits": {
+    "value": "~ {{value}} {{units}}"
+  },
+  "pattern.valueDegrees": {
+    "value": "{{value}}°"
+  },
+  "symbol.N": {
+    "value": "ش"
+  },
+  "symbol.S": {
+    "value": "ج"
+  },
+  "symbol.B": {
+    "value": "B"
+  },
+  "symbol.x": {
+    "value": "x"
+  },
+  "symbol.y": {
+    "value": "y"
+  },
+  "units.G": {
+    "value": "غاوس"
+  },
+  "units.T": {
+    "value": "تسلا"
+  },
+  "units.RPM": {
+    "value": "دورة في الدقيقة"
+  },
+  "units.V": {
+    "value": "فولت"
+  },
+  "magneticUnits": {
+    "value": "الوحدات المغناطيسية"
+  },
+  "gaussPreference": {
+    "value": "ج (جاوس)"
+  },
+  "teslaPreference": {
+    "value": "تي (تسلا)"
+  },
+  "currentFlow": {
+    "value": "تدفق التيار"
+  },
+  "electronPreference": {
+    "value": "إلكترون"
+  },
+  "conventionalPreference": {
+    "value": "عادي"
+  },
+  "addEarthCheckbox": {
+    "value": "أضف مربع الاختيار \"الأرض\""
+  },
+  "addEarthCheckboxDescription": {
+    "value": "يضيف مربع اختيار \"الأرض\" إلى الشاشات حيث يكون ذلك مناسبًا."
+  },
+  "earthHemisphere": {
+    "value": "نصف الكرة الأرضية"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "acceleration": {
+    "value": "العجلة"
+  },
+  "custom": {
+    "value": "تخصيص"
+  },
+  "earth": {
+    "value": "الأرض"
+  },
+  "energyGraph": {
+    "value": "الرسم البياني للطاقة"
+  },
+  "friction": {
+    "value": "احتكاك"
+  },
+  "gravity": {
+    "value": "الجاذبية"
+  },
+  "jupiter": {
+    "value": "كوكب المشتري"
+  },
+  "length": {
+    "value": "الطول {{pendulumNumber}}"
+  },
+  "lots": {
+    "value": "كثير"
+  },
+  "mass": {
+    "value": "الكتلة {{pendulumNumber}}"
+  },
+  "moon": {
+    "value": "القمر"
+  },
+  "none": {
+    "value": "لا شيء"
+  },
+  "normal": {
+    "value": "عادي"
+  },
+  "gravitationalAccelerationPattern": {
+    "value": "{{gravity}} م/ثا<sup>2</sup>"
+  },
+  "metersPattern": {
+    "value": "{{meters}} م"
+  },
+  "kilogramsPattern": {
+    "value": "كجم {{kilograms}}"
+  },
+  "degreesPattern": {
+    "value": "{{degrees}}°"
+  },
+  "secondsPattern": {
+    "value": "ث {{seconds}}"
+  },
+  "pendulumMassPattern": {
+    "value": "الكتلة {{pendulumNumber}}"
+  },
+  "pendulum-lab.title": {
+    "value": "معمل البندول"
+  },
+  "period": {
+    "value": "الزمن الدوري"
+  },
+  "periodTimer": {
+    "value": "العداد الزمني"
+  },
+  "periodTrace": {
+    "value": "الأثر الزمني"
+  },
+  "planetX": {
+    "value": "كوكب اكس"
+  },
+  "ruler": {
+    "value": "مسطرة"
+  },
+  "rulerUnits": {
+    "value": "سم"
+  },
+  "slowMotion": {
+    "value": "بطئ"
+  },
+  "stopwatch": {
+    "value": "ساعة ايقاف"
+  },
+  "screen.energy": {
+    "value": "الطاقة"
+  },
+  "screen.intro": {
+    "value": "المقدمة"
+  },
+  "screen.lab": {
+    "value": "المعمل"
+  },
+  "velocity": {
+    "value": "السرعة"
+  },
+  "whatIsTheValueOfGravity": {
+    "value": "ماهي قيمة الجاذبية؟"
+  },
+  "energyLegend": {
+    "value": "العنوان التفسيري للطاقة"
+  },
+  "legend.kineticEnergy": {
+    "value": "طاقة الحركة"
+  },
+  "legend.kineticEnergyAbbreviation": {
+    "value": "ط ك"
+  },
+  "legend.potentialEnergy": {
+    "value": "طاقة الوضع"
+  },
+  "legend.potentialEnergyAbbreviation": {
+    "value": "ط و"
+  },
+  "legend.thermalEnergy": {
+    "value": "الطاقة الحرارية"
+  },
+  "legend.thermalEnergyAbbreviation": {
+    "value": "E<sub>حرارية</sub>"
+  },
+  "legend.totalEnergy": {
+    "value": "الطاقة الكلية"
+  },
+  "legend.totalEnergyAbbreviation": {
+    "value": "E<sub>كلية</sub>"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "normal-modes.title": {
+    "value": "الأنماط الطبيعية"
+  },
+  "screen.oneDimension": {
+    "value": "احادي الابعاد"
+  },
+  "screen.twoDimensions": {
+    "value": "ثنائي الابعاد"
+  },
+  "initialPositions": {
+    "value": "المواقع  البدائية"
+  },
+  "zeroPositions": {
+    "value": "المواقع الصفرية"
+  },
+  "numberOfMasses": {
+    "value": "عدد الكتل"
+  },
+  "showSprings": {
+    "value": "اظهر النوابض"
+  },
+  "showPhases": {
+    "value": "اظهر الاطوار"
+  },
+  "normalMode": {
+    "value": "النمط الطبيعي:"
+  },
+  "amplitude": {
+    "value": "السعة"
+  },
+  "normalModeSpectrum": {
+    "value": "طيف الأنماط الطبيعية"
+  },
+  "phase": {
+    "value": "الطور"
+  },
+  "frequency": {
+    "value": "التواتر"
+  },
+  "frequencyRatioOmegaPattern": {
+    "value": "{{frequencyRatio}}ω₀"
+  },
+  "normalModeAmplitudes": {
+    "value": "سعات الأنماط الطبيعية"
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "protonsColon": {
+    "value": "بروتونات:"
+  },
+  "neutronsColon": {
+    "value": "نترونات:"
+  },
+  "electronsColon": {
+    "value": "إلكترونات:"
+  },
+  "hydrogen": {
+    "value": "هيدروجين"
+  },
+  "helium": {
+    "value": "هيليوم"
+  },
+  "lithium": {
+    "value": "ليثيوم"
+  },
+  "beryllium": {
+    "value": "بيريليوم"
+  },
+  "boron": {
+    "value": "بورون"
+  },
+  "carbon": {
+    "value": "كربون"
+  },
+  "nitrogen": {
+    "value": "نتروجين"
+  },
+  "oxygen": {
+    "value": "أكسجين"
+  },
+  "fluorine": {
+    "value": "فلورين"
+  },
+  "neon": {
+    "value": "نيون"
+  },
+  "sodium": {
+    "value": "صوديوم"
+  },
+  "magnesium": {
+    "value": "مغنيسيوم"
+  },
+  "aluminum": {
+    "value": "ألومنيوم"
+  },
+  "silicon": {
+    "value": "سيليكون"
+  },
+  "phosphorus": {
+    "value": "فوسفور"
+  },
+  "sulfur": {
+    "value": "كبريت"
+  },
+  "chlorine": {
+    "value": "كلورين"
+  },
+  "argon": {
+    "value": "أرجون"
+  },
+  "potassium": {
+    "value": "بوتاسيوم"
+  },
+  "calcium": {
+    "value": "كالسيوم"
+  },
+  "scandium": {
+    "value": "سكانديوم"
+  },
+  "titanium": {
+    "value": "تيتانيوم"
+  },
+  "vanadium": {
+    "value": "فاناديوم"
+  },
+  "chromium": {
+    "value": "كورميوم"
+  },
+  "manganese": {
+    "value": "ماغنيسيوم"
+  },
+  "iron": {
+    "value": "حديد"
+  },
+  "cobalt": {
+    "value": "كوبلت"
+  },
+  "nickel": {
+    "value": "نيكل"
+  },
+  "copper": {
+    "value": "نحاس"
+  },
+  "zinc": {
+    "value": "زنك"
+  },
+  "gallium": {
+    "value": "جاليوم"
+  },
+  "germanium": {
+    "value": "جرمانيوم"
+  },
+  "arsenic": {
+    "value": "زرنيخ"
+  },
+  "selenium": {
+    "value": "سيلينيوم"
+  },
+  "bromine": {
+    "value": "بروميوم"
+  },
+  "krypton": {
+    "value": "كريبتون"
+  },
+  "rubidium": {
+    "value": "روبيديوم"
+  },
+  "strontium": {
+    "value": "سترونتيوم"
+  },
+  "yttrium": {
+    "value": "إيتريوم"
+  },
+  "zirconium": {
+    "value": "زيركونيوم"
+  },
+  "niobium": {
+    "value": "نيوبيوم"
+  },
+  "molybdenum": {
+    "value": "موليبدينوم"
+  },
+  "technetium": {
+    "value": "تكنيتيوم"
+  },
+  "ruthenium": {
+    "value": "روثينيوم"
+  },
+  "rhodium": {
+    "value": "روديوم"
+  },
+  "palladium": {
+    "value": "بلاديوم"
+  },
+  "silver": {
+    "value": "فضة"
+  },
+  "cadmium": {
+    "value": "كادميوم"
+  },
+  "indium": {
+    "value": "إنديوم"
+  },
+  "tin": {
+    "value": "قصدير"
+  },
+  "antimony": {
+    "value": "أنتيمون"
+  },
+  "tellurium": {
+    "value": "تيلوريوم"
+  },
+  "iodine": {
+    "value": "يود"
+  },
+  "xenon": {
+    "value": "زينون"
+  },
+  "cesium": {
+    "value": "سيزيوم"
+  },
+  "barium": {
+    "value": "باريوم"
+  },
+  "lanthanum": {
+    "value": "لانثانيوم"
+  },
+  "cerium": {
+    "value": "سيريوم"
+  },
+  "praseodymium": {
+    "value": "براسيوديميوم"
+  },
+  "neodymium": {
+    "value": "نيوديميوم"
+  },
+  "promethium": {
+    "value": "بروميثيوم"
+  },
+  "samarium": {
+    "value": "سماريوم"
+  },
+  "europium": {
+    "value": "يوروبيوم"
+  },
+  "gadolinium": {
+    "value": "جادولينيوم"
+  },
+  "terbium": {
+    "value": "تيربيوم"
+  },
+  "dysprosium": {
+    "value": "ديسبروسيوم"
+  },
+  "holmium": {
+    "value": "هولميوم"
+  },
+  "erbium": {
+    "value": "إربيوم"
+  },
+  "thulium": {
+    "value": "ثوليوم"
+  },
+  "ytterbium": {
+    "value": "إيتربيوم"
+  },
+  "lutetium": {
+    "value": "لوتيتيوم"
+  },
+  "hafnium": {
+    "value": "هافنيوم"
+  },
+  "tantalum": {
+    "value": "تنتالوم"
+  },
+  "tungsten": {
+    "value": "تنجستن"
+  },
+  "rhenium": {
+    "value": "رينيوم"
+  },
+  "osmium": {
+    "value": "أوزميوم"
+  },
+  "iridium": {
+    "value": "إيريديوم"
+  },
+  "platinum": {
+    "value": "بلاتين"
+  },
+  "gold": {
+    "value": "ذهب"
+  },
+  "mercury": {
+    "value": "زئبق"
+  },
+  "thallium": {
+    "value": "ثاليوم"
+  },
+  "lead": {
+    "value": "رصاص"
+  },
+  "bismuth": {
+    "value": "بزموت"
+  },
+  "polonium": {
+    "value": "بولونيوم"
+  },
+  "astatine": {
+    "value": "استاتين"
+  },
+  "radon": {
+    "value": "رادون"
+  },
+  "francium": {
+    "value": "فرانسيوم"
+  },
+  "radium": {
+    "value": "راديوم"
+  },
+  "actinium": {
+    "value": "لاكتينيوم"
+  },
+  "thorium": {
+    "value": "ثوريوم"
+  },
+  "protactinium": {
+    "value": "بروتكتينيوم"
+  },
+  "uranium": {
+    "value": "يورانيوم"
+  },
+  "neptunium": {
+    "value": "نبتونيوم"
+  },
+  "plutonium": {
+    "value": "بلوتونيوم"
+  },
+  "americium": {
+    "value": "أمريسيوم"
+  },
+  "curium": {
+    "value": "كوريوم"
+  },
+  "berkelium": {
+    "value": "بركيليوم"
+  },
+  "californium": {
+    "value": "كاليفورنيوم"
+  },
+  "einsteinium": {
+    "value": "اينشتاينيوم"
+  },
+  "fermium": {
+    "value": "فيرميوم"
+  },
+  "mendelevium": {
+    "value": "مندليفيوم"
+  },
+  "nobelium": {
+    "value": "نوبليوم"
+  },
+  "lawrencium": {
+    "value": "لورنسيوم"
+  },
+  "rutherfordium": {
+    "value": "رذرفورديوم"
+  },
+  "dubnium": {
+    "value": "دبنيوم"
+  },
+  "seaborgium": {
+    "value": "سيبورجيوم"
+  },
+  "bohrium": {
+    "value": "بوريوم"
+  },
+  "hassium": {
+    "value": "هاسيوم"
+  },
+  "meitnerium": {
+    "value": "ميتنريوم"
+  },
+  "darmstadtium": {
+    "value": "دارمشتاتيوم"
+  },
+  "roentgenium": {
+    "value": "الرونتجينيوم"
+  },
+  "copernicium": {
+    "value": "كوبرنيسيوم"
+  },
+  "nihonium": {
+    "value": "النيهونيوم"
+  },
+  "flerovium": {
+    "value": "فليروفيوم"
+  },
+  "moscovium": {
+    "value": "موسكوفيوم"
+  },
+  "livermorium": {
+    "value": "ليفرموريوم"
+  },
+  "ununseptium": {
+    "value": "تينيسين"
+  },
+  "ununoctium": {
+    "value": "أوغانيسون"
+  },
+  "ununbium": {
+    "value": "كوبرنيسيوم"
+  },
+  "ununtrium": {
+    "value": "نيهونيوم"
+  },
+  "ununpentium": {
+    "value": "موسكوفيوم"
+  },
+  "tennessine": {
+    "value": "تينيسي"
+  },
+  "oganesson": {
+    "value": "أوغانيسون"
+  },
+  "minusSignIon": {
+    "value": "ايون -"
+  },
+  "neutralAtom": {
+    "value": "ذرة متعادلة"
+  },
+  "positiveSignIon": {
+    "value": "ايون +"
+  },
+  "stable": {
+    "value": "ثابت/مستقر"
+  },
+  "unstable": {
+    "value": "غير مستقر"
+  },
+  "periodicTable.name": {
+    "value": "الجدول الدوري"
+  },
+  "periodicTable.keyboardHelpDialog.navigation": {
+    "value": "التنقل في الجدول الدوري"
+  },
+  "periodicTable.keyboardHelpDialog.activation": {
+    "value": "تفعيل الجدول الدوري"
+  },
+  "periodicTable.keyboardHelpDialog.selectChemicalSymbol": {
+    "value": "تحديد الرمز الكيميائي"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "screen.explore": {
+    "value": "ابحث"
+  },
+  "screen.generic": {
+    "value": "عام"
+  },
+  "screen.variables": {
+    "value": "المتغيرات"
+  },
+  "screen.multiply": {
+    "value": "الضرب"
+  },
+  "screen.partition": {
+    "value": "القسمة"
+  },
+  "screen.decimals": {
+    "value": "الكسور العشرية"
+  },
+  "screen.game": {
+    "value": "لعبة"
+  },
+  "dimensions": {
+    "value": "الأبعاد"
+  },
+  "factors": {
+    "value": "العوامل"
+  },
+  "totalAreaOfModel": {
+    "value": "المساحة الكلية لنموذج"
+  },
+  "product": {
+    "value": "ناتج"
+  },
+  "partition": {
+    "value": "القسمة"
+  },
+  "areaModelCalculation": {
+    "value": "حساب مساحة النموذج"
+  },
+  "calculation": {
+    "value": "حساب"
+  },
+  "partialProducts": {
+    "value": "نواتج جزئية"
+  },
+  "enter": {
+    "value": "أدخل"
+  },
+  "area": {
+    "value": "المساحة"
+  },
+  "scorePrefix": {
+    "value": "النتيجة:"
+  },
+  "levelPrompt.totalArea": {
+    "value": "أوجد المساحة الكلية"
+  },
+  "levelPrompt.oneProduct.text": {
+    "value": "أوجد الناتج الجزئي"
+  },
+  "levelPrompt.twoProducts": {
+    "value": "أوجد النواتج الجزئية"
+  },
+  "levelPrompt.oneProduct.totalArea": {
+    "value": "أوجد الناتج الجزئي و المساحة الكلية"
+  },
+  "levelPrompt.oneProduct.oneLength": {
+    "value": "أوجد الناتج الجزئي و طول الجانب"
+  },
+  "levelPrompt.twoLengths": {
+    "value": "أوجد أطوال الجانب"
+  },
+  "levelPrompt.threeLengths": {
+    "value": "أوجد أطوال الجانب"
+  }
+}
